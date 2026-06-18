@@ -131,16 +131,11 @@ sections:
         Want to Learn More About Me - Type your questions below!
 
         <script
-        type="module"
-        src="https://gradio.s3-us-west-2.amazonaws.com/5.0.1/gradio.js">
-        </script>
+          type="module"
+          src="https://gradio.s3-us-west-2.amazonaws.com/6.19.0/gradio.js"
+        ></script>
 
-        <gradio-app 
-        src="https://prakashknaikade-ask-about-me.hf.space" 
-        initial_height = "0px"
-        info = "false"
-        container = "false"
-        eager="false"> 
-        </gradio-app>
+        <gradio-app src="https://prakashknaikade-ask-about-me.hf.space"></gradio-app>
+
 
 ---

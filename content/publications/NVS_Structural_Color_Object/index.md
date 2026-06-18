@@ -23,9 +23,10 @@ summary: This work marks the beginning of novel view synthesis for structural co
 tags:
 - Novel View Synthesis
 - Radiance Field Methods
-- Gaussaian Splatting
+- Gaussian Splatting
 - NeRF
 - Structural Colors
+- Specular Surfaces
 
 featured: true
 
