@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Mental Health | Prakash Naikade</title>
-    <link>http://localhost:1313/tags/mental-health/</link>
-      <atom:link href="http://localhost:1313/tags/mental-health/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://prakashknaikade.github.io/tags/mental-health/</link>
+      <atom:link href="https://prakashknaikade.github.io/tags/mental-health/index.xml" rel="self" type="application/rss+xml" />
     <description>Mental Health</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Jul 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
+      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
       <title>Mental Health</title>
-      <link>http://localhost:1313/tags/mental-health/</link>
+      <link>https://prakashknaikade.github.io/tags/mental-health/</link>
     </image>
     
     <item>
       <title>XRAI (VR/MR and GenAI) for Strengthening Mental Resilience</title>
-      <link>http://localhost:1313/teaching-project-ideas/project-idea---mental-health/</link>
+      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</link>
       <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-project-ideas/project-idea---mental-health/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</guid>
       <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
 &lt;p style=&#39;text-align: justify&#39;&gt;
 The research idea focuses on VR Exposure Therapy using Virtual Reality (VR), Large Language Models (LLMs), Vision-Language Models (VLMs), and Generative AI for 3D asset creation, while exploring the following research questions addressing &#34;XR and GenAI for Mental Health (Behaviour Change)&#34;:  

@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Teaching-Project-Ideas | Prakash Naikade</title>
-    <link>http://localhost:1313/teaching-project-ideas/</link>
-      <atom:link href="http://localhost:1313/teaching-project-ideas/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://prakashknaikade.github.io/teaching-project-ideas/</link>
+      <atom:link href="https://prakashknaikade.github.io/teaching-project-ideas/index.xml" rel="self" type="application/rss+xml" />
     <description>Teaching-Project-Ideas</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 05 Jul 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
+      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
       <title>Teaching-Project-Ideas</title>
-      <link>http://localhost:1313/teaching-project-ideas/</link>
+      <link>https://prakashknaikade.github.io/teaching-project-ideas/</link>
     </image>
     
     <item>
       <title>∞XR-Floor using Reinforcement Learning</title>
-      <link>http://localhost:1313/teaching-project-ideas/project-idea---infxrfloor/</link>
+      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/</link>
       <pubDate>Sat, 05 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-project-ideas/project-idea---infxrfloor/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/</guid>
       <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
 &lt;p style=&#39;text-align: justify&#39;&gt;
 We will begin by discussing the SwitchAR paper, followed by an analysis of its limitations and potential areas for improvement.  
@@ -28,9 +28,9 @@ Then we will discuss, developing a digital version of Disney’s Omnidirectional
     
     <item>
       <title>XRAI (VR/MR and GenAI) for Strengthening Mental Resilience</title>
-      <link>http://localhost:1313/teaching-project-ideas/project-idea---mental-health/</link>
+      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</link>
       <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-project-ideas/project-idea---mental-health/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</guid>
       <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
 &lt;p style=&#39;text-align: justify&#39;&gt;
 The research idea focuses on VR Exposure Therapy using Virtual Reality (VR), Large Language Models (LLMs), Vision-Language Models (VLMs), and Generative AI for 3D asset creation, while exploring the following research questions addressing &#34;XR and GenAI for Mental Health (Behaviour Change)&#34;:  
@@ -45,9 +45,9 @@ The research idea focuses on VR Exposure Therapy using Virtual Reality (VR), Lar
     
     <item>
       <title>AI-Driven Virtual Technician for Rehabilitation Therapy</title>
-      <link>http://localhost:1313/teaching-project-ideas/project-idea---tailor/</link>
+      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</link>
       <pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-project-ideas/project-idea---tailor/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</guid>
       <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
 &lt;p style=&#39;text-align: justify&#39;&gt;
 AI-Driven Virtual Technician to Translate Therapeutic Intention into Therapeutically Meaningful Parameter Adaptations.  
@@ -57,9 +57,9 @@ AI-Driven Virtual Technician to Translate Therapeutic Intention into Therapeutic
     
     <item>
       <title>XRAI for Peripheral Vision</title>
-      <link>http://localhost:1313/teaching-project-ideas/project-idea---peripheral-vision/</link>
+      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---peripheral-vision/</link>
       <pubDate>Sat, 15 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-project-ideas/project-idea---peripheral-vision/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---peripheral-vision/</guid>
       <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
 &lt;p style=&#39;text-align: justify&#39;&gt; 
 Peripheral vision significantly influences a person’s hand-eye-foot coordination and overall motor coordination, both of which are critical for complex decision-making in contexts like sports and driving. As such, peripheral vision has a direct impact on athletic performance, driving skills, and overall road safety.

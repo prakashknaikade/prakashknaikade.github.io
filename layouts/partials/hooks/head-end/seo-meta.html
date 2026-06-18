@@ -1,0 +1,26 @@
+{{/* SEO Enhanced Meta Tags — Open Graph, Twitter Card, Robots */}}
+
+{{/* Open Graph profile type for person pages */}}
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="{{ site.Title }}">
+{{ with site.Params.marketing.seo.description }}
+<meta property="og:description" content="{{ . }}">
+<meta name="description" content="{{ . }}">
+{{ end }}
+
+{{/* Twitter Card */}}
+<meta name="twitter:card" content="summary">
+{{ with site.Params.marketing.seo.twitter }}
+<meta name="twitter:site" content="@{{ . }}">
+<meta name="twitter:creator" content="@{{ . }}">
+{{ end }}
+
+{{/* Robots directives */}}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+{{/* Canonical URL */}}
+<link rel="canonical" href="{{ .Permalink }}">
+
+{{/* Additional SEO signals */}}
+<meta name="author" content="{{ site.Title }}">
+<meta name="generator" content="Hugo {{ hugo.Version }}">

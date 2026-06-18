@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Teaching-Papers | Prakash Naikade</title>
-    <link>http://localhost:1313/teaching-papers/</link>
-      <atom:link href="http://localhost:1313/teaching-papers/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://prakashknaikade.github.io/teaching-papers/</link>
+      <atom:link href="https://prakashknaikade.github.io/teaching-papers/index.xml" rel="self" type="application/rss+xml" />
     <description>Teaching-Papers</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 01 Jun 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
+      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
       <title>Teaching-Papers</title>
-      <link>http://localhost:1313/teaching-papers/</link>
+      <link>https://prakashknaikade.github.io/teaching-papers/</link>
     </image>
     
     <item>
       <title>Research-Papers-I-Read</title>
-      <link>http://localhost:1313/teaching-papers/papers-i-read/</link>
+      <link>https://prakashknaikade.github.io/teaching-papers/papers-i-read/</link>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-papers/papers-i-read/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-papers/papers-i-read/</guid>
       <description>&lt;p&gt;&lt;strong&gt;1. Deep SDF: Learning Continuous Signed Distance Functions for Shape Rpresenation&lt;/strong&gt;&lt;br&gt;
 📊&lt;a href=&#34;https://docs.google.com/presentation/d/1udUH-WdQ4v0ppn-bfJ9z88fzgRsf-OLtVQiHN6-0J8U/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
 📄&lt;a href=&#34;https://docs.google.com/document/d/1XZ1gnhGe7bfzX2czAZD-mEdv1AO-ReeJZwjJS58WmV8/edit?usp=sharing&#34;&gt;Summary&lt;/a&gt;&lt;br&gt;
@@ -225,9 +225,9 @@ renders as
     
     <item>
       <title>Adversarial Reinforcement Learning</title>
-      <link>http://localhost:1313/teaching-papers/adversarial---rl/</link>
+      <link>https://prakashknaikade.github.io/teaching-papers/adversarial---rl/</link>
       <pubDate>Tue, 24 Jan 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-papers/adversarial---rl/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-papers/adversarial---rl/</guid>
       <description>&lt;p&gt;Research papers covered in this post will showcase the landscape of attacks on RL agents and the optimal attack strategies, which is crucial for understanding security threats against the deployed systems. In particular, the research papers will cover optimal attack strategies for test-time, backdoor, and training-time (environment poisoning) attacks on RL agents. These research papers provides better perspective of important problems for developing robust and secure algorithms in sequential decision-making settings. This repo is result of &lt;a href=&#34;https://machineteaching.mpi-sws.org/course-adversarialrl-w21.html&#34;&gt;Course - Adversarial Reinforcement Learning&lt;/a&gt;, I followed at Saarland University.&lt;/p&gt;
 &lt;h2 id=&#34;summaryoverview&#34;&gt;Summary/Overview&lt;/h2&gt;
 &lt;p&gt;Find the summary of following papers 📕&lt;a href=&#34;https://github.com/prakashknaikade/Adversarial-Reinforcement-Learning-Key-Research-Papers&#34;&gt;PDF Here&lt;/a&gt;&lt;/p&gt;

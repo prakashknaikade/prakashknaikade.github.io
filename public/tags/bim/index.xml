@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>BIM | Prakash Naikade</title>
-    <link>http://localhost:1313/tags/bim/</link>
-      <atom:link href="http://localhost:1313/tags/bim/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://prakashknaikade.github.io/tags/bim/</link>
+      <atom:link href="https://prakashknaikade.github.io/tags/bim/index.xml" rel="self" type="application/rss+xml" />
     <description>BIM</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 16 May 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
+      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
       <title>BIM</title>
-      <link>http://localhost:1313/tags/bim/</link>
+      <link>https://prakashknaikade.github.io/tags/bim/</link>
     </image>
     
     <item>
       <title>🌐🏗️ XRAI4AEC Survey Paper Preprint</title>
-      <link>http://localhost:1313/post/survey_preprint/</link>
+      <link>https://prakashknaikade.github.io/post/survey_preprint/</link>
       <pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/post/survey_preprint/</guid>
+      <guid>https://prakashknaikade.github.io/post/survey_preprint/</guid>
       <description>&lt;p&gt;The Architecture, Engineering, and Construction (AEC) industry is at a massive tipping point. Traditional workflows are struggling to keep up with the demands of sustainability, complex building lifecycles, and human-centric design.&lt;/p&gt;
 &lt;p&gt;To bridge this gap, our work investigates the powerful convergence of Extended Reality (XR) and Artificial Intelligence (AI) — a synergy we define as XRAI — alongside advanced 3D scene representation, BIM, Digital Twins, and IoT.&lt;/p&gt;
 &lt;p&gt;💡 TL;DR — Why this matters:
@@ -41,9 +41,9 @@ Instead of looking at XR (spatial computing) and AI (intelligence) as isolated t
     
     <item>
       <title>XRAI for Intelligent and Sustainable AEC: Survey on Integrating Extended Reality and Artificial Intelligence for Human-Centric Built Environments</title>
-      <link>http://localhost:1313/publications/xrai4aec_survey/</link>
+      <link>https://prakashknaikade.github.io/publications/xrai4aec_survey/</link>
       <pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/publications/xrai4aec_survey/</guid>
+      <guid>https://prakashknaikade.github.io/publications/xrai4aec_survey/</guid>
       <description></description>
     </item>
     

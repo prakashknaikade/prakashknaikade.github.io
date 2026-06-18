@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Rehabilitation | Prakash Naikade</title>
-    <link>http://localhost:1313/tags/rehabilitation/</link>
-      <atom:link href="http://localhost:1313/tags/rehabilitation/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://prakashknaikade.github.io/tags/rehabilitation/</link>
+      <atom:link href="https://prakashknaikade.github.io/tags/rehabilitation/index.xml" rel="self" type="application/rss+xml" />
     <description>Rehabilitation</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 15 Jun 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
+      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
       <title>Rehabilitation</title>
-      <link>http://localhost:1313/tags/rehabilitation/</link>
+      <link>https://prakashknaikade.github.io/tags/rehabilitation/</link>
     </image>
     
     <item>
       <title>AI-Driven Virtual Technician for Rehabilitation Therapy</title>
-      <link>http://localhost:1313/teaching-project-ideas/project-idea---tailor/</link>
+      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</link>
       <pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/teaching-project-ideas/project-idea---tailor/</guid>
+      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</guid>
       <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
 &lt;p style=&#39;text-align: justify&#39;&gt;
 AI-Driven Virtual Technician to Translate Therapeutic Intention into Therapeutically Meaningful Parameter Adaptations.  

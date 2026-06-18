@@ -3,7 +3,7 @@
 <!-- Last Published: June 18, 2026 --><html lang="en-us" dir="ltr"
       data-wc-theme-default="dark">
   
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -44,7 +44,7 @@
   <meta name="description" content="This research idea focusses on creating digital version of Disney&#39;s Omnidirectional Floor for VR." />
 
   
-  <link rel="alternate" hreflang="en-us" href="http://localhost:1313/teaching-project-ideas/project-idea---infxrfloor/" />
+  <link rel="alternate" hreflang="en-us" href="https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/" />
 
   
   
@@ -66,7 +66,7 @@
 
   
     
-    <link href="/css/custom.min.1b5d46d6c6d25ceca771f4bd2e4edc4096ff5983cf06ab5e45defd36b37d1066.css" rel="stylesheet" />
+    <link href="/css/custom.min.276e6eb5e84d5188de17b5c518ca9cae50796ce4d4c9a5bd226517f4b8a8d9a7.css" rel="stylesheet" />
   
 
   <script>
@@ -133,6 +133,45 @@
 
 
 
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QNP63QCJT3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag() {
+      dataLayer.push(arguments);
+  }
+
+  function trackOutboundLink(url, target) {
+    gtag('event', 'click', {
+         'event_category': 'outbound',
+         'event_label': url,
+         'transport_type': 'beacon',
+         'event_callback': function () {
+           if (target !== '_blank') {
+             document.location = url;
+           }
+         }
+    });
+    console.debug("Outbound link clicked: " + url);
+  }
+
+  function onClickCallback(event) {
+    if ((event.target.tagName !== 'A') || (event.target.host === window.location.host)) {
+      return;
+    }
+    trackOutboundLink(event.target, event.target.getAttribute('target'));  
+  }
+
+  gtag('js', new Date());
+  gtag('config', 'G-QNP63QCJT3', {});
+  gtag('set', {'cookie_flags': 'SameSite=None;Secure'});
+
+  
+  document.addEventListener('click', onClickCallback, false);
+</script>
+
+
+
 
 
 
@@ -164,7 +203,7 @@
   <link rel="icon" type="image/png" href="/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_32x32_fill_lanczos_center_3.png" />
   <link rel="apple-touch-icon" type="image/png" href="/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_180x180_fill_lanczos_center_3.png" />
 
-  <link rel="canonical" href="http://localhost:1313/teaching-project-ideas/project-idea---infxrfloor/" />
+  <link rel="canonical" href="https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/" />
 
   
   
@@ -190,10 +229,10 @@
     <meta property="twitter:creator" content="@VR_iPrakash" />
   
   <meta property="og:site_name" content="Prakash Naikade" />
-  <meta property="og:url" content="http://localhost:1313/teaching-project-ideas/project-idea---infxrfloor/" />
+  <meta property="og:url" content="https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/" />
   <meta property="og:title" content="∞XR-Floor using Reinforcement Learning | Prakash Naikade" />
-  <meta property="og:description" content="This research idea focusses on creating digital version of Disney&#39;s Omnidirectional Floor for VR." /><meta property="og:image" content="http://localhost:1313/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png" />
-    <meta property="twitter:image" content="http://localhost:1313/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en-us" />
+  <meta property="og:description" content="This research idea focusses on creating digital version of Disney&#39;s Omnidirectional Floor for VR." /><meta property="og:image" content="https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png" />
+    <meta property="twitter:image" content="https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en-us" />
   
     
       <meta
@@ -801,8 +840,8 @@
   
   <script
     defer
-    src="/js/hugo-blox-en.min.js"
-    integrity=""
+    src="/js/hugo-blox-en.min.e5fa931947cac2d947732ea37a770aae2b5bd4a50b6048060cd129b46159a06d.js"
+    integrity="sha256-5fqTGUfKwtlHcy6jencKritb1KULYEgGDNEptGFZoG0="
   ></script>
 
   
@@ -820,6 +859,176 @@
       
       <script async defer src="https://buttons.github.io/buttons.js"></script>
 
+
+
+<link rel="stylesheet" href="/css/hero-particles.min.css">
+
+
+<script defer src="/js/hero-particles.min.js"></script>
+
+
+
+<link rel="stylesheet" href="/css/hero-typewriter.min.css">
+
+
+<script defer src="/js/hero-typewriter.min.js"></script>
+
+
+
+
+
+<link rel="stylesheet" href="/css/scroll-reveal.min.css">
+
+
+
+
+
+<script defer src="/js/scroll-reveal.min.js"></script>
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+      
+    
+  
+    
+      
+      
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Prakash Naikade",
+  "givenName": "Prakash Kondibhau",
+  "familyName": "Naikade",
+  "url": "https:\/\/prakashknaikade.github.io\/",
+  "jobTitle": "XRAI Research Engineer",
+  
+  "affiliation": [
+    
+    {
+      "@type": "Organization",
+      "name": "CREATE, Aalborg University",
+      "url": "https:\/\/www.en.create.aau.dk\/"
+    }
+    ,
+    {
+      "@type": "Organization",
+      "name": "Pioneer Centre for Artificial Intelligence (P1)",
+      "url": "https:\/\/www.aicentre.dk\/"
+    }
+    
+  ],
+  
+  
+  "alumniOf": [
+    
+    {
+      "@type": "EducationalOrganization",
+      "name": "Aalborg University"
+    }
+    ,
+    {
+      "@type": "EducationalOrganization",
+      "name": "Saarland University"
+    }
+    ,
+    {
+      "@type": "EducationalOrganization",
+      "name": "Pune University"
+    }
+    
+  ],
+  
+  "sameAs": [
+    
+    
+      
+      
+    
+      
+      
+        
+      
+    
+      
+      
+        
+      
+    
+      
+      
+        
+      
+    
+      
+      
+        
+      
+    
+      
+      
+        
+      
+    
+    
+    "https:\/\/x.com\/Prakash_XRAI"
+    ,
+    "https:\/\/www.instagram.com\/insta.pkn\/"
+    ,
+    "https:\/\/github.com\/prakashknaikade"
+    ,
+    "https:\/\/www.linkedin.com\/in\/prakashknaikade\/"
+    ,
+    "https:\/\/scholar.google.com\/citations?user=3pyPb_QAAAAJ\u0026hl=en"
+    
+  ],
+  "description": "Prakash Naikade — XRAI Research Engineer at Aalborg University \u0026 Pioneer Centre for AI. Expertise in 3D Computer Vision, Neural Rendering, Radiance Fields, LLMs, VLMs, Generative AI, AR\/VR, and Deep Learning.",
+  "image": "https:\/\/prakashknaikade.github.io\/author/admin/avatar_hu_small.jpg",
+  "knowsAbout": [
+    "(3D) Computer Vision, Graphics", "LLMs, VLMs, GenAI", "AR\/VR, HCI", "Deep\/Machine Learning", "Data Science, AI"
+  ]
+}
+</script>
+
+
+      
+    
+  
+    
+      
+      
+
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Prakash Naikade">
+
+<meta property="og:description" content="Prakash Naikade — XRAI Research Engineer at Aalborg University &amp; Pioneer Centre for AI. Expertise in 3D Computer Vision, Neural Rendering, Radiance Fields, LLMs, VLMs, Generative AI, AR/VR, and Deep Learning.">
+<meta name="description" content="Prakash Naikade — XRAI Research Engineer at Aalborg University &amp; Pioneer Centre for AI. Expertise in 3D Computer Vision, Neural Rendering, Radiance Fields, LLMs, VLMs, Generative AI, AR/VR, and Deep Learning.">
+
+
+
+<meta name="twitter:card" content="summary">
+
+<meta name="twitter:site" content="@VR_iPrakash">
+<meta name="twitter:creator" content="@VR_iPrakash">
+
+
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+
+<link rel="canonical" href="https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/">
+
+
+<meta name="author" content="Prakash Naikade">
+<meta name="generator" content="Hugo 0.128.1">
 
       
     
@@ -1415,7 +1624,7 @@
       <div class="mb-4">
         <div class="mt-1.5 flex items-center gap-1 overflow-hidden text-sm text-gray-500 dark:text-gray-400">
       <div class="whitespace-nowrap transition-colors min-w-[24px] overflow-hidden text-ellipsis hover:text-gray-900 dark:hover:text-gray-100">
-        <a href="http://localhost:1313/teaching-project-ideas/">Teaching-Project-Ideas</a>
+        <a href="https://prakashknaikade.github.io/teaching-project-ideas/">Teaching-Project-Ideas</a>
       </div><svg class="w-3.5 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m8.25 4.5l7.5 7.5l-7.5 7.5"/></svg><div class="whitespace-nowrap font-medium text-gray-700 dark:text-gray-100">∞XR-Floor using Reinforcement Learning</div>
 </div>
 
@@ -1506,7 +1715,7 @@ Then we will discuss, developing a digital version of Disney’s Omnidirectional
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="https://twitter.com/intent/tweet?url=http%3A%2F%2Flocalhost%3A1313%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F&amp;text=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning"
+    href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fprakashknaikade.github.io%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F&amp;text=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning"
     title="X"
     aria-label="X"
     id="share-link-x"
@@ -1524,7 +1733,7 @@ Then we will discuss, developing a digital version of Disney’s Omnidirectional
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="https://www.facebook.com/sharer.php?u=http%3A%2F%2Flocalhost%3A1313%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F&amp;t=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning"
+    href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fprakashknaikade.github.io%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F&amp;t=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning"
     title="Facebook"
     aria-label="Facebook"
     id="share-link-facebook"
@@ -1544,7 +1753,7 @@ Then we will discuss, developing a digital version of Disney’s Omnidirectional
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="mailto:?subject=%E2%88%9EXR-Floor%20using%20Reinforcement%20Learning&amp;body=http%3A%2F%2Flocalhost%3A1313%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F"
+    href="mailto:?subject=%E2%88%9EXR-Floor%20using%20Reinforcement%20Learning&amp;body=https%3A%2F%2Fprakashknaikade.github.io%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F"
     title="Email"
     aria-label="Email"
     id="share-link-email"
@@ -1562,7 +1771,7 @@ Then we will discuss, developing a digital version of Disney’s Omnidirectional
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="https://www.linkedin.com/shareArticle?url=http%3A%2F%2Flocalhost%3A1313%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F&amp;title=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning"
+    href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fprakashknaikade.github.io%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F&amp;title=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning"
     title="LinkedIn"
     aria-label="LinkedIn"
     id="share-link-linkedin"
@@ -1580,7 +1789,7 @@ Then we will discuss, developing a digital version of Disney’s Omnidirectional
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="whatsapp://send?text=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning%20http%3A%2F%2Flocalhost%3A1313%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F"
+    href="whatsapp://send?text=%E2%88%9EXR-Floor&#43;using&#43;Reinforcement&#43;Learning%20https%3A%2F%2Fprakashknaikade.github.io%2Fteaching-project-ideas%2Fproject-idea---infxrfloor%2F"
     title="WhatsApp"
     aria-label="WhatsApp"
     id="share-link-whatsapp"
@@ -1630,7 +1839,7 @@ Then we will discuss, developing a digital version of Disney’s Omnidirectional
       Authors
     </div>
     <div class="font-semibold leading-6 text-neutral-800 dark:text-neutral-300">
-      <a href="http://localhost:1313/" class="no-underline">
+      <a href="https://prakashknaikade.github.io/" class="no-underline">
       Prakash Naikade
       </a>
     </div>

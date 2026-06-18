@@ -1,0 +1,60 @@
+/* Hero Typewriter — Character reveal animation styles */
+
+/* Hide typewriter elements until JS activates them */
+[data-typewriter] {
+  visibility: hidden;
+  opacity: 1;
+}
+
+/* Individual character spans */
+.tw-char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.18s ease, transform 0.22s ease;
+}
+
+.tw-char.tw-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Typing cursor */
+.tw-cursor {
+  display: inline-block;
+  font-weight: 300;
+  color: #318bf7;
+  margin-left: 1px;
+  animation: none;
+}
+
+.tw-cursor-blink {
+  animation: tw-blink 0.5s step-end infinite;
+}
+
+.tw-cursor-fade {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: none;
+}
+
+@keyframes tw-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Reduced motion: show everything immediately */
+@media (prefers-reduced-motion: reduce) {
+  [data-typewriter] {
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .tw-char {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .tw-cursor {
+    display: none !important;
+  }
+}

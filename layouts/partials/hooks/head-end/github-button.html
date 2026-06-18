@@ -1,2 +1,32 @@
 <script async defer src="https://buttons.github.io/buttons.js"></script>
 
+{{/* Phase 1: Hero Particles */}}
+{{ $particlesCss := resources.Get "css/hero-particles.css" | minify }}
+<link rel="stylesheet" href="{{ $particlesCss.RelPermalink }}">
+
+{{ $particlesJs := resources.Get "js/hero-particles.js" | minify }}
+<script defer src="{{ $particlesJs.RelPermalink }}"></script>
+
+{{/* Phase 1: Hero Typewriter */}}
+{{ $typewriterCss := resources.Get "css/hero-typewriter.css" | minify }}
+<link rel="stylesheet" href="{{ $typewriterCss.RelPermalink }}">
+
+{{ $typewriterJs := resources.Get "js/hero-typewriter.js" | minify }}
+<script defer src="{{ $typewriterJs.RelPermalink }}"></script>
+
+{{/* Phase 4: Scroll Reveal */}}
+{{ $scrollRevealCss := resources.Get "css/scroll-reveal.css" }}
+{{ if $scrollRevealCss }}
+{{ $scrollRevealCss = $scrollRevealCss | minify }}
+<link rel="stylesheet" href="{{ $scrollRevealCss.RelPermalink }}">
+{{ end }}
+
+{{ $scrollRevealJs := resources.Get "js/scroll-reveal.js" }}
+{{ if $scrollRevealJs }}
+{{ $scrollRevealJs = $scrollRevealJs | minify }}
+<script defer src="{{ $scrollRevealJs.RelPermalink }}"></script>
+{{ end }}
+
+{{/* Phase 5: Font preconnect */}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

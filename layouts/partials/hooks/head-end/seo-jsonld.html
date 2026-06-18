@@ -1,0 +1,55 @@
+{{/* SEO JSON-LD Structured Data — Person schema for Google's Knowledge Panel */}}
+{{ $author := "admin" }}
+{{ $person_page := site.GetPage (printf "/authors/%s" $author) }}
+{{ if $person_page }}
+{{ $person := $person_page.Params }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{ $person_page.Title }}",
+  {{ with $person.first_name }}"givenName": "{{ . }}",{{ end }}
+  {{ with $person.last_name }}"familyName": "{{ . }}",{{ end }}
+  "url": "{{ site.BaseURL }}",
+  {{ with $person.role }}"jobTitle": "{{ . }}",{{ end }}
+  {{ with $person.organizations }}
+  "affiliation": [
+    {{ range $i, $org := . }}{{ if $i }},{{ end }}
+    {
+      "@type": "Organization",
+      "name": "{{ $org.name }}"{{ with $org.url }},
+      "url": "{{ . }}"{{ end }}
+    }
+    {{ end }}
+  ],
+  {{ end }}
+  {{ with $person.education }}
+  "alumniOf": [
+    {{ range $i, $edu := . }}{{ if $i }},{{ end }}
+    {
+      "@type": "EducationalOrganization",
+      "name": "{{ $edu.institution }}"
+    }
+    {{ end }}
+  ],
+  {{ end }}
+  "sameAs": [
+    {{ $profiles := slice }}
+    {{ range $person.profiles }}
+      {{ $url := .url | default .link }}
+      {{ if and $url (hasPrefix $url "http") }}
+        {{ $profiles = $profiles | append $url }}
+      {{ end }}
+    {{ end }}
+    {{ range $i, $url := $profiles }}{{ if $i }},{{ end }}
+    "{{ $url }}"
+    {{ end }}
+  ],
+  {{ with site.Params.marketing.seo.description }}"description": "{{ . }}",{{ end }}
+  "image": "{{ site.BaseURL }}author/admin/avatar_hu_small.jpg",
+  "knowsAbout": [
+    {{ range $i, $interest := $person.interests }}{{ if $i }}, {{ end }}"{{ $interest }}"{{ end }}
+  ]
+}
+</script>
+{{ end }}
