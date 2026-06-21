@@ -56,25 +56,17 @@ sections:
 
           <div class="logo-section">
             <div class="logo-row">
-              <img src="/uploads/AX_Logo.png" alt="AI Xpertise Lab">
-              <img src="/uploads/vap.png" alt="VAP Lab">
-              <img src="/uploads/aau.png" alt="Aalborg University">
-              <img src="/uploads/PCAI.png" alt="PCAI">
+              <img src="/uploads/AX_Logo.png" class="logo-ax" alt="AI Xpertise Lab">
+              <img src="/uploads/vap.png" class="logo-vap" alt="VAP Lab">
+              <img src="/uploads/aau.png" class="logo-aau" alt="Aalborg University">
+              <img src="/uploads/PCAI.png" class="logo-pcai" alt="PCAI">
             </div>
 
-            <div class="mt-6 flex flex-wrap justify-center items-center gap-4 md:gap-6">
-              <div class="logo-container">
-                <img src="/uploads/logo_SPPU.png" class="h-16 md:h-20 object-contain transition-transform duration-300 hover:scale-125" alt="Pune University">
-              </div>
-              <div class="logo-container">
-                <img src="/uploads/Logo_UDS.png" class="h-12 md:h-16 object-contain transition-transform duration-300 hover:scale-125" alt="Saarland University">
-              </div>
-              <div class="logo-container">
-                <img src="/uploads/mpi_logo.svg" class="h-12 md:h-16 object-contain transition-transform duration-300 hover:scale-125 md:hover:scale-150" alt="Max Planck Institute">
-              </div>
-              <div class="logo-container">
-                <img src="/uploads/Logo_AWSi.svg" class="h-12 md:h-16 object-contain transition-transform duration-300 hover:scale-125 md:hover:scale-150" alt="August-Wilhelm Scheer Institute">
-              </div>
+            <div class="logo-row">
+              <img src="/uploads/logo_SPPU.png" class="logo-sppu" alt="Pune University">
+              <img src="/uploads/Logo_UDS.png" class="logo-uds" alt="Saarland University">
+              <img src="/uploads/mpi_logo.svg" class="logo-mpi" alt="Max Planck Institute">
+              <img src="/uploads/Logo_AWSi.svg" class="logo-awsi" alt="August-Wilhelm Scheer Institute">
             </div>
           </div>
 

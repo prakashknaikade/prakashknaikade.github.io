@@ -55,30 +55,66 @@
 
 .logo-section {
   @apply max-w-4xl mx-auto;
-  display: grid;
-  row-gap: 0.01rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
 }
 
 .logo-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 0.05rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
   justify-items: center;
   align-items: center;
 }
 
 .logo-row img {
-  width: clamp(140px, 18vw, 220px);
-  height: clamp(60px, 11vw, 120px);
+  width: auto;
+  max-width: 100%;
   object-fit: contain;
-  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Individual sizing to balance visual weights (circular vs landscape) */
+.logo-row img.logo-ax {
+  height: 80px;
+}
+
+.logo-row img.logo-vap {
+  height: 80px;
+}
+
+.logo-row img.logo-aau {
+  height: 85px;
+}
+
+.logo-row img.logo-pcai {
+  height: 50px;
+}
+
+.logo-row img.logo-sppu {
+  height: 90px;
+}
+
+.logo-row img.logo-uds {
+  height: 58px;
+}
+
+.logo-row img.logo-mpi {
+  height: 78px;
+}
+
+.logo-row img.logo-awsi {
+  height: 52px;
 }
 
 .logo-row img:hover,
 .logo-row img:focus-visible {
-  transform: scale(1.5);
+  transform: scale(1.1);
 }
 
+/* Restore original colors with standard brightness/contrast boost in dark mode */
 :root.dark .logo-row img {
   filter: brightness(1.35) contrast(1.15);
 }
@@ -119,15 +155,67 @@ gradio-app {
   }
 }
 
-/* Logo grid: better spacing on small screens */
-@media (max-width: 480px) {
-  .logo-row {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0.5rem;
+/* Logo grid: responsive scaling on tablet & mobile */
+@media (max-width: 768px) {
+  .logo-section {
+    gap: 1rem;
+    padding: 0.75rem 0;
   }
-  .logo-row img {
-    width: clamp(100px, 30vw, 160px);
-    height: clamp(40px, 10vw, 80px);
+  .logo-row {
+    gap: 0.75rem;
+  }
+  
+  /* Tall/Square logos on tablet */
+  .logo-row img.logo-ax,
+  .logo-row img.logo-vap,
+  .logo-row img.logo-mpi {
+    height: 56px;
+  }
+  .logo-row img.logo-aau {
+    height: 60px;
+  }
+  .logo-row img.logo-sppu {
+    height: 64px;
+  }
+  
+  /* Wide landscape logos on tablet */
+  .logo-row img.logo-pcai,
+  .logo-row img.logo-awsi {
+    height: 35px;
+  }
+  .logo-row img.logo-uds {
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-section {
+    gap: 0.6rem;
+  }
+  .logo-row {
+    gap: 0.4rem;
+  }
+  
+  /* Tall/Square logos on mobile */
+  .logo-row img.logo-ax,
+  .logo-row img.logo-vap,
+  .logo-row img.logo-mpi {
+    height: 40px;
+  }
+  .logo-row img.logo-aau {
+    height: 42px;
+  }
+  .logo-row img.logo-sppu {
+    height: 46px;
+  }
+  
+  /* Wide landscape logos on mobile */
+  .logo-row img.logo-pcai,
+  .logo-row img.logo-awsi {
+    height: 25px;
+  }
+  .logo-row img.logo-uds {
+    height: 28px;
   }
 }
 
@@ -261,5 +349,16 @@ nav.fixed,
   }
   .cv-download-btn::after {
     animation: none !important;
+  }
+}
+
+/* Reduce space between name card/social icons and About Me section on mobile */
+@media (max-width: 768px) {
+  .resume-biography {
+    gap: 1rem !important;
+  }
+  .resume-biography #about-me,
+  .resume-biography .bio-text h2:first-of-type {
+    margin-top: 0.5rem !important;
   }
 }
