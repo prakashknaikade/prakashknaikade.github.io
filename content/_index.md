@@ -116,18 +116,19 @@ sections:
 
   - block: markdown
     id: ama
+    design:
+      columns: '1'
     content:
       title: '💬 Ask Me Anything'
       subtitle: ''
       text:
-        Want to Learn More About Me - Type your questions below!
+        <p class="text-center">Want to Learn More About Me - Type your questions below!</p>
 
-        <script
-          type="module"
-          src="https://gradio.s3-us-west-2.amazonaws.com/6.19.0/gradio.js"
-        ></script>
-
-        <gradio-app src="https://prakashknaikade-ask-about-me.hf.space"></gradio-app>
+        <iframe
+          src="https://prakashknaikade-ask-about-me.hf.space"
+          class="ama-iframe"
+          title="Ask About Me Chatbot"
+        ></iframe>
 
 
 ---

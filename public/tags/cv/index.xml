@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CV | Prakash Naikade</title><link>https://prakashknaikade.github.io/tags/cv/</link><atom:link href="https://prakashknaikade.github.io/tags/cv/index.xml" rel="self" type="application/rss+xml"/><description>CV</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 23 Aug 2023 00:00:00 +0000</lastBuildDate><image><url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url><title>CV</title><link>https://prakashknaikade.github.io/tags/cv/</link></image><item><title>Human Action Recognition (HAR)</title><link>https://prakashknaikade.github.io/project/har/</link><pubDate>Wed, 23 Aug 2023 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/har/</guid><description>&lt;p>Investigating the performance of different deep learning models and their ensembles used for HAR in still images.&lt;/p></description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CV | Prakash Naikade</title>
+    <link>https://prakashknaikade.github.io/tags/cv/</link>
+      <atom:link href="https://prakashknaikade.github.io/tags/cv/index.xml" rel="self" type="application/rss+xml" />
+    <description>CV</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 23 Aug 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
+      <title>CV</title>
+      <link>https://prakashknaikade.github.io/tags/cv/</link>
+    </image>
+    
+    <item>
+      <title>Human Action Recognition (HAR)</title>
+      <link>https://prakashknaikade.github.io/project/har/</link>
+      <pubDate>Wed, 23 Aug 2023 00:00:00 +0000</pubDate>
+      <guid>https://prakashknaikade.github.io/project/har/</guid>
+      <description>&lt;p&gt;Investigating the performance of different deep learning models and their ensembles used for HAR in still images.&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

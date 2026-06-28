@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>3D AI | Prakash Naikade</title><link>https://prakashknaikade.github.io/tags/3d-ai/</link><atom:link href="https://prakashknaikade.github.io/tags/3d-ai/index.xml" rel="self" type="application/rss+xml"/><description>3D AI</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate><image><url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url><title>3D AI</title><link>https://prakashknaikade.github.io/tags/3d-ai/</link></image><item><title>3D AI</title><link>https://prakashknaikade.github.io/project/3d-ai/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/3d-ai/</guid><description>&lt;p>In this repo I implement basic 3D Computer Vision (3D CV), Graphics and 3D AI techniques for learning purpose.&lt;/p></description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>3D AI | Prakash Naikade</title>
+    <link>https://prakashknaikade.github.io/tags/3d-ai/</link>
+      <atom:link href="https://prakashknaikade.github.io/tags/3d-ai/index.xml" rel="self" type="application/rss+xml" />
+    <description>3D AI</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
+      <title>3D AI</title>
+      <link>https://prakashknaikade.github.io/tags/3d-ai/</link>
+    </image>
+    
+    <item>
+      <title>3D AI</title>
+      <link>https://prakashknaikade.github.io/project/3d-ai/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://prakashknaikade.github.io/project/3d-ai/</guid>
+      <description>&lt;p&gt;In this repo I implement basic 3D Computer Vision (3D CV), Graphics and 3D AI techniques for learning purpose.&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
