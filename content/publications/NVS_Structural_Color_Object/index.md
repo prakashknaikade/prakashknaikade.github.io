@@ -35,7 +35,7 @@ links:
   url: https://docs.google.com/document/d/1IMOpld9faVMp8x5954oXtiilKbkpOWkpS6IolxX22WU/edit?usp=sharing
 - name: Demo 
   url: https://prakashknaikade.github.io/StructColorPaintingViewer/
-url_project: '/publications/nvs_structural_color_object/'
+url_project: ''
 url_pdf: 'https://doi.org/10.5281/zenodo.20258767'
 url_code: ''
 url_dataset: 'https://www.dropbox.com/scl/fo/9btslfn5y71lb6ct4jy62/AJ-6C-8QmycAND85arMPBDQ?rlkey=tqq444p2k608el58aoq5tzbvf&e=1&st=qcq9xn97&dl=0'
@@ -52,14 +52,13 @@ image:
   caption: ''
   focal_point: 'Smart'
   preview_only: true
-  resampleFilter: 
 
 # Associated Projects (optional).
 #   Associate this publication with one or more of your projects.
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `internal-project` references `content/project/internal-project/index.md`.
 #   Otherwise, set `projects: []`.
-projects:
+projects: []
 
 # Slides (optional).
 #   Associate this publication with Markdown slides.
@@ -71,9 +70,6 @@ show_date: true
 reading_time: false
 pager: false
 show_breadcrumb: true
-header:
-  navbar:
-    enable: true
 ---
 
 ### Abstract

@@ -1,33 +1,9 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Behaviour Change | Prakash Naikade</title>
-    <link>https://prakashknaikade.github.io/tags/behaviour-change/</link>
-      <atom:link href="https://prakashknaikade.github.io/tags/behaviour-change/index.xml" rel="self" type="application/rss+xml" />
-    <description>Behaviour Change</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Jul 2025 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
-      <title>Behaviour Change</title>
-      <link>https://prakashknaikade.github.io/tags/behaviour-change/</link>
-    </image>
-    
-    <item>
-      <title>XRAI (VR/MR and GenAI) for Strengthening Mental Resilience</title>
-      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</link>
-      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</guid>
-      <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
-&lt;p style=&#39;text-align: justify&#39;&gt;
-The research idea focuses on VR Exposure Therapy using Virtual Reality (VR), Large Language Models (LLMs), Vision-Language Models (VLMs), and Generative AI for 3D asset creation, while exploring the following research questions addressing &#34;XR and GenAI for Mental Health (Behaviour Change)&#34;:  
-&lt;ol&gt;
-&lt;li&gt;How effective is VR in inducing behaviour change, based on empirical studies?&lt;/li&gt;
-&lt;li&gt;Are current 3D Generative AI techniques useful for creating 3D virtual environments and assets for inducing behaviour change use cases? How can they be improved?&lt;/li&gt;
-&lt;li&gt;Are current LLM-based models suitable for creating Agentic Chatbots that help induce behaviour change? How can we enhance them to enable more empathetic and effective conversations for this purpose?&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3 id=&#34;deatiled-proposal-slideshttpsdocsgooglecompresentationd18aocgnsdz2j7o-xy58tjrvcce_rshnibw6u-xbcslfgedituspsharing&#34;&gt;📊&lt;a href=&#34;https://docs.google.com/presentation/d/18AOcgnSDz2j7O-xY58TjRvcce_RshNiBW6U-XBCSlfg/edit?usp=sharing&#34;&gt;Deatiled Proposal Slides&lt;/a&gt;👈&lt;/h3&gt;
-</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Behaviour Change | Prakash Naikade</title><link>https://prakashknaikade.github.io/tags/behaviour-change/</link><atom:link href="https://prakashknaikade.github.io/tags/behaviour-change/index.xml" rel="self" type="application/rss+xml"/><description>Behaviour Change</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Jul 2025 00:00:00 +0000</lastBuildDate><image><url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url><title>Behaviour Change</title><link>https://prakashknaikade.github.io/tags/behaviour-change/</link></image><item><title>XRAI (VR/MR and GenAI) for Strengthening Mental Resilience</title><link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</link><pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</guid><description>&lt;h3 id="summary">📄Summary&lt;/h3>
+&lt;p style='text-align: justify'>
+The research idea focuses on VR Exposure Therapy using Virtual Reality (VR), Large Language Models (LLMs), Vision-Language Models (VLMs), and Generative AI for 3D asset creation, while exploring the following research questions addressing "XR and GenAI for Mental Health (Behaviour Change)":
+&lt;ol>
+&lt;li>How effective is VR in inducing behaviour change, based on empirical studies?&lt;/li>
+&lt;li>Are current 3D Generative AI techniques useful for creating 3D virtual environments and assets for inducing behaviour change use cases? How can they be improved?&lt;/li>
+&lt;li>Are current LLM-based models suitable for creating Agentic Chatbots that help induce behaviour change? How can we enhance them to enable more empathetic and effective conversations for this purpose?&lt;/li>
+&lt;/ol>
+&lt;h3 id="deatiled-proposal-slideshttpsdocsgooglecompresentationd18aocgnsdz2j7o-xy58tjrvcce_rshnibw6u-xbcslfgedituspsharing">📊&lt;a href="https://docs.google.com/presentation/d/18AOcgnSDz2j7O-xY58TjRvcce_RshNiBW6U-XBCSlfg/edit?usp=sharing">Deatiled Proposal Slides&lt;/a>👈&lt;/h3></description></item></channel></rss>

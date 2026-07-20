@@ -1,1127 +1,764 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Prakash Naikade</title>
-    <link>https://prakashknaikade.github.io/</link>
-      <atom:link href="https://prakashknaikade.github.io/index.xml" rel="self" type="application/rss+xml" />
-    <description>Prakash Naikade</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url>
-      <title>Prakash Naikade</title>
-      <link>https://prakashknaikade.github.io/</link>
-    </image>
-    
-    <item>
-      <title>🌐🏗️ XRAI4AEC Survey Paper Preprint</title>
-      <link>https://prakashknaikade.github.io/post/survey_preprint/</link>
-      <pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/post/survey_preprint/</guid>
-      <description>&lt;p&gt;The Architecture, Engineering, and Construction (AEC) industry is at a massive tipping point. Traditional workflows are struggling to keep up with the demands of sustainability, complex building lifecycles, and human-centric design.&lt;/p&gt;
-&lt;p&gt;To bridge this gap, our work investigates the powerful convergence of Extended Reality (XR) and Artificial Intelligence (AI) — a synergy we define as XRAI — alongside advanced 3D scene representation, BIM, Digital Twins, and IoT.&lt;/p&gt;
-&lt;p&gt;💡 TL;DR — Why this matters:
-Instead of looking at XR (spatial computing) and AI (intelligence) as isolated tools, this paper provides a unified blueprint for merging them. By combining the immersive power of XR with the analytical, generative power of AI, we can transition from static digital models to truly autonomous, sustainable, and human-centered built environments.&lt;/p&gt;
-&lt;p&gt;📌 Key Contributions &amp;amp; Takeaways:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;ᯅ+🤖 The XRAI Taxonomy: A structured breakdown of how XR and AI integrate, emphasizing advanced 3D scene representation for precise digital building reconstruction.&lt;/li&gt;
-&lt;li&gt;🏬 Next-Gen Digital Twins: XRAI-enhanced BIM and Digital Twin workflows designed for intelligent, closed-loop building lifecycle management.&lt;/li&gt;
-&lt;li&gt;🏬↔️🧑‍💻↔️🖥️ The HCI–HBI Framework: Introduction of a novel framework spanning Human-Computer Interaction (HCI) to Human-Building Interaction (HBI) to keep cognitive comfort and human needs at the center of smart buildings.&lt;/li&gt;
-&lt;li&gt;֎ Cutting-Edge Tech Integration: A deep dive into how Large Language Models (LLMs), Vision-Language Models (VLMs), Generative AI, and autonomous agents are transforming intelligent building systems.&lt;/li&gt;
-&lt;li&gt;♻️ Sustainability &amp;amp; Circularity: Frameworks to utilize intelligent systems for reducing carbon footprints and designing for circular AEC ecosystems.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;🚀 Our ultimate goal is to provide researchers, practitioners, and policymakers at the intersection of AEC, AI, and XR with a definitive guide to advance integrated XRAI-driven AEC workflows toward more intelligent, sustainable, circular, and human-centered built environments across the full building lifecycle.&lt;/p&gt;
-&lt;p&gt;🔗 Preprint: &lt;a href=&#34;https://zenodo.org/records/20283895&#34;&gt;https://zenodo.org/records/20283895&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;💻 GitHub Repo: &lt;a href=&#34;https://github.com/prakashknaikade/Awesome-XRAI-for-Architecture&#34;&gt;https://github.com/prakashknaikade/Awesome-XRAI-for-Architecture&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;🌐 Project Page: &lt;a href=&#34;https://prakashknaikade.github.io/Awesome-XRAI-for-Architecture/&#34;&gt;https://prakashknaikade.github.io/Awesome-XRAI-for-Architecture/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;🗣️ Feedback, discussions, and collaboration opportunities are very welcome.&lt;/p&gt;
-&lt;p&gt;#XRAI4AEC&lt;/p&gt;
-&lt;p&gt;#XR #AI #AEC #DigitalTwins #BIM #GenerativeAI #LLM #ComputerVision #SmartBuildings #Sustainability #HumanCenteredAI #Architecture #Construction #SpatialComputing&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>XRAI for Intelligent and Sustainable AEC: Survey on Integrating Extended Reality and Artificial Intelligence for Human-Centric Built Environments</title>
-      <link>https://prakashknaikade.github.io/publications/xrai4aec_survey/</link>
-      <pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/publications/xrai4aec_survey/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>🏛 Starting PhD</title>
-      <link>https://prakashknaikade.github.io/post/phd_start/</link>
-      <pubDate>Fri, 15 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/post/phd_start/</guid>
-      <description>&lt;p&gt;As a doctoral fellow, I am researching new paradigms at the intersection of XRAI and AEC Industry (Buildings and Spaces) at the AI:Xpertise Lab, as part of &lt;a href=https://www.en.aix.aau.dk/&gt;AI:X Labs&lt;/a&gt;, &lt;a href=https://vap.aau.dk/&gt;VAP Lab&lt;/a&gt;, and &lt;a href=https://www.aicentre.dk/&gt;Pioneer Centre for AI (P1)&lt;/a&gt;, at Aalborg University (AAU). I am working on XRAI4AEC, under the supervision of &lt;a href=https://vbn.aau.dk/en/persons/anmo&gt;Prof. Andreas Møgelmose&lt;/a&gt;, &lt;a href=https://vbn.aau.dk/en/persons/elm&gt;Prof. Kasper Elmholdt&lt;/a&gt; and &lt;a href=https://vbn.aau.dk/en/persons/tbm&gt;Prof. Thomas Moeslund&lt;/a&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>∞XR-Floor using Reinforcement Learning</title>
-      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/</link>
-      <pubDate>Sat, 05 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/</guid>
-      <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
-&lt;p style=&#39;text-align: justify&#39;&gt;
-We will begin by discussing the SwitchAR paper, followed by an analysis of its limitations and potential areas for improvement.  
-&lt;p style=&#39;text-align: justify&#39;&gt;
-Then we will discuss, developing a digital version of Disney’s Omnidirectional Floor for Virtual Reality (VR), enabling users to freely navigate their virtual environments, even when their physical space is constrained. The goal is to enhance immersion and mobility in VR experiences by decoupling virtual movement from real-world spatial limitations.  
-&lt;h3 id=&#34;deatiled-proposal-slideshttpsdocsgooglecompresentationd1aif-00yqzzmoqfivhd_-dh4mnexwasn5wiuosdkgd_cedituspsharing&#34;&gt;📊&lt;a href=&#34;https://docs.google.com/presentation/d/1AIf-00YqzZmOqfivHD_-DH4mNExwASN5wiUOsdkGD_c/edit?usp=sharing&#34;&gt;Deatiled Proposal Slides&lt;/a&gt;👈&lt;/h3&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>XRAI (VR/MR and GenAI) for Strengthening Mental Resilience</title>
-      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</link>
-      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</guid>
-      <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
-&lt;p style=&#39;text-align: justify&#39;&gt;
-The research idea focuses on VR Exposure Therapy using Virtual Reality (VR), Large Language Models (LLMs), Vision-Language Models (VLMs), and Generative AI for 3D asset creation, while exploring the following research questions addressing &#34;XR and GenAI for Mental Health (Behaviour Change)&#34;:  
-&lt;ol&gt;
-&lt;li&gt;How effective is VR in inducing behaviour change, based on empirical studies?&lt;/li&gt;
-&lt;li&gt;Are current 3D Generative AI techniques useful for creating 3D virtual environments and assets for inducing behaviour change use cases? How can they be improved?&lt;/li&gt;
-&lt;li&gt;Are current LLM-based models suitable for creating Agentic Chatbots that help induce behaviour change? How can we enhance them to enable more empathetic and effective conversations for this purpose?&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3 id=&#34;deatiled-proposal-slideshttpsdocsgooglecompresentationd18aocgnsdz2j7o-xy58tjrvcce_rshnibw6u-xbcslfgedituspsharing&#34;&gt;📊&lt;a href=&#34;https://docs.google.com/presentation/d/18AOcgnSDz2j7O-xY58TjRvcce_RshNiBW6U-XBCSlfg/edit?usp=sharing&#34;&gt;Deatiled Proposal Slides&lt;/a&gt;👈&lt;/h3&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>AI-Driven Virtual Technician for Rehabilitation Therapy</title>
-      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</link>
-      <pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</guid>
-      <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
-&lt;p style=&#39;text-align: justify&#39;&gt;
-AI-Driven Virtual Technician to Translate Therapeutic Intention into Therapeutically Meaningful Parameter Adaptations.  
-&lt;h3 id=&#34;deatiled-proposal-slideshttpsdocsgooglecompresentationd116mubbq295yubtxr9xrg2ix0-jmvk1cvjhgpxtvdrwiedituspsharing&#34;&gt;📊&lt;a href=&#34;https://docs.google.com/presentation/d/116MUbBq295yUbTXR9Xrg2IX0-JmvK1CvjhgPxtvdRwI/edit?usp=sharing&#34;&gt;Deatiled Proposal Slides&lt;/a&gt;👈&lt;/h3&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Research-Papers-I-Read</title>
-      <link>https://prakashknaikade.github.io/teaching-papers/papers-i-read/</link>
-      <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/teaching-papers/papers-i-read/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;1. Deep SDF: Learning Continuous Signed Distance Functions for Shape Rpresenation&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/1udUH-WdQ4v0ppn-bfJ9z88fzgRsf-OLtVQiHN6-0J8U/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
-📄&lt;a href=&#34;https://docs.google.com/document/d/1XZ1gnhGe7bfzX2czAZD-mEdv1AO-ReeJZwjJS58WmV8/edit?usp=sharing&#34;&gt;Summary&lt;/a&gt;&lt;br&gt;
-📕&lt;a href=&#34;https://github.com/prakashknaikade/Papers-I-Read/blob/main/DeepSDF-Paper.pdf&#34;&gt;Slides PDF&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2. AI for Sports: Human Pose Estimation&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/1-VMXXwFR4J82L5layvPSJP0heatgAtK7K1EofiGqQMk/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
-📕&lt;a href=&#34;https://github.com/prakashknaikade/Papers-I-Read/blob/main/Human-Pose-Estimation.pdf&#34;&gt;Slides PDF&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;3. Long-term Human Motion Prediction with Scene Context&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/10P0n_EZwk827FkWQeI44FV-Mlb6AuPsFLurdDrRx044/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
-📕&lt;a href=&#34;https://github.com/prakashknaikade/Papers-I-Read/blob/main/Human-Motion-Prediction.pdf&#34;&gt;Slides PDF&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;4. PoseFix: Correcting 3D Human Poses with Natural Language&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/1jE2Zc8Ueu7j_OIatv_rX5NXx_ZDzOHFM-uT8zR0wXuE/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
-📕&lt;a href=&#34;https://github.com/prakashknaikade/Papers-I-Read/blob/main/PoseFix_Correcting-3D-Human-Poses-with-Natural-Language.pdf&#34;&gt;Slides PDF&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;5. Corrosion Detection and Progression Using Computer Vision&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/1p5_GP-2I3Xcrr7mnqhqKObg4vnVu748Lj4mHklMTNmY/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
-📕&lt;a href=&#34;https://github.com/prakashknaikade/Papers-I-Read/blob/main/Corrosion-Detection-Progression.pdf&#34;&gt;Slides PDF&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;6. Tactics of Adversarial Attack on Deep Reinforcement Learning Agents&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/1NUTt2sTfjFomFExOQq-drZO9952O-M3a1ZGqW_3T0yA/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
-📄&lt;a href=&#34;https://docs.google.com/document/d/15iwZdcUc9Hu-aFiqMJGGu1xa3VtuRQSsTXEX-lqQq7A/edit?usp=sharing&#34;&gt;Summary&lt;/a&gt;&lt;br&gt;
-📕&lt;a href=&#34;https://github.com/prakashknaikade/Papers-I-Read/blob/main/Tactics-of-Adversarial-Attack-on-Deep-Reinforcement-Learning-Agents.pdf&#34;&gt;Slides PDF&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;7. Novel View Synthesis using Radiance Field Methods: NeRF, Instant-NGP, and Point-NeRF&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/1HAcz7obNXgOj83u2HZmXaANHG31Tw3cxV1-rgsaYjNU/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;br&gt;
-📄&lt;a href=&#34;https://docs.google.com/document/d/17CSlwpDOUsOxYRQORyJD1kulTe65ThQrZurt7QAY4Sw/edit?usp=sharing&#34;&gt;Summary Point-NeRF&lt;/a&gt;&lt;br&gt;
-📕&lt;a href=&#34;https://github.com/prakashknaikade/Papers-I-Read/blob/main/NVS.pdf&#34;&gt;Slides PDF&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;8. Image Segmentation&lt;/strong&gt;&lt;br&gt;
-📊&lt;a href=&#34;https://docs.google.com/presentation/d/1R2d0DbDtksIsuWOg0raSDoZ0KM9SRyISUG6hIzKynwA/edit?usp=sharing&#34;&gt;Slides&lt;/a&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Prakash Naikade</title><link>https://prakashknaikade.github.io/</link><atom:link href="https://prakashknaikade.github.io/index.xml" rel="self" type="application/rss+xml"/><description>Prakash Naikade</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url><title>Prakash Naikade</title><link>https://prakashknaikade.github.io/</link></image><item><title>🌐🏗️ XRAI4AEC Survey Paper Preprint</title><link>https://prakashknaikade.github.io/post/survey_preprint/</link><pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/post/survey_preprint/</guid><description>&lt;p>The Architecture, Engineering, and Construction (AEC) industry is at a massive tipping point. Traditional workflows are struggling to keep up with the demands of sustainability, complex building lifecycles, and human-centric design.&lt;/p>
+&lt;p>To bridge this gap, our work investigates the powerful convergence of Extended Reality (XR) and Artificial Intelligence (AI) — a synergy we define as XRAI — alongside advanced 3D scene representation, BIM, Digital Twins, and IoT.&lt;/p>
+&lt;p>💡 TL;DR — Why this matters:
+Instead of looking at XR (spatial computing) and AI (intelligence) as isolated tools, this paper provides a unified blueprint for merging them. By combining the immersive power of XR with the analytical, generative power of AI, we can transition from static digital models to truly autonomous, sustainable, and human-centered built environments.&lt;/p>
+&lt;p>📌 Key Contributions &amp;amp; Takeaways:&lt;/p>
+&lt;ul>
+&lt;li>ᯅ+🤖 The XRAI Taxonomy: A structured breakdown of how XR and AI integrate, emphasizing advanced 3D scene representation for precise digital building reconstruction.&lt;/li>
+&lt;li>🏬 Next-Gen Digital Twins: XRAI-enhanced BIM and Digital Twin workflows designed for intelligent, closed-loop building lifecycle management.&lt;/li>
+&lt;li>🏬↔️🧑‍💻↔️🖥️ The HCI–HBI Framework: Introduction of a novel framework spanning Human-Computer Interaction (HCI) to Human-Building Interaction (HBI) to keep cognitive comfort and human needs at the center of smart buildings.&lt;/li>
+&lt;li>֎ Cutting-Edge Tech Integration: A deep dive into how Large Language Models (LLMs), Vision-Language Models (VLMs), Generative AI, and autonomous agents are transforming intelligent building systems.&lt;/li>
+&lt;li>♻️ Sustainability &amp;amp; Circularity: Frameworks to utilize intelligent systems for reducing carbon footprints and designing for circular AEC ecosystems.&lt;/li>
+&lt;/ul>
+&lt;p>🚀 Our ultimate goal is to provide researchers, practitioners, and policymakers at the intersection of AEC, AI, and XR with a definitive guide to advance integrated XRAI-driven AEC workflows toward more intelligent, sustainable, circular, and human-centered built environments across the full building lifecycle.&lt;/p>
+&lt;p>🔗 Preprint: &lt;a href="https://zenodo.org/records/20283895">https://zenodo.org/records/20283895&lt;/a>&lt;/p>
+&lt;p>💻 GitHub Repo: &lt;a href="https://github.com/prakashknaikade/Awesome-XRAI-for-Architecture">https://github.com/prakashknaikade/Awesome-XRAI-for-Architecture&lt;/a>&lt;/p>
+&lt;p>🌐 Project Page: &lt;a href="https://prakashknaikade.github.io/Awesome-XRAI-for-Architecture/">https://prakashknaikade.github.io/Awesome-XRAI-for-Architecture/&lt;/a>&lt;/p>
+&lt;p>🗣️ Feedback, discussions, and collaboration opportunities are very welcome.&lt;/p>
+&lt;p>#XRAI4AEC&lt;/p>
+&lt;p>#XR #AI #AEC #DigitalTwins #BIM #GenerativeAI #LLM #ComputerVision #SmartBuildings #Sustainability #HumanCenteredAI #Architecture #Construction #SpatialComputing&lt;/p></description></item><item><title>XRAI for Intelligent and Sustainable AEC: Survey on Integrating Extended Reality and Artificial Intelligence for Human-Centric Built Environments</title><link>https://prakashknaikade.github.io/publications/xrai4aec_survey/</link><pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/publications/xrai4aec_survey/</guid><description/></item><item><title>🏛 Starting PhD</title><link>https://prakashknaikade.github.io/post/phd_start/</link><pubDate>Fri, 15 Aug 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/post/phd_start/</guid><description>&lt;p>As a doctoral fellow, I am researching new paradigms at the intersection of XRAI and AEC Industry (Buildings and Spaces) at the AI:Xpertise Lab, as part of &lt;a href=https://www.en.aix.aau.dk/>AI:X Labs&lt;/a>, &lt;a href=https://vap.aau.dk/>VAP Lab&lt;/a>, and &lt;a href=https://www.aicentre.dk/>Pioneer Centre for AI (P1)&lt;/a>, at Aalborg University (AAU). I am working on XRAI4AEC, under the supervision of &lt;a href=https://vbn.aau.dk/en/persons/anmo>Prof. Andreas Møgelmose&lt;/a>, &lt;a href=https://vbn.aau.dk/en/persons/elm>Prof. Kasper Elmholdt&lt;/a> and &lt;a href=https://vbn.aau.dk/en/persons/tbm>Prof. Thomas Moeslund&lt;/a>.&lt;/p></description></item><item><title>∞XR-Floor using Reinforcement Learning</title><link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/</link><pubDate>Sat, 05 Jul 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---infxrfloor/</guid><description>&lt;h3 id="summary">📄Summary&lt;/h3>
+&lt;p style='text-align: justify'>
+We will begin by discussing the SwitchAR paper, followed by an analysis of its limitations and potential areas for improvement.
+&lt;p style='text-align: justify'>
+Then we will discuss, developing a digital version of Disney’s Omnidirectional Floor for Virtual Reality (VR), enabling users to freely navigate their virtual environments, even when their physical space is constrained. The goal is to enhance immersion and mobility in VR experiences by decoupling virtual movement from real-world spatial limitations.
+&lt;h3 id="deatiled-proposal-slideshttpsdocsgooglecompresentationd1aif-00yqzzmoqfivhd_-dh4mnexwasn5wiuosdkgd_cedituspsharing">📊&lt;a href="https://docs.google.com/presentation/d/1AIf-00YqzZmOqfivHD_-DH4mNExwASN5wiUOsdkGD_c/edit?usp=sharing">Deatiled Proposal Slides&lt;/a>👈&lt;/h3></description></item><item><title>XRAI (VR/MR and GenAI) for Strengthening Mental Resilience</title><link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</link><pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---mental-health/</guid><description>&lt;h3 id="summary">📄Summary&lt;/h3>
+&lt;p style='text-align: justify'>
+The research idea focuses on VR Exposure Therapy using Virtual Reality (VR), Large Language Models (LLMs), Vision-Language Models (VLMs), and Generative AI for 3D asset creation, while exploring the following research questions addressing "XR and GenAI for Mental Health (Behaviour Change)":
+&lt;ol>
+&lt;li>How effective is VR in inducing behaviour change, based on empirical studies?&lt;/li>
+&lt;li>Are current 3D Generative AI techniques useful for creating 3D virtual environments and assets for inducing behaviour change use cases? How can they be improved?&lt;/li>
+&lt;li>Are current LLM-based models suitable for creating Agentic Chatbots that help induce behaviour change? How can we enhance them to enable more empathetic and effective conversations for this purpose?&lt;/li>
+&lt;/ol>
+&lt;h3 id="deatiled-proposal-slideshttpsdocsgooglecompresentationd18aocgnsdz2j7o-xy58tjrvcce_rshnibw6u-xbcslfgedituspsharing">📊&lt;a href="https://docs.google.com/presentation/d/18AOcgnSDz2j7O-xY58TjRvcce_RshNiBW6U-XBCSlfg/edit?usp=sharing">Deatiled Proposal Slides&lt;/a>👈&lt;/h3></description></item><item><title>AI-Driven Virtual Technician for Rehabilitation Therapy</title><link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</link><pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---tailor/</guid><description>&lt;h3 id="summary">📄Summary&lt;/h3>
+&lt;p style='text-align: justify'>
+AI-Driven Virtual Technician to Translate Therapeutic Intention into Therapeutically Meaningful Parameter Adaptations.
+&lt;h3 id="deatiled-proposal-slideshttpsdocsgooglecompresentationd116mubbq295yubtxr9xrg2ix0-jmvk1cvjhgpxtvdrwiedituspsharing">📊&lt;a href="https://docs.google.com/presentation/d/116MUbBq295yUbTXR9Xrg2IX0-JmvK1CvjhgPxtvdRwI/edit?usp=sharing">Deatiled Proposal Slides&lt;/a>👈&lt;/h3></description></item><item><title>Research-Papers-I-Read</title><link>https://prakashknaikade.github.io/teaching-papers/papers-i-read/</link><pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/teaching-papers/papers-i-read/</guid><description>&lt;p>&lt;strong>1. Deep SDF: Learning Continuous Signed Distance Functions for Shape Rpresenation&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/1udUH-WdQ4v0ppn-bfJ9z88fzgRsf-OLtVQiHN6-0J8U/edit?usp=sharing">Slides&lt;/a>&lt;br>
+📄&lt;a href="https://docs.google.com/document/d/1XZ1gnhGe7bfzX2czAZD-mEdv1AO-ReeJZwjJS58WmV8/edit?usp=sharing">Summary&lt;/a>&lt;br>
+📕&lt;a href="https://github.com/prakashknaikade/Papers-I-Read/blob/main/DeepSDF-Paper.pdf">Slides PDF&lt;/a>&lt;/p>
+&lt;p>&lt;strong>2. AI for Sports: Human Pose Estimation&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/1-VMXXwFR4J82L5layvPSJP0heatgAtK7K1EofiGqQMk/edit?usp=sharing">Slides&lt;/a>&lt;br>
+📕&lt;a href="https://github.com/prakashknaikade/Papers-I-Read/blob/main/Human-Pose-Estimation.pdf">Slides PDF&lt;/a>&lt;/p>
+&lt;p>&lt;strong>3. Long-term Human Motion Prediction with Scene Context&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/10P0n_EZwk827FkWQeI44FV-Mlb6AuPsFLurdDrRx044/edit?usp=sharing">Slides&lt;/a>&lt;br>
+📕&lt;a href="https://github.com/prakashknaikade/Papers-I-Read/blob/main/Human-Motion-Prediction.pdf">Slides PDF&lt;/a>&lt;/p>
+&lt;p>&lt;strong>4. PoseFix: Correcting 3D Human Poses with Natural Language&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/1jE2Zc8Ueu7j_OIatv_rX5NXx_ZDzOHFM-uT8zR0wXuE/edit?usp=sharing">Slides&lt;/a>&lt;br>
+📕&lt;a href="https://github.com/prakashknaikade/Papers-I-Read/blob/main/PoseFix_Correcting-3D-Human-Poses-with-Natural-Language.pdf">Slides PDF&lt;/a>&lt;/p>
+&lt;p>&lt;strong>5. Corrosion Detection and Progression Using Computer Vision&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/1p5_GP-2I3Xcrr7mnqhqKObg4vnVu748Lj4mHklMTNmY/edit?usp=sharing">Slides&lt;/a>&lt;br>
+📕&lt;a href="https://github.com/prakashknaikade/Papers-I-Read/blob/main/Corrosion-Detection-Progression.pdf">Slides PDF&lt;/a>&lt;/p>
+&lt;p>&lt;strong>6. Tactics of Adversarial Attack on Deep Reinforcement Learning Agents&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/1NUTt2sTfjFomFExOQq-drZO9952O-M3a1ZGqW_3T0yA/edit?usp=sharing">Slides&lt;/a>&lt;br>
+📄&lt;a href="https://docs.google.com/document/d/15iwZdcUc9Hu-aFiqMJGGu1xa3VtuRQSsTXEX-lqQq7A/edit?usp=sharing">Summary&lt;/a>&lt;br>
+📕&lt;a href="https://github.com/prakashknaikade/Papers-I-Read/blob/main/Tactics-of-Adversarial-Attack-on-Deep-Reinforcement-Learning-Agents.pdf">Slides PDF&lt;/a>&lt;/p>
+&lt;p>&lt;strong>7. Novel View Synthesis using Radiance Field Methods: NeRF, Instant-NGP, and Point-NeRF&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/1HAcz7obNXgOj83u2HZmXaANHG31Tw3cxV1-rgsaYjNU/edit?usp=sharing">Slides&lt;/a>&lt;br>
+📄&lt;a href="https://docs.google.com/document/d/17CSlwpDOUsOxYRQORyJD1kulTe65ThQrZurt7QAY4Sw/edit?usp=sharing">Summary Point-NeRF&lt;/a>&lt;br>
+📕&lt;a href="https://github.com/prakashknaikade/Papers-I-Read/blob/main/NVS.pdf">Slides PDF&lt;/a>&lt;/p>
+&lt;p>&lt;strong>8. Image Segmentation&lt;/strong>&lt;br>
+📊&lt;a href="https://docs.google.com/presentation/d/1R2d0DbDtksIsuWOg0raSDoZ0KM9SRyISUG6hIzKynwA/edit?usp=sharing">Slides&lt;/a>&lt;/p>
 &lt;!-- [Hugo Blox Builder](https://hugoblox.com) is designed to give technical content creators a seamless experience. You can focus on the content and the Hugo Blox Builder which this template is built upon handles the rest.
-
 **Embed videos, podcasts, code, LaTeX math, and even test students!**
-
-On this page, you&#39;ll find some examples of the types of technical content that can be rendered with Hugo Blox.
-
+On this page, you'll find some examples of the types of technical content that can be rendered with Hugo Blox.
 ## Video
-
 Teach your course by sharing videos with your students. Choose from one of the following approaches:
-
-
-
-    
-    &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/D2vj0WcvH5c?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-      &gt;&lt;/iframe&gt;
-    &lt;/div&gt;
-
-
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/D2vj0WcvH5c?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
+>&lt;/iframe>
+&lt;/div>
 **Youtube**:
-
-    {{&lt; youtube w7Ft2ymGmfc &gt;}}
-
+{{&lt; youtube w7Ft2ymGmfc >}}
 **Bilibili**:
-
-    {{&lt; bilibili id=&#34;BV1WV4y1r7DF&#34; &gt;}}
-
+{{&lt; bilibili id="BV1WV4y1r7DF" >}}
 **Video file**
-
-Videos may be added to a page by either placing them in your `assets/media/` media library or in your [page&#39;s folder](https://gohugo.io/content-management/page-bundles/), and then embedding them with the _video_ shortcode:
-
-    {{&lt; video src=&#34;my_video.mp4&#34; controls=&#34;yes&#34; &gt;}}
-
+Videos may be added to a page by either placing them in your `assets/media/` media library or in your [page's folder](https://gohugo.io/content-management/page-bundles/), and then embedding them with the _video_ shortcode:
+{{&lt; video src="my_video.mp4" controls="yes" >}}
 ## Podcast
-
-You can add a podcast or music to a page by placing the MP3 file in the page&#39;s folder or the media library folder and then embedding the audio on your page with the _audio_ shortcode:
-
-    {{&lt; audio src=&#34;ambient-piano.mp3&#34; &gt;}}
-
+You can add a podcast or music to a page by placing the MP3 file in the page's folder or the media library folder and then embedding the audio on your page with the _audio_ shortcode:
+{{&lt; audio src="ambient-piano.mp3" >}}
 Try it out:
-
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-&lt;audio controls &gt;
-  &lt;source src=&#34;ambient-piano.mp3&#34; type=&#34;audio/mpeg&#34;&gt;
-&lt;/audio&gt;
-
-
+&lt;audio controls >
+&lt;source src="ambient-piano.mp3" type="audio/mpeg">
+&lt;/audio>
 ## Test students
-
 Provide a simple yet fun self-assessment by revealing the solutions to challenges with the `spoiler` shortcode:
-
 ```markdown
-{{&lt; spoiler text=&#34;👉 Click to view the solution&#34; &gt;}}
+{{&lt; spoiler text="👉 Click to view the solution" >}}
 You found me!
-{{&lt; /spoiler &gt;}}
+{{&lt; /spoiler >}}
 ```
-
 renders as
-
-&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-2&#34;&gt;
-  &lt;summary class=&#34;cursor-pointer&#34;&gt;👉 Click to view the solution&lt;/summary&gt;
-  &lt;div class=&#34;rounded-lg bg-neutral-50 dark:bg-neutral-800 p-2&#34;&gt;
-    You found me 🎉
-  &lt;/div&gt;
-&lt;/details&gt;
-
+&lt;details class="spoiler " id="spoiler-2">
+&lt;summary class="cursor-pointer">👉 Click to view the solution&lt;/summary>
+&lt;div class="rounded-lg bg-neutral-50 dark:bg-neutral-800 p-2">
+You found me 🎉
+&lt;/div>
+&lt;/details>
 ## Math
-
 Hugo Blox Builder supports a Markdown extension for $\LaTeX$ math. You can enable this feature by toggling the `math` option in your `config/_default/params.yaml` file.
-
-To render _inline_ or _block_ math, wrap your LaTeX math with `{{&lt; math &gt;}}$...${{&lt; /math &gt;}}` or `{{&lt; math &gt;}}$$...$${{&lt; /math &gt;}}`, respectively.
-
-
-
-
-
-
-  
-    
-  
-
-&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
-&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
-  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
-&lt;/span&gt;
-  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;We wrap the LaTeX math in the Hugo Blox &lt;em&gt;math&lt;/em&gt; shortcode to prevent Hugo rendering our math as Markdown.&lt;/span&gt;
-&lt;/div&gt;
-
+To render _inline_ or _block_ math, wrap your LaTeX math with `{{&lt; math >}}$...${{&lt; /math >}}` or `{{&lt; math >}}$$...$${{&lt; /math >}}`, respectively.
+&lt;div class="flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900">
+&lt;span class="pr-3 pt-1 text-primary-600 dark:text-primary-300">
+&lt;svg height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z"/>&lt;/svg>
+&lt;/span>
+&lt;span class="dark:text-neutral-300">We wrap the LaTeX math in the Hugo Blox &lt;em>math&lt;/em> shortcode to prevent Hugo rendering our math as Markdown.&lt;/span>
+&lt;/div>
 Example **math block**:
-
 ```latex
-{{&lt; math &gt;}}
+{{&lt; math >}}
 $$
 \gamma_{n} = \frac{ \left | \left (\mathbf x_{n} - \mathbf x_{n-1} \right )^T \left [\nabla F (\mathbf x_{n}) - \nabla F (\mathbf x_{n-1}) \right ] \right |}{\left \|\nabla F(\mathbf{x}_{n}) - \nabla F(\mathbf{x}_{n-1}) \right \|^2}
 $$
-{{&lt; /math &gt;}}
+{{&lt; /math >}}
 ```
-
 renders as
-
-
 $$\gamma_{n} = \frac{ \left | \left (\mathbf x_{n} - \mathbf x_{n-1} \right )^T \left [\nabla F (\mathbf x_{n}) - \nabla F (\mathbf x_{n-1}) \right ] \right |}{\left \|\nabla F(\mathbf{x}_{n}) - \nabla F(\mathbf{x}_{n-1}) \right \|^2}$$
-
-
-
-Example **inline math** `{{&lt; math &gt;}}$\nabla F(\mathbf{x}_{n})${{&lt; /math &gt;}}` renders as $\nabla F(\mathbf{x}_{n})$
+Example **inline math** `{{&lt; math >}}$\nabla F(\mathbf{x}_{n})${{&lt; /math >}}` renders as $\nabla F(\mathbf{x}_{n})$
 .
-
 Example **multi-line math** using the math linebreak (`\\`):
-
 ```latex
-{{&lt; math &gt;}}
+{{&lt; math >}}
 $$f(k;p_{0}^{*}) = \begin{cases}p_{0}^{*} &amp; \text{if }k=1, \\
 1-p_{0}^{*} &amp; \text{if }k=0.\end{cases}$$
-{{&lt; /math &gt;}}
+{{&lt; /math >}}
 ```
-
 renders as
-
-
-
 $$
 f(k;p_{0}^{*}) = \begin{cases}p_{0}^{*} &amp; \text{if }k=1, \\
 1-p_{0}^{*} &amp; \text{if }k=0.\end{cases}
 $$
-
-
-
-
 ## Code
-
-Hugo Blox Builder utilises Hugo&#39;s Markdown extension for highlighting code syntax. The code theme can be selected in the `config/_default/params.yaml` file.
-
-    ```python
-    import pandas as pd
-    data = pd.read_csv(&#34;data.csv&#34;)
-    data.head()
-    ```
-
-renders as
-
+Hugo Blox Builder utilises Hugo's Markdown extension for highlighting code syntax. The code theme can be selected in the `config/_default/params.yaml` file.
 ```python
 import pandas as pd
-data = pd.read_csv(&#34;data.csv&#34;)
+data = pd.read_csv("data.csv")
 data.head()
 ```
-
-## Inline Images
-
-```go
-{{&lt; icon name=&#34;python&#34; &gt;}} Python
-```
-
 renders as
-
-
-  &lt;span class=&#34;inline-block  pr-1&#34;&gt;
-    &lt;svg style=&#34;height: 1em; transform: translateY(0.1em);&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; height=&#34;1em&#34; viewBox=&#34;0 0 448 512&#34; fill=&#34;currentColor&#34;&gt;&lt;path d=&#34;M439.8 200.5c-7.7-30.9-22.3-54.2-53.4-54.2h-40.1v47.4c0 36.8-31.2 67.8-66.8 67.8H172.7c-29.2 0-53.4 25-53.4 54.3v101.8c0 29 25.2 46 53.4 54.3 33.8 9.9 66.3 11.7 106.8 0 26.9-7.8 53.4-23.5 53.4-54.3v-40.7H226.2v-13.6h160.2c31.1 0 42.6-21.7 53.4-54.2 11.2-33.5 10.7-65.7 0-108.6zM286.2 404c11.1 0 20.1 9.1 20.1 20.3 0 11.3-9 20.4-20.1 20.4-11 0-20.1-9.2-20.1-20.4.1-11.3 9.1-20.3 20.1-20.3zM167.8 248.1h106.8c29.7 0 53.4-24.5 53.4-54.3V91.9c0-29-24.4-50.7-53.4-55.6-35.8-5.9-74.7-5.6-106.8.1-45.2 8-53.4 24.7-53.4 55.6v40.7h106.9v13.6h-147c-31.1 0-58.3 18.7-66.8 54.2-9.8 40.7-10.2 66.1 0 108.6 7.6 31.6 25.7 54.2 56.8 54.2H101v-48.8c0-35.3 30.5-66.4 66.8-66.4zm-6.7-142.6c-11.1 0-20.1-9.1-20.1-20.3.1-11.3 9-20.4 20.1-20.4 11 0 20.1 9.2 20.1 20.4s-9 20.3-20.1 20.3z&#34;/&gt;&lt;/svg&gt;
-  &lt;/span&gt; Python
-
-## Did you find this page helpful? Consider sharing it 🙌 --&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Exploring the Potential of Virtual Reality and Artificial Intelligence in Physical Rehabilitation: Benefits, Challenges, and a Tailored Application Design</title>
-      <link>https://prakashknaikade.github.io/publications/xrai_rehabilitaion/</link>
-      <pubDate>Fri, 30 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/publications/xrai_rehabilitaion/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>XRAI for Peripheral Vision</title>
-      <link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---peripheral-vision/</link>
-      <pubDate>Sat, 15 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---peripheral-vision/</guid>
-      <description>&lt;h3 id=&#34;summary&#34;&gt;📄Summary&lt;/h3&gt;
-&lt;p style=&#39;text-align: justify&#39;&gt; 
+```python
+import pandas as pd
+data = pd.read_csv("data.csv")
+data.head()
+```
+## Inline Images
+```go
+{{&lt; icon name="python" >}} Python
+```
+renders as
+&lt;span class="inline-block pr-1">
+&lt;svg style="height: 1em; transform: translateY(0.1em);" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512" fill="currentColor">&lt;path d="M439.8 200.5c-7.7-30.9-22.3-54.2-53.4-54.2h-40.1v47.4c0 36.8-31.2 67.8-66.8 67.8H172.7c-29.2 0-53.4 25-53.4 54.3v101.8c0 29 25.2 46 53.4 54.3 33.8 9.9 66.3 11.7 106.8 0 26.9-7.8 53.4-23.5 53.4-54.3v-40.7H226.2v-13.6h160.2c31.1 0 42.6-21.7 53.4-54.2 11.2-33.5 10.7-65.7 0-108.6zM286.2 404c11.1 0 20.1 9.1 20.1 20.3 0 11.3-9 20.4-20.1 20.4-11 0-20.1-9.2-20.1-20.4.1-11.3 9.1-20.3 20.1-20.3zM167.8 248.1h106.8c29.7 0 53.4-24.5 53.4-54.3V91.9c0-29-24.4-50.7-53.4-55.6-35.8-5.9-74.7-5.6-106.8.1-45.2 8-53.4 24.7-53.4 55.6v40.7h106.9v13.6h-147c-31.1 0-58.3 18.7-66.8 54.2-9.8 40.7-10.2 66.1 0 108.6 7.6 31.6 25.7 54.2 56.8 54.2H101v-48.8c0-35.3 30.5-66.4 66.8-66.4zm-6.7-142.6c-11.1 0-20.1-9.1-20.1-20.3.1-11.3 9-20.4 20.1-20.4 11 0 20.1 9.2 20.1 20.4s-9 20.3-20.1 20.3z"/>&lt;/svg>
+&lt;/span> Python
+## Did you find this page helpful? Consider sharing it 🙌 --></description></item><item><title>Exploring the Potential of Virtual Reality and Artificial Intelligence in Physical Rehabilitation: Benefits, Challenges, and a Tailored Application Design</title><link>https://prakashknaikade.github.io/publications/xrai_rehabilitaion/</link><pubDate>Fri, 30 May 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/publications/xrai_rehabilitaion/</guid><description/></item><item><title>XRAI for Peripheral Vision</title><link>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---peripheral-vision/</link><pubDate>Sat, 15 Mar 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/teaching-project-ideas/project-idea---peripheral-vision/</guid><description>&lt;h3 id="summary">📄Summary&lt;/h3>
+&lt;p style='text-align: justify'>
 Peripheral vision significantly influences a person’s hand-eye-foot coordination and overall motor coordination, both of which are critical for complex decision-making in contexts like sports and driving. As such, peripheral vision has a direct impact on athletic performance, driving skills, and overall road safety.
-&lt;p style=&#39;text-align: justify&#39;&gt;
+&lt;p style='text-align: justify'>
 To enhance an individual’s ability to effectively use peripheral vision, we can leverage cutting-edge technologies that complement traditional training methods:
-&lt;ul&gt;
-&lt;li&gt;Spatial Computing: VR/MR-based immersive training environments&lt;/li&gt;
-&lt;li&gt;Generative AI: LLMs, diffusion models, novel view synthesis, radiance field methods&lt;/li&gt;
-&lt;li&gt;Data Analytics: For performance monitoring and feedback&lt;/li&gt;
-&lt;li&gt;Personalized &amp;amp; Controlled Environments: Adaptive to individual skill levels&lt;/li&gt;
-&lt;li&gt;Remote &amp;amp; On-Demand Access: Training available anytime, anywhere&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&#34;deatiled-proposal-slideshttpsdocsgooglecompresentationd1mqb-l_nd0mlyxpcxmxvkwrib0hv8wccxg8sdkcqwnoyedituspsharing&#34;&gt;📊&lt;a href=&#34;https://docs.google.com/presentation/d/1MQB-L_Nd0MLyxpcXMXVkwrib0Hv8wcCXG8sDKCQwnoY/edit?usp=sharing&#34;&gt;Deatiled Proposal Slides&lt;/a&gt;👈&lt;/h3&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>3D AI</title>
-      <link>https://prakashknaikade.github.io/project/3d-ai/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/3d-ai/</guid>
-      <description>&lt;p&gt;In this repo I implement basic 3D Computer Vision (3D CV), Graphics and 3D AI techniques for learning purpose.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>🧠 Open to work</title>
-      <link>https://prakashknaikade.github.io/post/job/</link>
-      <pubDate>Fri, 01 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/post/job/</guid>
-      <description>&lt;p&gt;I am a passionate AI researcher with extensive experience and interests in the expansive fields of Neural Rendering, Radiance Field Methods, Novel View Synthesis, Motion Capture, 3D-Reconstruction, and Digital Twins. My expertise also covers cutting-edge areas such as AR/VR, Generative AI, Large Language Models (LLMs), Human-Computer Interaction (HCI), and broadly within Computer Vision, Computer Graphics, Deep Learning, Machine Learning, and Data Science. I am driven to apply my skills to solve real-world problems with impactful, AI-aided solutions.&lt;/p&gt;
-&lt;h2 id=&#34;research-interests&#34;&gt;Research Interests&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;👉 Neural Rendering &amp;amp; Radiance Field Methods: Developing advanced techniques for realistic rendering and visualization of 3D scenes from sparse data.&lt;/li&gt;
-&lt;li&gt;👉 Novel View Synthesis: Creating new perspectives of scenes using machine learning models.&lt;/li&gt;
-&lt;li&gt;👉 Motion Capture &amp;amp; 3D Reconstruction: Innovating in the capture and reconstruction of dynamic 3D environments and human motions.&lt;/li&gt;
-&lt;li&gt;👉 Digital Twins &amp;amp; AR/VR: Building digital replicas and immersive experiences for enhanced interaction and simulation.&lt;/li&gt;
-&lt;li&gt;👉 Generative AI &amp;amp; LLMs: Leveraging generative models and large language models for creative and predictive tasks.&lt;/li&gt;
-&lt;li&gt;👉 Human-Computer Interaction: Enhancing user interfaces and interactions through intelligent design and feedback.&lt;/li&gt;
-&lt;li&gt;👉 Computer Vision &amp;amp; Computer Graphics: Pioneering in the analysis, interpretation, and generation of visual data.&lt;/li&gt;
-&lt;li&gt;👉 Deep/Machine Learning &amp;amp; Data Science: Applying sophisticated algorithms and data-driven methods to extract insights and drive innovation.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;what-i-offer&#34;&gt;What I Offer&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;👉 Innovative Solutions: Proven ability to develop and deploy AI-driven solutions that address complex problems and improve efficiency.&lt;/li&gt;
-&lt;li&gt;👉 Collaborative Mindset: Experience working in interdisciplinary teams to push the boundaries of technology and research.&lt;/li&gt;
-&lt;li&gt;👉 Research Excellence: Strong track record of publications, presentations, and contributions to the scientific community.&lt;/li&gt;
-&lt;li&gt;👉 Technical Proficiency: Proficient in programming languages such as Python, C++, and tools like TensorFlow, PyTorch, and more.&lt;/li&gt;
-&lt;li&gt;👉 Problem-Solving Skills: Adept at identifying challenges and devising creative, effective solutions using AI and machine learning.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;looking-for&#34;&gt;Looking For&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;👉 Research Opportunities: Positions in academia, industry, or research institutions where I can contribute to and lead groundbreaking AI projects.&lt;/li&gt;
-&lt;li&gt;👉 Collaborative Projects: Partnerships with like-minded researchers and organizations aimed at pushing the frontiers of AI and computer vision.&lt;/li&gt;
-&lt;li&gt;👉 Innovative Environments: Workplaces that value creativity, innovation, and the application of AI to solve real-world problems.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;contact&#34;&gt;Contact&lt;/h2&gt;
-&lt;p&gt;If you are looking for a dedicated researcher with a deep understanding of advanced AI and computer vision techniques, I would love to connect. Please feel free to reach out to discuss potential opportunities and collaborations.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>🎓 Master&#39;s Graduation</title>
-      <link>https://prakashknaikade.github.io/post/msc/</link>
-      <pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/post/msc/</guid>
-      <description>&lt;p&gt;Completed Master&amp;rsquo;s in Media Computer Science from Saarland University, Germany.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Novel View Synthesis of Structural Color Objects Created by Laser Markings</title>
-      <link>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</link>
-      <pubDate>Thu, 08 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</guid>
-      <description>&lt;h3 id=&#34;abstract&#34;&gt;Abstract&lt;/h3&gt;
-&lt;p style=&#34;font-size: 1.1rem;text-align: justify;&#34;&gt;
+&lt;ul>
+&lt;li>Spatial Computing: VR/MR-based immersive training environments&lt;/li>
+&lt;li>Generative AI: LLMs, diffusion models, novel view synthesis, radiance field methods&lt;/li>
+&lt;li>Data Analytics: For performance monitoring and feedback&lt;/li>
+&lt;li>Personalized &amp;amp; Controlled Environments: Adaptive to individual skill levels&lt;/li>
+&lt;li>Remote &amp;amp; On-Demand Access: Training available anytime, anywhere&lt;/li>
+&lt;/ul>
+&lt;h3 id="deatiled-proposal-slideshttpsdocsgooglecompresentationd1mqb-l_nd0mlyxpcxmxvkwrib0hv8wccxg8sdkcqwnoyedituspsharing">📊&lt;a href="https://docs.google.com/presentation/d/1MQB-L_Nd0MLyxpcXMXVkwrib0Hv8wcCXG8sDKCQwnoY/edit?usp=sharing">Deatiled Proposal Slides&lt;/a>👈&lt;/h3></description></item><item><title>3D AI</title><link>https://prakashknaikade.github.io/project/3d-ai/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/3d-ai/</guid><description>&lt;p>In this repo I implement basic 3D Computer Vision (3D CV), Graphics and 3D AI techniques for learning purpose.&lt;/p></description></item><item><title>🧠 Open to work</title><link>https://prakashknaikade.github.io/post/job/</link><pubDate>Fri, 01 Nov 2024 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/post/job/</guid><description>&lt;p>I am a passionate AI researcher with extensive experience and interests in the expansive fields of Neural Rendering, Radiance Field Methods, Novel View Synthesis, Motion Capture, 3D-Reconstruction, and Digital Twins. My expertise also covers cutting-edge areas such as AR/VR, Generative AI, Large Language Models (LLMs), Human-Computer Interaction (HCI), and broadly within Computer Vision, Computer Graphics, Deep Learning, Machine Learning, and Data Science. I am driven to apply my skills to solve real-world problems with impactful, AI-aided solutions.&lt;/p>
+&lt;h2 id="research-interests">Research Interests&lt;/h2>
+&lt;ul>
+&lt;li>👉 Neural Rendering &amp;amp; Radiance Field Methods: Developing advanced techniques for realistic rendering and visualization of 3D scenes from sparse data.&lt;/li>
+&lt;li>👉 Novel View Synthesis: Creating new perspectives of scenes using machine learning models.&lt;/li>
+&lt;li>👉 Motion Capture &amp;amp; 3D Reconstruction: Innovating in the capture and reconstruction of dynamic 3D environments and human motions.&lt;/li>
+&lt;li>👉 Digital Twins &amp;amp; AR/VR: Building digital replicas and immersive experiences for enhanced interaction and simulation.&lt;/li>
+&lt;li>👉 Generative AI &amp;amp; LLMs: Leveraging generative models and large language models for creative and predictive tasks.&lt;/li>
+&lt;li>👉 Human-Computer Interaction: Enhancing user interfaces and interactions through intelligent design and feedback.&lt;/li>
+&lt;li>👉 Computer Vision &amp;amp; Computer Graphics: Pioneering in the analysis, interpretation, and generation of visual data.&lt;/li>
+&lt;li>👉 Deep/Machine Learning &amp;amp; Data Science: Applying sophisticated algorithms and data-driven methods to extract insights and drive innovation.&lt;/li>
+&lt;/ul>
+&lt;h2 id="what-i-offer">What I Offer&lt;/h2>
+&lt;ul>
+&lt;li>👉 Innovative Solutions: Proven ability to develop and deploy AI-driven solutions that address complex problems and improve efficiency.&lt;/li>
+&lt;li>👉 Collaborative Mindset: Experience working in interdisciplinary teams to push the boundaries of technology and research.&lt;/li>
+&lt;li>👉 Research Excellence: Strong track record of publications, presentations, and contributions to the scientific community.&lt;/li>
+&lt;li>👉 Technical Proficiency: Proficient in programming languages such as Python, C++, and tools like TensorFlow, PyTorch, and more.&lt;/li>
+&lt;li>👉 Problem-Solving Skills: Adept at identifying challenges and devising creative, effective solutions using AI and machine learning.&lt;/li>
+&lt;/ul>
+&lt;h2 id="looking-for">Looking For&lt;/h2>
+&lt;ul>
+&lt;li>👉 Research Opportunities: Positions in academia, industry, or research institutions where I can contribute to and lead groundbreaking AI projects.&lt;/li>
+&lt;li>👉 Collaborative Projects: Partnerships with like-minded researchers and organizations aimed at pushing the frontiers of AI and computer vision.&lt;/li>
+&lt;li>👉 Innovative Environments: Workplaces that value creativity, innovation, and the application of AI to solve real-world problems.&lt;/li>
+&lt;/ul>
+&lt;h2 id="contact">Contact&lt;/h2>
+&lt;p>If you are looking for a dedicated researcher with a deep understanding of advanced AI and computer vision techniques, I would love to connect. Please feel free to reach out to discuss potential opportunities and collaborations.&lt;/p></description></item><item><title>🎓 Master's Graduation</title><link>https://prakashknaikade.github.io/post/msc/</link><pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/post/msc/</guid><description>&lt;p>Completed Master&amp;rsquo;s in Media Computer Science from Saarland University, Germany.&lt;/p></description></item><item><title>Novel View Synthesis of Structural Color Objects Created by Laser Markings</title><link>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</link><pubDate>Thu, 08 Aug 2024 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</guid><description>&lt;h3 id="abstract">Abstract&lt;/h3>
+&lt;p style="font-size: 1.1rem;text-align: justify;">
 Transforming physical object into its high quality 3D digital twin using novel view synthesis is crucial for researchers in the domain of automatic laser marking of any color image on different metal substrates. Current Radiance Field methods have significantly advanced novel view synthesis of scenes captured with multiple photos or videos. But, they struggle to represent the scene with shiny objects. Moreover, multi view reconstruction of reflective objects with structural colors is extremely challenging because specular reflections are view-dependent and thus violate the multiviewconsistency, which is the cornerstone for most multiview reconstruction methods. However, there is a general lack of synthetic datasets for objects with structural colors and a literature review on state-of-the-art (SOTA) novel view synthesis methods for this kind of materials. Addressing these issues, we introduce a novel synthetic dataset that is used to conduct quantitative and qualitative analysis on a SOTA novel view synthesis methods. We demonstrate different techniques to improve the scene representation of laser printed planar structural color objects, focusing on the 3D Gaussian Splatting (3D-GS) method, which performs exceptionally well on our synthetic dataset. Our techniques, such as using geometric prior of planar structural color objects while initializing scene with sparse structure-from-motion (SfM) point cloud and the Anisotropy Regularizer, significantly improves the visual quality of view synthesis. We design different capture setups to acquire images of objects and evaluate the visual quality of the scene with different capture setups. Additionally, we present comprehensive experimentation to demonstrate methods to simulate structural color objects using just captured images of laser-printed primaries. This comprehensive research aims to contribute to the advancement of novel view synthesis methods for scenes involving reflective objects with structural colors.
-&lt;/p&gt;
-&lt;h3 id=&#34;tldr&#34;&gt;TLDR&lt;/h3&gt;
-&lt;p&gt;This work is the result of my master thesis on &amp;ldquo;Novel View Synthesis of Structural Color Objects Created by Laser Markings&amp;rdquo;, in collaboration with &lt;a href=&#34;https://aidam.mpi-inf.mpg.de/?view=home&#34;&gt;AIDAM&lt;/a&gt;, &lt;a href=&#34;https://www.oraclase.com/&#34;&gt;Oraclase&lt;/a&gt;, &lt;a href=&#34;https://www.mpi-inf.mpg.de/home/&#34;&gt;MPI-Inf&lt;/a&gt;, and &lt;a href=&#34;https://saarland-informatics-campus.de/en/&#34;&gt;SIC&lt;/a&gt;.&lt;/p&gt;
-&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
-&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
-  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
-&lt;/span&gt;
-  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;&lt;p style=&#34;font-size: 1.1rem;&#34;&gt;
-This work marks the beginning of Novel View Synthesis (NVS) of structural color objects and opens up potential avenues for various future research directions and endeavors. 
-&lt;/p&gt;
-&lt;p style=&#34;font-size: 1.1rem;&#34;&gt;
-&lt;b&gt;Beginners&lt;/b&gt;: This thesis will help beginners grasp the brief history of radiance field methods and essential preliminaries, such as the mathematics, tools, and concepts necessary to understand NVS methods. Furthermore, it will serve as a foundational guide for novice researchers interested in exploring the novel view synthesis of specular and shiny objects with high view-dependent colors, commonly referred to as Structural Colors or Pearlescent Colors.
-&lt;/p&gt;
-&lt;p style=&#34;font-size: 1.1rem;&#34;&gt;
-&lt;b&gt;Advanced Researchers&lt;/b&gt;: This thesis will also be a valuable reference for advanced researchers who may wish to revisit the fundamental concepts and access the &lt;em&gt;StructColorToaster scene&lt;/em&gt; from new &lt;em&gt;Structural Color Blender Dataset&lt;/em&gt;. Additionally, the thesis discusses approaches to improve results and outlines potential future research directions.
-&lt;/p&gt;
-&lt;p style=&#34;font-size: 1.1rem;&#34;&gt;
-&lt;b&gt;Technical Artists&lt;/b&gt;: This thesis provides an overview of how the new Gaussian Splatting technology can be applied to various use cases and demonstrates the life cycle of a specific use case in interactive product visualization, from capturing the product to visualizing it in a web viewer. 
-&lt;/p&gt;
-&lt;/span&gt;
-&lt;/div&gt;
-&lt;h3 id=&#34;datasets&#34;&gt;Datasets&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;Structural Color Blender Dataset (Synthetic Scenes)&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;em&gt;StructColorToaster&lt;/em&gt; Scene: Access Blender source and dataset from 👉&lt;a href=&#34;https://www.dropbox.com/scl/fo/9btslfn5y71lb6ct4jy62/AJ-6C-8QmycAND85arMPBDQ?rlkey=tqq444p2k608el58aoq5tzbvf&amp;amp;e=1&amp;amp;st=qcq9xn97&amp;amp;dl=0&#34;&gt;here&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Real Scenes&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;em&gt;StructColorPainting&lt;/em&gt; Scene&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;StructColorPaintingOld&lt;/em&gt; Scene&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;StructColorPrimaries&lt;/em&gt; Scene&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;StructColorTaylorSwift&lt;/em&gt; Scene&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&#34;evaluation&#34;&gt;Evaluation&lt;/h3&gt;
-&lt;h4 id=&#34;structural-color-blender-dataset-synthetic-scenes&#34;&gt;Structural Color Blender Dataset (Synthetic Scenes)&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;Evaluation of selected SOTA methods on &lt;em&gt;StructColorToaster&lt;/em&gt; scene:&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure style=&#34;width: 100%; max-width: 600px; margin: auto;&#34;&gt;
-&lt;div class=&#34;table-wrapper&#34;&gt;
-  &lt;table style=&#34;font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;&#34;&gt;
-    &lt;thead&gt;
-      &lt;tr&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;Method&lt;/th&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;Iterations&lt;/th&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;PSNR &amp;#8593;&lt;/th&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;SSIM &amp;#8593;&lt;/th&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;LPIPS &amp;#8595;&lt;/th&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;Train&lt;/th&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;FPS&lt;/th&gt;
-        &lt;th style=&#34;padding: 2px;&#34;&gt;Memory&lt;/th&gt;
-      &lt;/tr&gt;
-    &lt;/thead&gt;
-    &lt;tbody&gt;
-      &lt;tr&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;NeRF&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;50K&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;23.359&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.8427&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.1895&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;1 day&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.001&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;22MB&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;InstantNGP&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;50K&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;19.659&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.8109&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.2068&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;23 min&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;6&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;159.2MB&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;Mip-NeRF&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;250K&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;22.818&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.877&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.1263&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;1 day&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.03&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;15.9MB&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;NeRFacto&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;50K&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;19.305&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.8056&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.2123&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;35 min&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.6&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;168MB&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;Ref-NeRF&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;250K&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;27.5194&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.9142&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.1286&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;2 days&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.3&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;8.2MB&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-        &lt;td style=&#34;padding: 2px; font-weight: bold;  background-color: yellow; color: #000;&#34;&gt;3D-GS&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;30K&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px; font-weight: bold;  background-color: yellow; color: #000;&#34;&gt;24.0435&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.9065&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.1061&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;20 min&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;140&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;77MB&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;3D-GS&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;60K&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;24.3117&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.9070&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;0.1052&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;30 min&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;140&lt;/td&gt;
-        &lt;td style=&#34;padding: 2px;&#34;&gt;77MB&lt;/td&gt;
-      &lt;/tr&gt;
-    &lt;/tbody&gt;
-  &lt;/table&gt;
-  &lt;/div&gt;
-  &lt;figcaption style=&#34;text-align: left; margin-top: 10px;&#34;&gt;
-    Table 1: Quantitative evaluation of selected methods&#39; results computed over our &lt;em&gt;StructColorToaster&lt;/em&gt; Scene. &lt;br&gt; (The values for the Train time and FPS are approximate.)
-  &lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;ul&gt;
-&lt;li&gt;Renders of optimized &lt;em&gt;StructColorToaster&lt;/em&gt; Scene using 3D-GS:
-&lt;figure&gt;&lt;img src=&#34;https://prakashknaikade.github.io/publications/nvs_structural_color_object/3DGS_Toaster.jpeg&#34;
-    alt=&#34;Figure 1: The renderings show that 3D-GS able to capture the crisp shininess appearance of the surface. However, it does improve in learning specular reflections with increasing iterations, it is still not up to the mark and suffures from  holes and aliasing effect aka popping artifacts.&#34;&gt;&lt;figcaption&gt;
-      &lt;p&gt;Figure 1: The renderings show that 3D-GS able to capture the crisp shininess appearance of the surface. However, it does improve in learning specular reflections with increasing iterations, it is still not up to the mark and suffures from  holes and aliasing effect aka popping artifacts.&lt;/p&gt;
-    &lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h4 id=&#34;real-scenes&#34;&gt;Real Scenes&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;Evalution of different choices on &lt;em&gt;StructColorPainting&lt;/em&gt; and &lt;em&gt;StructColorPaintingOld&lt;/em&gt; Scenes&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure style=&#34;width: 100%; max-width: 600px; margin: auto;&#34;&gt;
-&lt;div class=&#34;table-wrapper&#34;&gt;
-&lt;table style=&#34;font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;&#34;&gt;
-    &lt;thead&gt;
-        &lt;tr&gt;
-            &lt;th style=&#34;padding: 2px;&#34;&gt;Method&lt;/th&gt;
-            &lt;th style=&#34;padding: 2px;&#34;&gt;7K&lt;/th&gt;
-            &lt;th style=&#34;padding: 2px;&#34;&gt;30K&lt;/th&gt;
-        &lt;/tr&gt;
-    &lt;/thead&gt;
-    &lt;tbody&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Vanilla 3D-GS&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.11&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;28.92&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Cleaned-SfM&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.6715&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;  font-weight: bold;  background-color: yellow; color: #000;&#34;&gt;29.1789&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;With-Masks&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;9.352&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;9.4603&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;With-Cropped-Images/RGBA Images&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;29.1759&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;30.0007&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt; With-Cropped-Images/RGBA Images: &lt;br&gt; (No-Densification + No-Position Optimization)&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;24.4612&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;25.089&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Densify Until Iteration = 30000&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;26.8325&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;29.4149&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Densification Interval = 30&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;25.2634&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;28.6454&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Densification Interval = 50&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;26.0189&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;28.2718&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Reset Opacity = Every 1000 Iteration&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.7216&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;29.2581&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Reset Opacity = Every 2000 Iteration&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.6354&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;29.1786&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Reset Opacity = Every 5000 Iteration&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.82&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;29.2726&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;SH-Degree 0&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;26.4699&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.9771&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;White-Background&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.6579&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;29.2025&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Random-Background&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.7607&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;29.3303&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;No-Densification&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;17.7919&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;18.3929&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Reduced Number of Images = 297&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.3657&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;28.7223&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;Anisotropy-Regularizer&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px;&#34;&gt;27.5747&lt;/td&gt;
-            &lt;td style=&#34;padding: 2px; font-weight: bold;  background-color: yellow; color: #000;&#34;&gt;29.4191&lt;/td&gt;
-        &lt;/tr&gt;
-    &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;/div&gt;
-&lt;figcaption style=&#34;text-align: left; margin-top: 10px;&#34;&gt;Table 2: PSNR Score for ablation runs. Quantitative evaluation of results computed over our &lt;em&gt;StructColorPainting&lt;/em&gt; scene using different 3D-GS settings. (The values for FPS are approximate.)&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;ul&gt;
-&lt;li&gt;Evaluation of selected techniques’ results computed over our &lt;em&gt;StructColorPainting&lt;/em&gt; scene:&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure style=&#34;width: 100%; max-width: 600px; margin: auto;&#34;&gt;
-    &lt;div class=&#34;table-wrapper&#34;&gt;
-    &lt;table style=&#34;font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;&#34;&gt;
-        &lt;thead&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Method&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Iterations&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;PSNR &amp;#8593;&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;SSIM &amp;#8593;&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;LPIPS &amp;#8595;&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Train&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;FPS&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Memory&lt;/th&gt;
-            &lt;/tr&gt;
-        &lt;/thead&gt;
-        &lt;tbody&gt;
-            &lt;tr&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;Cleaned-SfM&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;7K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;27.6452&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9221&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1795&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;5.122min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;150&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;79MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;td&gt;&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;30K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px; font-weight: bold; background-color: yellow; color: #000;&#34;&gt;29.1789&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9342&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1602&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;27.69min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;120&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;150MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;Anisotropy-Regularizer&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;7K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;27.5476&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9223&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1780&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;5.134min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;150&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;78.6MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;td&gt;&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;30K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px; font-weight: bold; background-color: yellow; color: #000;&#34;&gt;29.9631&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9346&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px; &#34;&gt;0.1572&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;26.35 min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;120&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;152.4MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;Anisotropy-Regularizer:&lt;br&gt;297-Images&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;7K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;26.9920&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9238&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1833&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;5.812 min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;150&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;86.1MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;td&gt;&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;30K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px; font-weight: bold; background-color: yellow; color: #000;&#34;&gt;29.3213&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9339&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1648&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;28.57min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;120&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;176.2MB&lt;/td&gt;
-            &lt;/tr&gt;
-        &lt;/tbody&gt;
-    &lt;/table&gt;
-    &lt;/div&gt;
-    &lt;figcaption style=&#34;text-align: left; margin-top: 10px;&#34;&gt;
-            Table 3: Quantitative evaluation of selected techniques’ results computed over our &lt;em&gt;StructColorPainting&lt;/em&gt; scene. (The values for FPS are approximate).
-        &lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;ul&gt;
-&lt;li&gt;Evaluation of renderings using our techniques’ and gsplat with cleaned SfM and additional features computed over &lt;em&gt;StructColorTaylorSwift&lt;/em&gt; scene:&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure style=&#34;width: 100%; max-width: 600px; margin: auto;&#34;&gt;
-&lt;div class=&#34;table-wrapper&#34;&gt;
-    &lt;table style=&#34;font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;&#34;&gt;
-        &lt;thead&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Method&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Iterations&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;PSNR &amp;#8593;&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;SSIM &amp;#8593;&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;LPIPS &amp;#8595;&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Train&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;FPS&lt;/th&gt;
-                &lt;th style=&#34;padding: 2px;&#34;&gt;Memory&lt;/th&gt;
-            &lt;/tr&gt;
-        &lt;/thead&gt;
-        &lt;tbody&gt;
-            &lt;tr&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;Our Techniques&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;7K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;30.2567&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9338&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1921&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;4.123min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;150&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;55MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;td&gt;&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;30K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px; font-weight: bold; background-color: yellow; color: #000;&#34;&gt;33.6547&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9458&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1749&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;18.5min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;120&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;94MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;gsplat&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;7K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;31.8051&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9391&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1880&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;2.86min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;150&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;64MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;td&gt;&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;30K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px; font-weight: bold; background-color: yellow; color: #000;&#34;&gt;34.6451&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9511&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1658&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;16.61min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;120&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;119MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;gsplat + Mip-Splatting&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;7K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;31.3528&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9362&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1922&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;2.54min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;150&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;66MB&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr style=&#34;border-bottom: 3px solid grey;&#34;&gt;
-                &lt;td&gt;&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;30K&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px; font-weight: bold; background-color: yellow; color: #000;&#34;&gt;34.6654&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.9379&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;0.1827&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;17.1min&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;120&lt;/td&gt;
-                &lt;td style=&#34;padding: 2px;&#34;&gt;124MB&lt;/td&gt;
-            &lt;/tr&gt;
-        &lt;/tbody&gt;
-    &lt;/table&gt;
-    &lt;/div&gt;
-    &lt;figcaption style=&#34;text-align: left; margin-top: 10px;&#34;&gt;
-        Table 4: Quantitative evaluation of selected techniques’ results computed over our &lt;em&gt;StructColorPainting&lt;/em&gt; scene. (The values for FPS are approximate.)
-    &lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h3 id=&#34;videos&#34;&gt;Videos&lt;/h3&gt;
-&lt;h4 id=&#34;real-scenes-1&#34;&gt;Real Scenes&lt;/h4&gt;
-&lt;p&gt;RGB renders of interactive visualization in SIBR viewer of an optimized real world sences with our techniques:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;em&gt;StructColorPainting&lt;/em&gt; scene
-
-
-    
-    &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/tZq4jsZ8WY8?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-      &gt;&lt;/iframe&gt;
-    &lt;/div&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;em&gt;StructColorTaylorSwift&lt;/em&gt; scene
-
-
-    
-    &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/vnXgaGInYX0?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-      &gt;&lt;/iframe&gt;
-    &lt;/div&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;br&gt;
-&lt;h4 id=&#34;synthesized-scenes-using-just-primaries&#34;&gt;Synthesized Scenes Using Just Primaries&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;Simulating Structural Color Object (Pseudo) before Laser Printing:&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img src=&#34;https://prakashknaikade.github.io/publications/nvs_structural_color_object/pipeline_gsplat.jpg&#34;
-    alt=&#34;Figure 2: Pipeline of Synthesizing Arbitrary Images of Structural Color Object for Arbitrary Viewing Directions.&#34;&gt;&lt;figcaption&gt;
-      &lt;p&gt;Figure 2: Pipeline of Synthesizing Arbitrary Images of Structural Color Object for Arbitrary Viewing Directions.&lt;/p&gt;
-    &lt;/figcaption&gt;
-&lt;/figure&gt;
-
-&lt;ul&gt;
-&lt;li&gt;Comparison between real structural color object views and respective synthesized views using just primaries for respective view directions:
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;em&gt;StructColorTaylorSwift&lt;/em&gt; scene
-
-  
-      
-      &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-        &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/IqN4TfwjbUg?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-        &gt;&lt;/iframe&gt;
-      &lt;/div&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;RGB renders of interactive visualization in SIBR viewer of an optimized synthetic scene, generated using synthesized images created just with primaries:
-
-  
-      
-      &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-        &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/zgNw58280oE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-        &gt;&lt;/iframe&gt;
-      &lt;/div&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;br&gt;
-&lt;ul&gt;
-&lt;li&gt;Synthesizing views using only the earlier tracked primaries for respective view directions, before laser printing the structural color object:
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;Synthesized views using just primaries for respective view directions:
-
-  
-      
-      &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-        &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/rTgbTI3_wc4?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-        &gt;&lt;/iframe&gt;
-      &lt;/div&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;RGB renders of interactive visualization in SIBR viewer of an optimized synthetic scene, generated using synthesized images created just with primaries:
-
-  
-      
-      &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-        &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/YFhxmVF7vNk?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-        &gt;&lt;/iframe&gt;
-      &lt;/div&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&#34;3d-web-viewer&#34;&gt;3D Web Viewer&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://prakashknaikade.github.io/StructColorPaintingViewer/&#34;&gt;&lt;strong&gt;StructColorPaintingViewer&lt;/strong&gt;&lt;/a&gt; is a webviwer to visulaize the structural color objects.
-The webviewer is implemented with help of &lt;a href=&#34;https://github.com/huggingface/gsplat.js&#34;&gt;gsplat.js&lt;/a&gt; but it only supports scenes optimized with spherical harmonics (SH) of degree 0. However, scenes optimized with SH0 don&amp;rsquo;t achieve the same quality as those optimized with SH3, which is evident from above videos of renderings of scenes optimized with SH3 in SIBR viewer.&lt;/p&gt;
-&lt;iframe src=&#34;https://prakashknaikade.github.io/StructColorPaintingViewer/&#34;
-        width=&#34;100%&#34; height=&#34;600px&#34;
-        style=&#34;border: none;&#34;&gt;
-&lt;/iframe&gt;
-&lt;h3 id=&#34;bibtex&#34;&gt;BibTeX&lt;/h3&gt;
-&lt;p&gt;@misc{naikade_2024_20258767,
-author       = {Naikade, Prakash},
-title        = {Novel View Synthesis of Structural Color Objects
+&lt;/p>
+&lt;h3 id="tldr">TLDR&lt;/h3>
+&lt;p>This work is the result of my master thesis on &amp;ldquo;Novel View Synthesis of Structural Color Objects Created by Laser Markings&amp;rdquo;, in collaboration with &lt;a href="https://aidam.mpi-inf.mpg.de/?view=home">AIDAM&lt;/a>, &lt;a href="https://www.oraclase.com/">Oraclase&lt;/a>, &lt;a href="https://www.mpi-inf.mpg.de/home/">MPI-Inf&lt;/a>, and &lt;a href="https://saarland-informatics-campus.de/en/">SIC&lt;/a>.&lt;/p>
+&lt;div class="flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900">
+&lt;span class="pr-3 pt-1 text-primary-600 dark:text-primary-300">
+&lt;svg height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z"/>&lt;/svg>
+&lt;/span>
+&lt;span class="dark:text-neutral-300">&lt;p style="font-size: 1.1rem;">
+This work marks the beginning of Novel View Synthesis (NVS) of structural color objects and opens up potential avenues for various future research directions and endeavors.
+&lt;/p>
+&lt;p style="font-size: 1.1rem;">
+&lt;b>Beginners&lt;/b>: This thesis will help beginners grasp the brief history of radiance field methods and essential preliminaries, such as the mathematics, tools, and concepts necessary to understand NVS methods. Furthermore, it will serve as a foundational guide for novice researchers interested in exploring the novel view synthesis of specular and shiny objects with high view-dependent colors, commonly referred to as Structural Colors or Pearlescent Colors.
+&lt;/p>
+&lt;p style="font-size: 1.1rem;">
+&lt;b>Advanced Researchers&lt;/b>: This thesis will also be a valuable reference for advanced researchers who may wish to revisit the fundamental concepts and access the &lt;em>StructColorToaster scene&lt;/em> from new &lt;em>Structural Color Blender Dataset&lt;/em>. Additionally, the thesis discusses approaches to improve results and outlines potential future research directions.
+&lt;/p>
+&lt;p style="font-size: 1.1rem;">
+&lt;b>Technical Artists&lt;/b>: This thesis provides an overview of how the new Gaussian Splatting technology can be applied to various use cases and demonstrates the life cycle of a specific use case in interactive product visualization, from capturing the product to visualizing it in a web viewer.
+&lt;/p>
+&lt;/span>
+&lt;/div>
+&lt;h3 id="datasets">Datasets&lt;/h3>
+&lt;ul>
+&lt;li>
+&lt;p>Structural Color Blender Dataset (Synthetic Scenes)&lt;/p>
+&lt;ul>
+&lt;li>&lt;em>StructColorToaster&lt;/em> Scene: Access Blender source and dataset from 👉&lt;a href="https://www.dropbox.com/scl/fo/9btslfn5y71lb6ct4jy62/AJ-6C-8QmycAND85arMPBDQ?rlkey=tqq444p2k608el58aoq5tzbvf&amp;amp;e=1&amp;amp;st=qcq9xn97&amp;amp;dl=0">here&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>
+&lt;p>Real Scenes&lt;/p>
+&lt;ul>
+&lt;li>&lt;em>StructColorPainting&lt;/em> Scene&lt;/li>
+&lt;li>&lt;em>StructColorPaintingOld&lt;/em> Scene&lt;/li>
+&lt;li>&lt;em>StructColorPrimaries&lt;/em> Scene&lt;/li>
+&lt;li>&lt;em>StructColorTaylorSwift&lt;/em> Scene&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;h3 id="evaluation">Evaluation&lt;/h3>
+&lt;h4 id="structural-color-blender-dataset-synthetic-scenes">Structural Color Blender Dataset (Synthetic Scenes)&lt;/h4>
+&lt;ul>
+&lt;li>Evaluation of selected SOTA methods on &lt;em>StructColorToaster&lt;/em> scene:&lt;/li>
+&lt;/ul>
+&lt;figure style="width: 100%; max-width: 600px; margin: auto;">
+&lt;div class="table-wrapper">
+&lt;table style="font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;">
+&lt;thead>
+&lt;tr>
+&lt;th style="padding: 2px;">Method&lt;/th>
+&lt;th style="padding: 2px;">Iterations&lt;/th>
+&lt;th style="padding: 2px;">PSNR &amp;#8593;&lt;/th>
+&lt;th style="padding: 2px;">SSIM &amp;#8593;&lt;/th>
+&lt;th style="padding: 2px;">LPIPS &amp;#8595;&lt;/th>
+&lt;th style="padding: 2px;">Train&lt;/th>
+&lt;th style="padding: 2px;">FPS&lt;/th>
+&lt;th style="padding: 2px;">Memory&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="padding: 2px;">NeRF&lt;/td>
+&lt;td style="padding: 2px;">50K&lt;/td>
+&lt;td style="padding: 2px;">23.359&lt;/td>
+&lt;td style="padding: 2px;">0.8427&lt;/td>
+&lt;td style="padding: 2px;">0.1895&lt;/td>
+&lt;td style="padding: 2px;">1 day&lt;/td>
+&lt;td style="padding: 2px;">0.001&lt;/td>
+&lt;td style="padding: 2px;">22MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">InstantNGP&lt;/td>
+&lt;td style="padding: 2px;">50K&lt;/td>
+&lt;td style="padding: 2px;">19.659&lt;/td>
+&lt;td style="padding: 2px;">0.8109&lt;/td>
+&lt;td style="padding: 2px;">0.2068&lt;/td>
+&lt;td style="padding: 2px;">23 min&lt;/td>
+&lt;td style="padding: 2px;">6&lt;/td>
+&lt;td style="padding: 2px;">159.2MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Mip-NeRF&lt;/td>
+&lt;td style="padding: 2px;">250K&lt;/td>
+&lt;td style="padding: 2px;">22.818&lt;/td>
+&lt;td style="padding: 2px;">0.877&lt;/td>
+&lt;td style="padding: 2px;">0.1263&lt;/td>
+&lt;td style="padding: 2px;">1 day&lt;/td>
+&lt;td style="padding: 2px;">0.03&lt;/td>
+&lt;td style="padding: 2px;">15.9MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">NeRFacto&lt;/td>
+&lt;td style="padding: 2px;">50K&lt;/td>
+&lt;td style="padding: 2px;">19.305&lt;/td>
+&lt;td style="padding: 2px;">0.8056&lt;/td>
+&lt;td style="padding: 2px;">0.2123&lt;/td>
+&lt;td style="padding: 2px;">35 min&lt;/td>
+&lt;td style="padding: 2px;">0.6&lt;/td>
+&lt;td style="padding: 2px;">168MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Ref-NeRF&lt;/td>
+&lt;td style="padding: 2px;">250K&lt;/td>
+&lt;td style="padding: 2px;">27.5194&lt;/td>
+&lt;td style="padding: 2px;">0.9142&lt;/td>
+&lt;td style="padding: 2px;">0.1286&lt;/td>
+&lt;td style="padding: 2px;">2 days&lt;/td>
+&lt;td style="padding: 2px;">0.3&lt;/td>
+&lt;td style="padding: 2px;">8.2MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">3D-GS&lt;/td>
+&lt;td style="padding: 2px;">30K&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">24.0435&lt;/td>
+&lt;td style="padding: 2px;">0.9065&lt;/td>
+&lt;td style="padding: 2px;">0.1061&lt;/td>
+&lt;td style="padding: 2px;">20 min&lt;/td>
+&lt;td style="padding: 2px;">140&lt;/td>
+&lt;td style="padding: 2px;">77MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">3D-GS&lt;/td>
+&lt;td style="padding: 2px;">60K&lt;/td>
+&lt;td style="padding: 2px;">24.3117&lt;/td>
+&lt;td style="padding: 2px;">0.9070&lt;/td>
+&lt;td style="padding: 2px;">0.1052&lt;/td>
+&lt;td style="padding: 2px;">30 min&lt;/td>
+&lt;td style="padding: 2px;">140&lt;/td>
+&lt;td style="padding: 2px;">77MB&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;/div>
+&lt;figcaption style="text-align: left; margin-top: 10px;">
+Table 1: Quantitative evaluation of selected methods' results computed over our &lt;em>StructColorToaster&lt;/em> Scene. &lt;br> (The values for the Train time and FPS are approximate.)
+&lt;/figcaption>
+&lt;/figure>
+&lt;ul>
+&lt;li>Renders of optimized &lt;em>StructColorToaster&lt;/em> Scene using 3D-GS:
+&lt;figure>&lt;img src="https://prakashknaikade.github.io/publications/nvs_structural_color_object/3DGS_Toaster.jpeg"
+alt="Figure 1: The renderings show that 3D-GS able to capture the crisp shininess appearance of the surface. However, it does improve in learning specular reflections with increasing iterations, it is still not up to the mark and suffures from holes and aliasing effect aka popping artifacts.">&lt;figcaption>
+&lt;p>Figure 1: The renderings show that 3D-GS able to capture the crisp shininess appearance of the surface. However, it does improve in learning specular reflections with increasing iterations, it is still not up to the mark and suffures from holes and aliasing effect aka popping artifacts.&lt;/p>
+&lt;/figcaption>
+&lt;/figure>
+&lt;/li>
+&lt;/ul>
+&lt;h4 id="real-scenes">Real Scenes&lt;/h4>
+&lt;ul>
+&lt;li>Evalution of different choices on &lt;em>StructColorPainting&lt;/em> and &lt;em>StructColorPaintingOld&lt;/em> Scenes&lt;/li>
+&lt;/ul>
+&lt;figure style="width: 100%; max-width: 600px; margin: auto;">
+&lt;div class="table-wrapper">
+&lt;table style="font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;">
+&lt;thead>
+&lt;tr>
+&lt;th style="padding: 2px;">Method&lt;/th>
+&lt;th style="padding: 2px;">7K&lt;/th>
+&lt;th style="padding: 2px;">30K&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="padding: 2px;">Vanilla 3D-GS&lt;/td>
+&lt;td style="padding: 2px;">27.11&lt;/td>
+&lt;td style="padding: 2px;">28.92&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Cleaned-SfM&lt;/td>
+&lt;td style="padding: 2px;">27.6715&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">29.1789&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">With-Masks&lt;/td>
+&lt;td style="padding: 2px;">9.352&lt;/td>
+&lt;td style="padding: 2px;">9.4603&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">With-Cropped-Images/RGBA Images&lt;/td>
+&lt;td style="padding: 2px;">29.1759&lt;/td>
+&lt;td style="padding: 2px;">30.0007&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;"> With-Cropped-Images/RGBA Images: &lt;br> (No-Densification + No-Position Optimization)&lt;/td>
+&lt;td style="padding: 2px;">24.4612&lt;/td>
+&lt;td style="padding: 2px;">25.089&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Densify Until Iteration = 30000&lt;/td>
+&lt;td style="padding: 2px;">26.8325&lt;/td>
+&lt;td style="padding: 2px;">29.4149&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Densification Interval = 30&lt;/td>
+&lt;td style="padding: 2px;">25.2634&lt;/td>
+&lt;td style="padding: 2px;">28.6454&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Densification Interval = 50&lt;/td>
+&lt;td style="padding: 2px;">26.0189&lt;/td>
+&lt;td style="padding: 2px;">28.2718&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Reset Opacity = Every 1000 Iteration&lt;/td>
+&lt;td style="padding: 2px;">27.7216&lt;/td>
+&lt;td style="padding: 2px;">29.2581&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Reset Opacity = Every 2000 Iteration&lt;/td>
+&lt;td style="padding: 2px;">27.6354&lt;/td>
+&lt;td style="padding: 2px;">29.1786&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Reset Opacity = Every 5000 Iteration&lt;/td>
+&lt;td style="padding: 2px;">27.82&lt;/td>
+&lt;td style="padding: 2px;">29.2726&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">SH-Degree 0&lt;/td>
+&lt;td style="padding: 2px;">26.4699&lt;/td>
+&lt;td style="padding: 2px;">27.9771&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">White-Background&lt;/td>
+&lt;td style="padding: 2px;">27.6579&lt;/td>
+&lt;td style="padding: 2px;">29.2025&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Random-Background&lt;/td>
+&lt;td style="padding: 2px;">27.7607&lt;/td>
+&lt;td style="padding: 2px;">29.3303&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">No-Densification&lt;/td>
+&lt;td style="padding: 2px;">17.7919&lt;/td>
+&lt;td style="padding: 2px;">18.3929&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Reduced Number of Images = 297&lt;/td>
+&lt;td style="padding: 2px;">27.3657&lt;/td>
+&lt;td style="padding: 2px;">28.7223&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Anisotropy-Regularizer&lt;/td>
+&lt;td style="padding: 2px;">27.5747&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">29.4191&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;/div>
+&lt;figcaption style="text-align: left; margin-top: 10px;">Table 2: PSNR Score for ablation runs. Quantitative evaluation of results computed over our &lt;em>StructColorPainting&lt;/em> scene using different 3D-GS settings. (The values for FPS are approximate.)&lt;/figcaption>
+&lt;/figure>
+&lt;ul>
+&lt;li>Evaluation of selected techniques’ results computed over our &lt;em>StructColorPainting&lt;/em> scene:&lt;/li>
+&lt;/ul>
+&lt;figure style="width: 100%; max-width: 600px; margin: auto;">
+&lt;div class="table-wrapper">
+&lt;table style="font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;">
+&lt;thead>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;th style="padding: 2px;">Method&lt;/th>
+&lt;th style="padding: 2px;">Iterations&lt;/th>
+&lt;th style="padding: 2px;">PSNR &amp;#8593;&lt;/th>
+&lt;th style="padding: 2px;">SSIM &amp;#8593;&lt;/th>
+&lt;th style="padding: 2px;">LPIPS &amp;#8595;&lt;/th>
+&lt;th style="padding: 2px;">Train&lt;/th>
+&lt;th style="padding: 2px;">FPS&lt;/th>
+&lt;th style="padding: 2px;">Memory&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="padding: 2px;">Cleaned-SfM&lt;/td>
+&lt;td style="padding: 2px;">7K&lt;/td>
+&lt;td style="padding: 2px;">27.6452&lt;/td>
+&lt;td style="padding: 2px;">0.9221&lt;/td>
+&lt;td style="padding: 2px;">0.1795&lt;/td>
+&lt;td style="padding: 2px;">5.122min&lt;/td>
+&lt;td style="padding: 2px;">150&lt;/td>
+&lt;td style="padding: 2px;">79MB&lt;/td>
+&lt;/tr>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;td>&lt;/td>
+&lt;td style="padding: 2px;">30K&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">29.1789&lt;/td>
+&lt;td style="padding: 2px;">0.9342&lt;/td>
+&lt;td style="padding: 2px;">0.1602&lt;/td>
+&lt;td style="padding: 2px;">27.69min&lt;/td>
+&lt;td style="padding: 2px;">120&lt;/td>
+&lt;td style="padding: 2px;">150MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Anisotropy-Regularizer&lt;/td>
+&lt;td style="padding: 2px;">7K&lt;/td>
+&lt;td style="padding: 2px;">27.5476&lt;/td>
+&lt;td style="padding: 2px;">0.9223&lt;/td>
+&lt;td style="padding: 2px;">0.1780&lt;/td>
+&lt;td style="padding: 2px;">5.134min&lt;/td>
+&lt;td style="padding: 2px;">150&lt;/td>
+&lt;td style="padding: 2px;">78.6MB&lt;/td>
+&lt;/tr>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;td>&lt;/td>
+&lt;td style="padding: 2px;">30K&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">29.9631&lt;/td>
+&lt;td style="padding: 2px;">0.9346&lt;/td>
+&lt;td style="padding: 2px; ">0.1572&lt;/td>
+&lt;td style="padding: 2px;">26.35 min&lt;/td>
+&lt;td style="padding: 2px;">120&lt;/td>
+&lt;td style="padding: 2px;">152.4MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">Anisotropy-Regularizer:&lt;br>297-Images&lt;/td>
+&lt;td style="padding: 2px;">7K&lt;/td>
+&lt;td style="padding: 2px;">26.9920&lt;/td>
+&lt;td style="padding: 2px;">0.9238&lt;/td>
+&lt;td style="padding: 2px;">0.1833&lt;/td>
+&lt;td style="padding: 2px;">5.812 min&lt;/td>
+&lt;td style="padding: 2px;">150&lt;/td>
+&lt;td style="padding: 2px;">86.1MB&lt;/td>
+&lt;/tr>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;td>&lt;/td>
+&lt;td style="padding: 2px;">30K&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">29.3213&lt;/td>
+&lt;td style="padding: 2px;">0.9339&lt;/td>
+&lt;td style="padding: 2px;">0.1648&lt;/td>
+&lt;td style="padding: 2px;">28.57min&lt;/td>
+&lt;td style="padding: 2px;">120&lt;/td>
+&lt;td style="padding: 2px;">176.2MB&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;/div>
+&lt;figcaption style="text-align: left; margin-top: 10px;">
+Table 3: Quantitative evaluation of selected techniques’ results computed over our &lt;em>StructColorPainting&lt;/em> scene. (The values for FPS are approximate).
+&lt;/figcaption>
+&lt;/figure>
+&lt;ul>
+&lt;li>Evaluation of renderings using our techniques’ and gsplat with cleaned SfM and additional features computed over &lt;em>StructColorTaylorSwift&lt;/em> scene:&lt;/li>
+&lt;/ul>
+&lt;figure style="width: 100%; max-width: 600px; margin: auto;">
+&lt;div class="table-wrapper">
+&lt;table style="font-size: 0.9rem; padding: 2px; margin: auto; border-collapse: collapse;">
+&lt;thead>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;th style="padding: 2px;">Method&lt;/th>
+&lt;th style="padding: 2px;">Iterations&lt;/th>
+&lt;th style="padding: 2px;">PSNR &amp;#8593;&lt;/th>
+&lt;th style="padding: 2px;">SSIM &amp;#8593;&lt;/th>
+&lt;th style="padding: 2px;">LPIPS &amp;#8595;&lt;/th>
+&lt;th style="padding: 2px;">Train&lt;/th>
+&lt;th style="padding: 2px;">FPS&lt;/th>
+&lt;th style="padding: 2px;">Memory&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="padding: 2px;">Our Techniques&lt;/td>
+&lt;td style="padding: 2px;">7K&lt;/td>
+&lt;td style="padding: 2px;">30.2567&lt;/td>
+&lt;td style="padding: 2px;">0.9338&lt;/td>
+&lt;td style="padding: 2px;">0.1921&lt;/td>
+&lt;td style="padding: 2px;">4.123min&lt;/td>
+&lt;td style="padding: 2px;">150&lt;/td>
+&lt;td style="padding: 2px;">55MB&lt;/td>
+&lt;/tr>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;td>&lt;/td>
+&lt;td style="padding: 2px;">30K&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">33.6547&lt;/td>
+&lt;td style="padding: 2px;">0.9458&lt;/td>
+&lt;td style="padding: 2px;">0.1749&lt;/td>
+&lt;td style="padding: 2px;">18.5min&lt;/td>
+&lt;td style="padding: 2px;">120&lt;/td>
+&lt;td style="padding: 2px;">94MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">gsplat&lt;/td>
+&lt;td style="padding: 2px;">7K&lt;/td>
+&lt;td style="padding: 2px;">31.8051&lt;/td>
+&lt;td style="padding: 2px;">0.9391&lt;/td>
+&lt;td style="padding: 2px;">0.1880&lt;/td>
+&lt;td style="padding: 2px;">2.86min&lt;/td>
+&lt;td style="padding: 2px;">150&lt;/td>
+&lt;td style="padding: 2px;">64MB&lt;/td>
+&lt;/tr>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;td>&lt;/td>
+&lt;td style="padding: 2px;">30K&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">34.6451&lt;/td>
+&lt;td style="padding: 2px;">0.9511&lt;/td>
+&lt;td style="padding: 2px;">0.1658&lt;/td>
+&lt;td style="padding: 2px;">16.61min&lt;/td>
+&lt;td style="padding: 2px;">120&lt;/td>
+&lt;td style="padding: 2px;">119MB&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="padding: 2px;">gsplat + Mip-Splatting&lt;/td>
+&lt;td style="padding: 2px;">7K&lt;/td>
+&lt;td style="padding: 2px;">31.3528&lt;/td>
+&lt;td style="padding: 2px;">0.9362&lt;/td>
+&lt;td style="padding: 2px;">0.1922&lt;/td>
+&lt;td style="padding: 2px;">2.54min&lt;/td>
+&lt;td style="padding: 2px;">150&lt;/td>
+&lt;td style="padding: 2px;">66MB&lt;/td>
+&lt;/tr>
+&lt;tr style="border-bottom: 3px solid grey;">
+&lt;td>&lt;/td>
+&lt;td style="padding: 2px;">30K&lt;/td>
+&lt;td style="padding: 2px; font-weight: bold; background-color: yellow; color: #000;">34.6654&lt;/td>
+&lt;td style="padding: 2px;">0.9379&lt;/td>
+&lt;td style="padding: 2px;">0.1827&lt;/td>
+&lt;td style="padding: 2px;">17.1min&lt;/td>
+&lt;td style="padding: 2px;">120&lt;/td>
+&lt;td style="padding: 2px;">124MB&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;/div>
+&lt;figcaption style="text-align: left; margin-top: 10px;">
+Table 4: Quantitative evaluation of selected techniques’ results computed over our &lt;em>StructColorPainting&lt;/em> scene. (The values for FPS are approximate.)
+&lt;/figcaption>
+&lt;/figure>
+&lt;h3 id="videos">Videos&lt;/h3>
+&lt;h4 id="real-scenes-1">Real Scenes&lt;/h4>
+&lt;p>RGB renders of interactive visualization in SIBR viewer of an optimized real world sences with our techniques:&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;em>StructColorPainting&lt;/em> scene
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/tZq4jsZ8WY8?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
+>&lt;/iframe>
+&lt;/div>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;em>StructColorTaylorSwift&lt;/em> scene
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/vnXgaGInYX0?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
+>&lt;/iframe>
+&lt;/div>
+&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;br>
+&lt;h4 id="synthesized-scenes-using-just-primaries">Synthesized Scenes Using Just Primaries&lt;/h4>
+&lt;ul>
+&lt;li>Simulating Structural Color Object (Pseudo) before Laser Printing:&lt;/li>
+&lt;/ul>
+&lt;figure>&lt;img src="https://prakashknaikade.github.io/publications/nvs_structural_color_object/pipeline_gsplat.jpg"
+alt="Figure 2: Pipeline of Synthesizing Arbitrary Images of Structural Color Object for Arbitrary Viewing Directions.">&lt;figcaption>
+&lt;p>Figure 2: Pipeline of Synthesizing Arbitrary Images of Structural Color Object for Arbitrary Viewing Directions.&lt;/p>
+&lt;/figcaption>
+&lt;/figure>
+&lt;ul>
+&lt;li>Comparison between real structural color object views and respective synthesized views using just primaries for respective view directions:
+&lt;ul>
+&lt;li>
+&lt;p>&lt;em>StructColorTaylorSwift&lt;/em> scene
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/IqN4TfwjbUg?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
+>&lt;/iframe>
+&lt;/div>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>RGB renders of interactive visualization in SIBR viewer of an optimized synthetic scene, generated using synthesized images created just with primaries:
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/zgNw58280oE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
+>&lt;/iframe>
+&lt;/div>
+&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;br>
+&lt;ul>
+&lt;li>Synthesizing views using only the earlier tracked primaries for respective view directions, before laser printing the structural color object:
+&lt;ul>
+&lt;li>
+&lt;p>Synthesized views using just primaries for respective view directions:
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/rTgbTI3_wc4?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
+>&lt;/iframe>
+&lt;/div>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>RGB renders of interactive visualization in SIBR viewer of an optimized synthetic scene, generated using synthesized images created just with primaries:
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/YFhxmVF7vNk?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
+>&lt;/iframe>
+&lt;/div>
+&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;h3 id="3d-web-viewer">3D Web Viewer&lt;/h3>
+&lt;p>&lt;a href="https://prakashknaikade.github.io/StructColorPaintingViewer/">&lt;strong>StructColorPaintingViewer&lt;/strong>&lt;/a> is a webviwer to visulaize the structural color objects.
+The webviewer is implemented with help of &lt;a href="https://github.com/huggingface/gsplat.js">gsplat.js&lt;/a> but it only supports scenes optimized with spherical harmonics (SH) of degree 0. However, scenes optimized with SH0 don&amp;rsquo;t achieve the same quality as those optimized with SH3, which is evident from above videos of renderings of scenes optimized with SH3 in SIBR viewer.&lt;/p>
+&lt;iframe src="https://prakashknaikade.github.io/StructColorPaintingViewer/"
+width="100%" height="600px"
+style="border: none;">
+&lt;/iframe>
+&lt;h3 id="bibtex">BibTeX&lt;/h3>
+&lt;p>@misc{naikade_2024_20258767,
+author = {Naikade, Prakash},
+title = {Novel View Synthesis of Structural Color Objects
 Created by Laser Markings
 },
-month        = aug,
-year         = 2024,
-publisher    = {Zenodo},
-doi          = {10.5281/zenodo.20258767},
-url          = {https://doi.org/10.5281/zenodo.20258767},
-}&lt;/p&gt;
-&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
-&lt;p style=&#34;font-size: 1.1rem;&#34;&gt;
-1. [NeRF] Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, and Ren Ng. Nerf: Representing scenes as neural radiance fields for view synthesis. ECCV, 2020.&lt;br&gt;  
-2. [InstantNGP] Thomas Muller, Alex Evans, Christoph Schied, and Alexander Keller. Instant neural graphics primitives with a multiresolution hash encoding. ACM Trans.Graph., July 2022.&lt;br&gt; 
-3. [Mip-NeRF] Jonathan T. Barron, Ben Mildenhall, Matthew Tancik, Peter Hedman, Ricardo Martin-Brualla, and Pratul P. Srinivasan. Mip-nerf: A multiscale representation for anti-aliasing neural radiance fields. ICCV, 2021.&lt;br&gt;
-4. [NeRFacto] Matthew Tancik, Ethan Weber, Evonne Ng, Ruilong Li, Brent Yi, Justin Kerr, Terrance Wang, Alexander Kristoffersen, Jake Austin, Kamyar Salahi, Abhik Ahuja, David McAllister, and Angjoo Kanazawa. Nerfstudio: A modular framework for neural radiance field development. ACM SIGGRAPH 2023.&lt;br&gt;
-5. [Ref-NeRF] Dor Verbin, Peter Hedman, Ben Mildenhall, Todd Zickler, Jonathan T. Barron, and Pratul P. Srinivasan. Ref-NeRF: Structured view-dependent appearance for neural radiance fields. CVPR, 2022.&lt;br&gt; 
+month = aug,
+year = 2024,
+publisher = {Zenodo},
+doi = {10.5281/zenodo.20258767},
+url = {https://doi.org/10.5281/zenodo.20258767},
+}&lt;/p>
+&lt;h3 id="references">References&lt;/h3>
+&lt;p style="font-size: 1.1rem;">
+1. [NeRF] Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, and Ren Ng. Nerf: Representing scenes as neural radiance fields for view synthesis. ECCV, 2020.&lt;br>
+2. [InstantNGP] Thomas Muller, Alex Evans, Christoph Schied, and Alexander Keller. Instant neural graphics primitives with a multiresolution hash encoding. ACM Trans.Graph., July 2022.&lt;br>
+3. [Mip-NeRF] Jonathan T. Barron, Ben Mildenhall, Matthew Tancik, Peter Hedman, Ricardo Martin-Brualla, and Pratul P. Srinivasan. Mip-nerf: A multiscale representation for anti-aliasing neural radiance fields. ICCV, 2021.&lt;br>
+4. [NeRFacto] Matthew Tancik, Ethan Weber, Evonne Ng, Ruilong Li, Brent Yi, Justin Kerr, Terrance Wang, Alexander Kristoffersen, Jake Austin, Kamyar Salahi, Abhik Ahuja, David McAllister, and Angjoo Kanazawa. Nerfstudio: A modular framework for neural radiance field development. ACM SIGGRAPH 2023.&lt;br>
+5. [Ref-NeRF] Dor Verbin, Peter Hedman, Ben Mildenhall, Todd Zickler, Jonathan T. Barron, and Pratul P. Srinivasan. Ref-NeRF: Structured view-dependent appearance for neural radiance fields. CVPR, 2022.&lt;br>
 6. [3D-GS] Bernhard Kerbl, Georgios Kopanas, Thomas Leimkuehler, and George Drettakis. 3d gaussian splatting for real-time radiance field rendering. ACM Transactions on Graphics, July 2023.
-&lt;/p&gt;  
-</description>
-    </item>
-    
-    <item>
-      <title>Diffusion Models</title>
-      <link>https://prakashknaikade.github.io/project/diffusion-models/</link>
-      <pubDate>Tue, 25 Jun 2024 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/diffusion-models/</guid>
-      <description>&lt;p&gt;This repo is a basic implementation of Diffusion Model to understand how diffusion works. This is the outcome of project course &lt;a href=&#34;https://www.coursera.org/projects/how-diffusion-models-work-project&#34;&gt;How Diffusion Models&lt;/a&gt; Work that I completed.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Learn-LLMs</title>
-      <link>https://prakashknaikade.github.io/project/llms/</link>
-      <pubDate>Wed, 15 May 2024 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/llms/</guid>
-      <description>&lt;p&gt;This Project is result of getting a hands-on experience of using different LLM models and tools. I am going to use a lot of tools and practice with small projects that will grow as I apply the new knowledge acquired. This repo is going to be a basic implementation of different LLMs to understand the finetuning, data preparation, evaluation &amp;amp; other techniques related to/of LLMs.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>💼 Experience</title>
-      <link>https://prakashknaikade.github.io/experience/</link>
-      <pubDate>Tue, 24 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/experience/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Human Action Recognition (HAR)</title>
-      <link>https://prakashknaikade.github.io/project/har/</link>
-      <pubDate>Wed, 23 Aug 2023 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/har/</guid>
-      <description>&lt;p&gt;Investigating the performance of different deep learning models and their ensembles used for HAR in still images.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Mini-RayTracer</title>
-      <link>https://prakashknaikade.github.io/project/mini-ray-tracer/</link>
-      <pubDate>Mon, 15 May 2023 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/mini-ray-tracer/</guid>
-      <description>&lt;p&gt;Developing simple ray tracing engine in C++.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Projects</title>
-      <link>https://prakashknaikade.github.io/projects/</link>
-      <pubDate>Thu, 02 Feb 2023 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/projects/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Adversarial Reinforcement Learning</title>
-      <link>https://prakashknaikade.github.io/teaching-papers/adversarial---rl/</link>
-      <pubDate>Tue, 24 Jan 2023 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/teaching-papers/adversarial---rl/</guid>
-      <description>&lt;p&gt;Research papers covered in this post will showcase the landscape of attacks on RL agents and the optimal attack strategies, which is crucial for understanding security threats against the deployed systems. In particular, the research papers will cover optimal attack strategies for test-time, backdoor, and training-time (environment poisoning) attacks on RL agents. These research papers provides better perspective of important problems for developing robust and secure algorithms in sequential decision-making settings. This repo is result of &lt;a href=&#34;https://machineteaching.mpi-sws.org/course-adversarialrl-w21.html&#34;&gt;Course - Adversarial Reinforcement Learning&lt;/a&gt;, I followed at Saarland University.&lt;/p&gt;
-&lt;h2 id=&#34;summaryoverview&#34;&gt;Summary/Overview&lt;/h2&gt;
-&lt;p&gt;Find the summary of following papers 📕&lt;a href=&#34;https://github.com/prakashknaikade/Adversarial-Reinforcement-Learning-Key-Research-Papers&#34;&gt;PDF Here&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id=&#34;list-of-research-papers-covered&#34;&gt;List of research papers covered&lt;/h2&gt;
-&lt;h3 id=&#34;test-time-attacks&#34;&gt;Test-time attacks&lt;/h3&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;Tactics of Adversarial Attack on Deep Reinforcement Learning Agents
-by Y. Lin, Z. Hong, Y. Liao, M. Shih, M. Liu, and M. Sun, at IJCAI 2017.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Stealthy and Efficient Adversarial Attacks against Deep Reinforcement Learning
-by J. Sun, T. Zhang, X. Xie, L. Ma, Y. Zheng, K. Chen, and Y. Liu, at AAAI 2020.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Robust Deep Reinforcement Learning against Adversarial Perturbations on State Observations
-by H. Zhang, H. Chen, C. Xiao, B. Li, M. Liu, D. Boning, and C. Hsieh, at NeurIPS 2020.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3 id=&#34;backdoor-attacks&#34;&gt;Backdoor attacks&lt;/h3&gt;
-&lt;ol start=&#34;4&#34;&gt;
-&lt;li&gt;
-&lt;p&gt;TrojDRL: Evaluation of Backdoor Attacks on Deep Reinforcement Learning
-by P. Kiourti, K. Wardega, S. Jha, and W. Li, at DAC 2020.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Temporal Watermarks for Deep Reinforcement Learning Modelss
-by K. Chen, S. Guo, T. Zhang, S. Li, and Y. Liu, at AAMAS 2021.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3 id=&#34;training-time-attacks&#34;&gt;Training-time attacks&lt;/h3&gt;
-&lt;ol start=&#34;6&#34;&gt;
-&lt;li&gt;
-&lt;p&gt;Policy Teaching via Environment Poisoning: Training-time Adversarial Attacks against Reinforcement Learning
-by A. Rakhsha, G. Radanovic, R. Devidze, X. Zhu, and A. Singla, at ICML 2020.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Vulnerability-Aware Poisoning Mechanism for Online RL with Unknown Dynamics
-by Y. Sun, D. Huo, and F. Huang, at ICLR 2021.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Defense Against Reward Poisoning Attacks in Reinforcement Learning
-by K. Banihashem, A. Singla, and G. Radanovic, at arXiv preprint 2021.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Object Detection</title>
-      <link>https://prakashknaikade.github.io/project/object-detection/</link>
-      <pubDate>Mon, 28 Nov 2022 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/object-detection/</guid>
-      <description>&lt;p&gt;In this notebook we will go over on how to train a object detection model on custom dataset using TensorFlow Object Detection API 2. For this purpose I used Oxford Pets dataset. We will monitor model training using TensorBoard.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Easy Flappy Bird</title>
-      <link>https://prakashknaikade.github.io/project/easy-flappy-bird/</link>
-      <pubDate>Fri, 25 Nov 2022 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/easy-flappy-bird/</guid>
-      <description>&lt;p&gt;This repo is simple implementation of Flappy Bird game using Unity and C# for learning purpose.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Covid19 Detection</title>
-      <link>https://prakashknaikade.github.io/project/covid19_detection/</link>
-      <pubDate>Tue, 22 Nov 2022 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/covid19_detection/</guid>
-      <description>&lt;p&gt;This project is aimed at covid19 detection using pretrained ResNet50 model.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Synthetic Dataset Creation</title>
-      <link>https://prakashknaikade.github.io/project/synthetic-dataset/</link>
-      <pubDate>Sat, 22 Oct 2022 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/synthetic-dataset/</guid>
-      <description>&lt;p&gt;This repo is simple demo of synthetic data creation using Blender and Python.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Chatbot - Villa Nennig</title>
-      <link>https://prakashknaikade.github.io/project/chatbot/</link>
-      <pubDate>Thu, 15 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/chatbot/</guid>
-      <description>&lt;p&gt;This chatbot helps the user throughout their journey of visiting a museum of the Roman Villa Nennig! We developed this chatbot using Google Cloud, Dialogflow Essentials and Telegram.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Ludwig-Palette: an AR painting game</title>
-      <link>https://prakashknaikade.github.io/project/ludwig-palette/</link>
-      <pubDate>Thu, 15 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/ludwig-palette/</guid>
-      <description>&lt;p&gt;Objective of game is to help visitors of the Ludwig church, a historical church in Saarbrücken, explore the environment of the church in an entertaining way, we have created an AR-enabled painting app to be played inside the church. Players of this game need to walk to the different areas of the church while painting the surfaces. The app is developed using Unity and Vuforia engine.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Image Segmentation</title>
-      <link>https://prakashknaikade.github.io/project/image-segmentation/</link>
-      <pubDate>Wed, 06 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/project/image-segmentation/</guid>
-      <description>&lt;p&gt;This computer vision project is the pytorch implementations of UNet architecture for image segmenation on psacalVOC dataset to understand how CNNs are utilized for segmentation task.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>🎓 Bachelor&#39;s Graduation</title>
-      <link>https://prakashknaikade.github.io/post/beng/</link>
-      <pubDate>Sat, 30 May 2015 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/post/beng/</guid>
-      <description>&lt;p&gt;Completed Bachelors in Computer Engineering from Pune University, India.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Secure Data Storage on Multi-Cloud Using DNA Based Cryptography</title>
-      <link>https://prakashknaikade.github.io/publications/dna_based_cryptography/</link>
-      <pubDate>Sun, 01 Mar 2015 00:00:00 +0000</pubDate>
-      <guid>https://prakashknaikade.github.io/publications/dna_based_cryptography/</guid>
-      <description></description>
-    </item>
-    
-  </channel>
-</rss>
+&lt;/p></description></item><item><title>Diffusion Models</title><link>https://prakashknaikade.github.io/project/diffusion-models/</link><pubDate>Tue, 25 Jun 2024 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/diffusion-models/</guid><description>&lt;p>This repo is a basic implementation of Diffusion Model to understand how diffusion works. This is the outcome of project course &lt;a href="https://www.coursera.org/projects/how-diffusion-models-work-project">How Diffusion Models&lt;/a> Work that I completed.&lt;/p></description></item><item><title>Learn-LLMs</title><link>https://prakashknaikade.github.io/project/llms/</link><pubDate>Wed, 15 May 2024 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/llms/</guid><description>&lt;p>This Project is result of getting a hands-on experience of using different LLM models and tools. I am going to use a lot of tools and practice with small projects that will grow as I apply the new knowledge acquired. This repo is going to be a basic implementation of different LLMs to understand the finetuning, data preparation, evaluation &amp;amp; other techniques related to/of LLMs.&lt;/p></description></item><item><title>💼 Experience</title><link>https://prakashknaikade.github.io/experience/</link><pubDate>Tue, 24 Oct 2023 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/experience/</guid><description/></item><item><title>Human Action Recognition (HAR)</title><link>https://prakashknaikade.github.io/project/har/</link><pubDate>Wed, 23 Aug 2023 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/har/</guid><description>&lt;p>Investigating the performance of different deep learning models and their ensembles used for HAR in still images.&lt;/p></description></item><item><title>Mini-RayTracer</title><link>https://prakashknaikade.github.io/project/mini-ray-tracer/</link><pubDate>Mon, 15 May 2023 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/mini-ray-tracer/</guid><description>&lt;p>Developing simple ray tracing engine in C++.&lt;/p></description></item><item><title>Projects</title><link>https://prakashknaikade.github.io/projects/</link><pubDate>Thu, 02 Feb 2023 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/projects/</guid><description/></item><item><title>Adversarial Reinforcement Learning</title><link>https://prakashknaikade.github.io/teaching-papers/adversarial---rl/</link><pubDate>Tue, 24 Jan 2023 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/teaching-papers/adversarial---rl/</guid><description>&lt;p>Research papers covered in this post will showcase the landscape of attacks on RL agents and the optimal attack strategies, which is crucial for understanding security threats against the deployed systems. In particular, the research papers will cover optimal attack strategies for test-time, backdoor, and training-time (environment poisoning) attacks on RL agents. These research papers provides better perspective of important problems for developing robust and secure algorithms in sequential decision-making settings. This repo is result of &lt;a href="https://machineteaching.mpi-sws.org/course-adversarialrl-w21.html">Course - Adversarial Reinforcement Learning&lt;/a>, I followed at Saarland University.&lt;/p>
+&lt;h2 id="summaryoverview">Summary/Overview&lt;/h2>
+&lt;p>Find the summary of following papers 📕&lt;a href="https://github.com/prakashknaikade/Adversarial-Reinforcement-Learning-Key-Research-Papers">PDF Here&lt;/a>&lt;/p>
+&lt;h2 id="list-of-research-papers-covered">List of research papers covered&lt;/h2>
+&lt;h3 id="test-time-attacks">Test-time attacks&lt;/h3>
+&lt;ol>
+&lt;li>
+&lt;p>Tactics of Adversarial Attack on Deep Reinforcement Learning Agents
+by Y. Lin, Z. Hong, Y. Liao, M. Shih, M. Liu, and M. Sun, at IJCAI 2017.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Stealthy and Efficient Adversarial Attacks against Deep Reinforcement Learning
+by J. Sun, T. Zhang, X. Xie, L. Ma, Y. Zheng, K. Chen, and Y. Liu, at AAAI 2020.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Robust Deep Reinforcement Learning against Adversarial Perturbations on State Observations
+by H. Zhang, H. Chen, C. Xiao, B. Li, M. Liu, D. Boning, and C. Hsieh, at NeurIPS 2020.&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;h3 id="backdoor-attacks">Backdoor attacks&lt;/h3>
+&lt;ol start="4">
+&lt;li>
+&lt;p>TrojDRL: Evaluation of Backdoor Attacks on Deep Reinforcement Learning
+by P. Kiourti, K. Wardega, S. Jha, and W. Li, at DAC 2020.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Temporal Watermarks for Deep Reinforcement Learning Modelss
+by K. Chen, S. Guo, T. Zhang, S. Li, and Y. Liu, at AAMAS 2021.&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;h3 id="training-time-attacks">Training-time attacks&lt;/h3>
+&lt;ol start="6">
+&lt;li>
+&lt;p>Policy Teaching via Environment Poisoning: Training-time Adversarial Attacks against Reinforcement Learning
+by A. Rakhsha, G. Radanovic, R. Devidze, X. Zhu, and A. Singla, at ICML 2020.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Vulnerability-Aware Poisoning Mechanism for Online RL with Unknown Dynamics
+by Y. Sun, D. Huo, and F. Huang, at ICLR 2021.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Defense Against Reward Poisoning Attacks in Reinforcement Learning
+by K. Banihashem, A. Singla, and G. Radanovic, at arXiv preprint 2021.&lt;/p>
+&lt;/li>
+&lt;/ol></description></item><item><title>Object Detection</title><link>https://prakashknaikade.github.io/project/object-detection/</link><pubDate>Mon, 28 Nov 2022 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/object-detection/</guid><description>&lt;p>In this notebook we will go over on how to train a object detection model on custom dataset using TensorFlow Object Detection API 2. For this purpose I used Oxford Pets dataset. We will monitor model training using TensorBoard.&lt;/p></description></item><item><title>Easy Flappy Bird</title><link>https://prakashknaikade.github.io/project/easy-flappy-bird/</link><pubDate>Fri, 25 Nov 2022 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/easy-flappy-bird/</guid><description>&lt;p>This repo is simple implementation of Flappy Bird game using Unity and C# for learning purpose.&lt;/p></description></item><item><title>Covid19 Detection</title><link>https://prakashknaikade.github.io/project/covid19_detection/</link><pubDate>Tue, 22 Nov 2022 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/covid19_detection/</guid><description>&lt;p>This project is aimed at covid19 detection using pretrained ResNet50 model.&lt;/p></description></item><item><title>Synthetic Dataset Creation</title><link>https://prakashknaikade.github.io/project/synthetic-dataset/</link><pubDate>Sat, 22 Oct 2022 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/synthetic-dataset/</guid><description>&lt;p>This repo is simple demo of synthetic data creation using Blender and Python.&lt;/p></description></item><item><title>Chatbot - Villa Nennig</title><link>https://prakashknaikade.github.io/project/chatbot/</link><pubDate>Thu, 15 Sep 2022 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/chatbot/</guid><description>&lt;p>This chatbot helps the user throughout their journey of visiting a museum of the Roman Villa Nennig! We developed this chatbot using Google Cloud, Dialogflow Essentials and Telegram.&lt;/p></description></item><item><title>Ludwig-Palette: an AR painting game</title><link>https://prakashknaikade.github.io/project/ludwig-palette/</link><pubDate>Thu, 15 Sep 2022 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/ludwig-palette/</guid><description>&lt;p>Objective of game is to help visitors of the Ludwig church, a historical church in Saarbrücken, explore the environment of the church in an entertaining way, we have created an AR-enabled painting app to be played inside the church. Players of this game need to walk to the different areas of the church while painting the surfaces. The app is developed using Unity and Vuforia engine.&lt;/p></description></item><item><title>Image Segmentation</title><link>https://prakashknaikade.github.io/project/image-segmentation/</link><pubDate>Wed, 06 Apr 2022 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/project/image-segmentation/</guid><description>&lt;p>This computer vision project is the pytorch implementations of UNet architecture for image segmenation on psacalVOC dataset to understand how CNNs are utilized for segmentation task.&lt;/p></description></item><item><title>🎓 Bachelor's Graduation</title><link>https://prakashknaikade.github.io/post/beng/</link><pubDate>Sat, 30 May 2015 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/post/beng/</guid><description>&lt;p>Completed Bachelors in Computer Engineering from Pune University, India.&lt;/p></description></item><item><title>Secure Data Storage on Multi-Cloud Using DNA Based Cryptography</title><link>https://prakashknaikade.github.io/publications/dna_based_cryptography/</link><pubDate>Sun, 01 Mar 2015 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/publications/dna_based_cryptography/</guid><description/></item></channel></rss>
