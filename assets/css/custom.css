@@ -331,9 +331,9 @@ html.dark {
 .logo-row a { display: inline-flex; border-radius: 8px; line-height: 0; border: 0 !important; }
 .logo-row img { width: auto; max-width: 100%; object-fit: contain; margin: 0 !important; transition: transform .2s ease, opacity .2s ease; }
 .logo-row a:hover img { transform: scale(1.06); }
-/* Dark mode: render every logo in white so dark-on-transparent marks stay legible. */
-.dark .logo-row img { filter: brightness(0) invert(1); opacity: 0.85; }
-.dark .logo-row a:hover img { opacity: 1; }
+/* Dark mode: keep the logos in their original colours on a soft light panel
+   (several marks are dark navy on transparent and would disappear on the dark page). */
+.dark .logo-section { background: #eef1f4; border-color: rgba(255, 255, 255, 0.12); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.04); }
 
 /* Per-logo heights balance circular vs. landscape marks. */
 .logo-row img.logo-ax { height: 64px; }
