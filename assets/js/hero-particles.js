@@ -19,10 +19,10 @@
   // --- Configuration ---
   const CONFIG = {
     // Particle count scales with screen size and CPU cores
-    baseCount: 45,
-    maxCount: 80,
-    minRadius: 1.2,
-    maxRadius: 3.2,
+    baseCount: 30,
+    maxCount: 48,
+    minRadius: 1,
+    maxRadius: 2.4,
     // Movement speeds for background particles
     baseSpeed: 0.15,
     maxSpeed: 0.65,
@@ -31,11 +31,11 @@
     cursorForce: 0.05,       // attraction strength
   };
 
-  // --- Colors (Extracted directly from antigravity.google WebGL shader) ---
+  // --- Colors: the site's emerald accent, blending through teal into sky blue ---
   const GRADIENT_COLORS = {
-    c1: { r: 49, g: 139, b: 247 },  // #318bf7 (Google Blue)
-    c2: { r: 186, g: 218, b: 76 },  // #bada4c (Lime)
-    c3: { r: 227, g: 80, b: 88 },   // #e35058 (Red/Pink)
+    c1: { r: 16, g: 185, b: 129 },  // #10b981 emerald
+    c2: { r: 20, g: 184, b: 166 },  // #14b8a6 teal
+    c3: { r: 14, g: 165, b: 233 },  // #0ea5e9 sky
   };
 
   function lerpColor(colorA, colorB, t) {
@@ -208,7 +208,7 @@
       // Draw dot (simple clean circle matching antigravity.google style)
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(' + c.r + ',' + c.g + ',' + c.b + ',' + (p.alpha * 0.7) + ')';
+      ctx.fillStyle = 'rgba(' + c.r + ',' + c.g + ',' + c.b + ',' + (p.alpha * 0.55) + ')';
       ctx.fill();
     }
   }

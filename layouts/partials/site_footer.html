@@ -1,0 +1,41 @@
+{{/* Override: footer with profile links and quick links above the licence line, plus a back-to-top button. */}}
+{{ $person_page := site.GetPage "/authors/admin" }}
+{{ $icon_names := dict "at-symbol" "Email" "x" "X (Twitter)" "instagram" "Instagram" "github" "GitHub" "linkedin" "LinkedIn" "google-scholar" "Google Scholar" }}
+<footer class="site-footer">
+  {{ partial "functions/get_hook" (dict "hook" "footer-start" "context" .) }}
+
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="{{ site.Home.RelPermalink }}" class="footer-name">{{ site.Title }}</a>
+      {{ with $person_page }}{{ with .Params.role }}<p class="footer-role">{{ . | plainify }}</p>{{ end }}{{ end }}
+    </div>
+
+    <nav aria-label="Footer" class="footer-nav">
+      <ul>
+        {{ range site.Menus.main }}<li><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>{{ end }}
+      </ul>
+    </nav>
+
+    {{ with $person_page }}
+    <ul class="footer-social" aria-label="Profiles">
+      {{ range .Params.profiles }}
+        {{ $link := .url | default .link }}
+        {{ $key := path.Base .icon }}
+        {{ $name := .label | default (index $icon_names $key) | default (humanize $key) }}
+        <li><a href="{{ $link | safeURL }}" {{ if hasPrefix $link "http" }}target="_blank" rel="noopener me"{{ end }} aria-label="{{ $name }}" title="{{ $name }}">
+          {{ partial "functions/get_icon" (dict "name" .icon "attributes" "aria-hidden=\"true\" focusable=\"false\"") }}
+        </a></li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </div>
+
+  <div class="footer-bottom">
+    {{ partial "components/footers/minimal.html" . }}
+    <p class="powered-by">Published with <a href="https://hugoblox.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Hugo Blox Builder</a> — the free, <a href="https://github.com/HugoBlox/hugo-blox-builder" target="_blank" rel="noopener">open source</a> website builder that empowers creators.</p>
+  </div>
+</footer>
+
+<a href="#top" class="back-to-top" aria-label="Back to top" title="Back to top">
+  <svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20" fill="currentColor"><path d="M10 4a1 1 0 0 1 .7.3l5 5a1 1 0 0 1-1.4 1.4L11 7.42V15a1 1 0 1 1-2 0V7.41l-3.3 3.3a1 1 0 0 1-1.4-1.42l5-5A1 1 0 0 1 10 4Z"/></svg>
+</a>

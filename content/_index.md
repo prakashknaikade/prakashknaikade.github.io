@@ -20,24 +20,17 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
     design:
-      css_class: dark
-      background:
-        color: black
-        image:
-          # Add your image background to `assets/media/`.
-          filename: stacked-peaks.svg
-          filters:
-            brightness: 1.0
-          size: cover
-          position: center
-          parallax: false
+      # Styled in assets/css/custom.css (theme-aware gradient + particles)
+      css_class: hero-section
+      spacing:
+        padding: ["0", "0", "0", "0"]
 
   - block: markdown
     design:
       # Optional: Control the width of the block content
       columns: '1'
-      # Optional: Use custom CSS classes
-      css_class: 'max-w-4xl mx-auto px-4'
+      # Optional: Use custom CSS classes (see assets/css/custom.css)
+      css_class: 'section-research'
     content:
       title: '📚 My Research'
       subtitle: ''
@@ -54,19 +47,19 @@ sections:
           Please reach out to collaborate 😃
           </div>
 
-          <div class="logo-section">
+          <div class="logo-section" aria-label="Affiliations">
             <div class="logo-row">
-              <img src="/uploads/AX_Logo.png" class="logo-ax" alt="AI Xpertise Lab">
-              <img src="/uploads/vap.png" class="logo-vap" alt="VAP Lab">
-              <img src="/uploads/aau.png" class="logo-aau" alt="Aalborg University">
-              <img src="/uploads/PCAI.png" class="logo-pcai" alt="PCAI">
+              <a href="https://www.en.aix.aau.dk/" target="_blank" rel="noopener"><img src="/uploads/AX_Logo.png" class="logo-ax" alt="AI Xpertise Lab" width="600" height="324" loading="lazy" decoding="async"></a>
+              <a href="https://vap.aau.dk/" target="_blank" rel="noopener"><img src="/uploads/vap.png" class="logo-vap" alt="VAP Lab" width="663" height="500" loading="lazy" decoding="async"></a>
+              <a href="https://www.en.aau.dk/" target="_blank" rel="noopener"><img src="/uploads/aau.png" class="logo-aau" alt="Aalborg University" width="1500" height="1500" loading="lazy" decoding="async"></a>
+              <a href="https://www.aicentre.dk/" target="_blank" rel="noopener"><img src="/uploads/PCAI.png" class="logo-pcai" alt="PCAI" width="805" height="219" loading="lazy" decoding="async"></a>
             </div>
 
             <div class="logo-row">
-              <img src="/uploads/logo_SPPU.png" class="logo-sppu" alt="Pune University">
-              <img src="/uploads/Logo_UDS.png" class="logo-uds" alt="Saarland University">
-              <img src="/uploads/mpi_logo.svg" class="logo-mpi" alt="Max Planck Institute">
-              <img src="/uploads/Logo_AWSi.svg" class="logo-awsi" alt="August-Wilhelm Scheer Institute">
+              <a href="https://www.unipune.ac.in/" target="_blank" rel="noopener"><img src="/uploads/logo_SPPU.png" class="logo-sppu" alt="Pune University" width="320" height="288" loading="lazy" decoding="async"></a>
+              <a href="https://www.uni-saarland.de/" target="_blank" rel="noopener"><img src="/uploads/Logo_UDS.svg" class="logo-uds" alt="Saarland University" width="780" height="342" loading="lazy" decoding="async"></a>
+              <a href="https://www.mpi-inf.mpg.de/" target="_blank" rel="noopener"><img src="/uploads/mpi_logo.svg" class="logo-mpi" alt="Max Planck Institute" width="1528" height="300" loading="lazy" decoding="async"></a>
+              <a href="https://www.aws-institut.de/" target="_blank" rel="noopener"><img src="/uploads/Logo_AWSi.svg" class="logo-awsi" alt="August-Wilhelm Scheer Institute" width="319" height="112" loading="lazy" decoding="async"></a>
             </div>
           </div>
 
@@ -87,9 +80,7 @@ sections:
     content:
       title: 📰 Recent News
       subtitle: ''
-      text: 
-        <div class="w-full">
-        </div>
+      text: ""
       # Page type to display. E.g. post, talk, publication...
       page_type: post
       # Choose how many pages you would like to display (0 = all pages)
@@ -107,6 +98,10 @@ sections:
       offset: 0
       # Page order: descending (desc) or ascending (asc) date.
       order: desc
+      archive:
+        enable: true
+        text: All news
+        link: post/
     design:
       # Choose a layout view
       view: date-title-summary
@@ -121,14 +116,16 @@ sections:
     content:
       title: '💬 Ask Me Anything'
       subtitle: ''
-      text:
-        <p class="text-center">Want to Learn More About Me - Type your questions below!</p>
-
-        <iframe
-          src="https://prakashknaikade-ask-about-me.hf.space"
-          class="ama-iframe"
-          title="Ask About Me Chatbot"
-        ></iframe>
-
+      text: |-
+        <div class="ama-card embed-lazy" data-src="https://prakashknaikade-ask-about-me.hf.space" data-title="Ask About Me chatbot" data-theme-param="__theme" data-pagefind-ignore>
+          <div class="embed-stage">
+            <p class="ama-lead">Want to learn more about me? Type your questions below!</p>
+            <div class="ama-actions">
+              <button type="button" class="btn btn-primary" data-embed-load>Start chat</button>
+              <a class="btn btn-secondary" href="https://prakashknaikade-ask-about-me.hf.space" target="_blank" rel="noopener">Open in a new tab</a>
+            </div>
+            <p class="ama-note">The chatbot is hosted on Hugging Face and loads when you start it.</p>
+          </div>
+        </div>
 
 ---

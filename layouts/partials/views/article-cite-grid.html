@@ -1,78 +1,43 @@
+{{/* Publication card: thumbnail, venue + year, title, authors (site owner highlighted), summary, links. */}}
 {{ $doc := .item }}
-
-<!-- 1) Link / icon logic from "list.html" -->
-{{ $icon_pack := "far" }}
-{{ $icon := "fa-file-alt" }}
 {{ $link := $doc.RelPermalink }}
 {{ $target := "" }}
-
 {{ if $doc.Params.external_link }}
   {{ $link = $doc.Params.external_link }}
   {{ $target = "target=\"_blank\" rel=\"noopener\"" }}
 {{ end }}
+{{ $title_id := printf "pub-%s" (anchorize $doc.Title | truncate 40 "") }}
 
-<!-- 2) Compact card container with moderate padding & a narrower max-width -->
-<div class="bg-gray-800 text-white rounded-lg p-1 shadow hover:shadow-md transition max-w-5xl mx-auto mb-1">
+<article class="pub-card" aria-labelledby="{{ $title_id }}">
+  {{ $resource := partial "functions/get_featured_image.html" $doc }}
+  {{ with $resource }}
+    {{ $image := .Fit "640x480 Center" }}
+    {{ if ne $image.MediaType.SubType "gif" }}{{ $image = $image.Process "webp q82" }}{{ end }}
+    <a href="{{ $link }}" {{ $target | safeHTMLAttr }} class="pub-thumb" tabindex="-1" aria-hidden="true">
+      <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="" loading="lazy" decoding="async">
+    </a>
+  {{ end }}
 
-  <!-- Use flex-row on md screens: image on left, text on right; add space-x-6 for extra gap -->
-  <div class="flex flex-col md:flex-row">
-    
-    <!-- (A) Smaller featured image (~1/4 width on md+) -->
-    {{ $resource := partial "functions/get_featured_image.html" $doc }}
-    {{ if $resource }}
-      <div class="md:w-1/4 w-1/2 mb-0 md:mb-0">
-        <!-- Change the Fit dimension to your preferred size, e.g. "200x150 Center", "300x200", etc. -->
-        {{ $image := $resource.Fit "600x500 Center" }}
-        {{ if ne $image.MediaType.SubType "gif" }}
-          {{ $image = $image.Process "webp" }}
-        {{ end }}
-        <a href="{{ $link }}" {{ $target | safeHTMLAttr }} class="block overflow-hidden rounded">
-          <img
-            alt="{{ $doc.Title | plainify }}"
-            src="{{ $image.RelPermalink }}"
-            class="object-cover w-full h-auto transition-transform hover:scale-105"
-          />
-        </a>
-      </div>
+  <div class="pub-body">
+    <div class="pub-meta">
+      {{ with $doc.Params.publication_short }}<span class="pub-badge">{{ . | markdownify | plainify }}</span>{{ end }}
+      <time datetime="{{ $doc.Date.Format "2006-01-02" }}">{{ $doc.Date.Format "Jan 2006" }}</time>
+    </div>
+
+    {{ if eq .config.heading "h2" }}
+    <h2 class="pub-title" id="{{ $title_id }}"><a href="{{ $link }}" {{ $target | safeHTMLAttr }}>{{ $doc.Title }}</a></h2>
+    {{ else }}
+    <h3 class="pub-title" id="{{ $title_id }}"><a href="{{ $link }}" {{ $target | safeHTMLAttr }}>{{ $doc.Title }}</a></h3>
     {{ end }}
 
-    <!-- (B) Text side (~3/4 width on md+) -->
-    <div class="md:w-3/4 w-full px-3">
+    <p class="pub-authors">{{ partial "page_metadata_authors" $doc }}</p>
 
-      <!-- Citation line: e.g. "Prakash Naikade (2024). Novel View Synthesis ... (MASTER THESIS)." -->
-      <div class="mb-1 text-base leading-snug">
-        {{ partial "page_metadata_authors" $doc }}
-        ({{ $doc.Date.Format "2006" }}).
-        <a href="{{ $doc.RelPermalink }}" class="underline">
-          {{ $doc.Title }}
-        </a>
-      </div>
+    {{ with ($doc.Params.summary | default $doc.Summary) }}
+    <p class="pub-summary">{{ . | plainify }}</p>
+    {{ end }}
 
-      <!-- Attachments/Links row (PDF, Dataset, Video, etc.) -->
-      {{ $has_attachments := partial "functions/has_attachments" $doc }}
-      {{ if $has_attachments }}
-        <div class="flex flex-wrap space-x-1 text-primary-300 text-sm mb-1">
-          {{ partial "page_links" (dict "page" $doc "is_list" 1) }}
-        </div>
-      {{ end }}
-
-      <!-- Summary paragraph -->
-      {{ $summary := $doc.Params.summary | default $doc.Summary }}
-      {{ if $summary }}
-        <p class="text-sm text-gray-300 mb-2">
-          {{ $summary | plainify }}
-        </p>
-      {{ end }}
-
-      <!-- Pub type (short) and Date at the bottom -->
-      <div class="text-xs text-gray-400">
-        {{ $doc.Params.publication_short }}
-      </div>
-      <div class="text-xs text-gray-400">
-        {{ $doc.Date.Format "Jan, 2006" }}
-      </div>
-
-    </div><!-- end text side -->
-
-  </div><!-- end flex -->
-</div><!-- end card container -->
+    {{ if partial "functions/has_attachments" $doc }}
+    <div class="pub-links">{{ partial "page_links" (dict "page" $doc "is_list" 1) }}</div>
+    {{ end }}
+  </div>
+</article>
