@@ -42,6 +42,7 @@
   --section-y: clamp(3rem, 7vw, 5.5rem);
   --content: 72rem;
   --prose: 46rem;
+  --wide: 64rem;              /* publication cards + research block */
   --navbar-height: 64px;
 }
 
@@ -327,9 +328,23 @@ a { text-underline-offset: 0.18em; }
 .tw-cursor { display: inline-block; width: 2px; height: 1.1em; margin-left: 2px; vertical-align: -0.15em; background: currentColor; animation: tw-blink 0.9s step-end infinite; }
 @keyframes tw-blink { 50% { opacity: 0; } }
 
-/* Research section + logo wall */
+/* Research section + logo wall — same width as the publication cards below it. */
+.section-research .section-inner { max-width: var(--wide); }
 .section-research .section-prose > div[style] { font-size: inherit !important; }
 .section-research .section-prose { color: var(--text-2); }
+.section-research .section-prose p { margin: 0 0 1.1em; }
+.section-research .logo-section { max-width: none; }
+/* Tablet: a little smaller text, slightly tighter logo panel. */
+@media (min-width: 641px) and (max-width: 1023.98px) {
+  .section-research .section-prose { font-size: 1.05rem; line-height: 1.7; }
+  .section-research .logo-section { padding: 1.75rem 1.25rem; }
+  .section-research .logo-row { gap: 1.25rem 1.75rem; }
+}
+/* Wide screens: roomier logo panel. */
+@media (min-width: 1280px) {
+  .section-research .logo-section { padding: 2.25rem 2.5rem; }
+  .section-research .logo-row { gap: 1.5rem 3rem; }
+}
 
 .logo-section {
   display: flex; flex-direction: column; gap: 1.75rem; margin: 2.75rem auto 0; padding: 2rem 1.5rem;
@@ -365,7 +380,7 @@ a { text-underline-offset: 0.18em; }
 }
 
 /* Publication cards */
-.pub-list { display: grid; gap: 1.25rem; max-width: 64rem; margin: 0 auto; width: 100%; }
+.pub-list { display: grid; gap: 1.25rem; max-width: var(--wide); margin: 0 auto; width: 100%; }
 .pub-card {
   display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden;
   border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow);

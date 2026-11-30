@@ -104,6 +104,14 @@ work:
     summary: |
       Researching new paradigms at the intersection of XRAI and AEC Industry (Spaces and Structures) at the AI:Xpertise Lab, as part of <a href=https://www.en.aix.aau.dk/>AI:X Labs</a>, <a href=https://vap.aau.dk/>VAP Lab</a>, and <a href=https://www.aicentre.dk/>Pioneer Centre for AI (P1)</a>, at Aalborg University (AAU).
 
+  - position: Machine Learning Engineer
+    company_name: Freelance
+    location: Saarbrücken, Germany
+    date_start: 2025-01-01
+    date_end: 2025-07-31
+    summary: |
+      - Automated image-data labelling for client projects using SAM with human review.
+
   - position: Junior Researcher (HiWi)
     company_name: August-Wilhelm Scheer Institute
     company_url: https://www.aws-institut.de/
@@ -168,12 +176,12 @@ work:
       text: 'Certificate'
       url: 'https://drive.google.com/file/d/1xSjhUgqcWS8xBxcKWJaZUypn7IhMS_Po/view?usp=sharing' 
 
-  - position: Indian Civil Services Exam Preparation
+  - position: Indian Civil Services Exam Preparation and Farming
     company_name: ''
     company_url: ''
     company_logo: ''
     date_start: 2015-06-01
-    date_end: 2019-07-30
+    date_end: 2020-06-30
     summary: |
       - During the preparation of this <a href=https://en.wikipedia.org/wiki/Civil_Services_Examination>exam</a>, I gained Under-Graduate level knowledge of Anthropology, Polity, Governance, Indian Constitution, Social Justice, International Relations, Economics (Macro), Indian & World Geography, Indian & World History, Indian Culture & Society, Environment, and Ethics. <a href=https://byjus.com/free-ias-prep/upsc-exam-success-rate-statistics-to-crack-the-exam-easily/>(Overall pass percentage of candidates ≈ 0.1%)</a>
       - This knowledge offers me a unique perspective on socio-cultural-economic, industrial, and environmental challenges, as well as human behaviour, management and leadership. This background, coupled with my technical expertise, enables me to make meaningful contributions to achieve Sustainable Development Goals (SDGs) outlined by United Nations (UN). 
