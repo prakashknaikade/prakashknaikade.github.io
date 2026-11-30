@@ -1,0 +1,9 @@
+{{/* Hugo Blox: Markdown — override: semantic section heading, readable measure. */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $text := $block.content.text | emojify | $page.RenderString | safeHTML }}
+
+<div class="section-inner">
+  {{ partial "section-heading.html" (dict "page" $page "title" $block.content.title "text" $block.content.subtitle "id" .wcIdentifier) }}
+  {{ with $text }}<div class="prose prose-slate lg:prose-lg dark:prose-invert section-prose">{{ . }}</div>{{ end }}
+</div>

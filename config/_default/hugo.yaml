@@ -54,3 +54,14 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+# Front matter defaults
+cascade:
+  # Publications: hide the reading-time estimate (abstract pages read as "0 min").
+  - _target:
+      path: '/publications/**'
+    reading_time: false
+  # Tag and publication-type listings: keep them out of search engines and the sitemap.
+  - _target:
+      kind: '{taxonomy,term}'
+    sitemap:
+      disable: true

@@ -15,7 +15,7 @@ marketing:
     local_business_type: ''
     org_name: ''
     description: 'Prakash Naikade — XRAI Research Engineer at Aalborg University & Pioneer Centre for AI. Expertise in 3D Computer Vision, Neural Rendering, Radiance Fields, LLMs, VLMs, Generative AI, AR/VR, and Deep Learning.'
-    twitter: 'VR_iPrakash'
+    twitter: 'Prakash_XRAI'
   analytics:
     google_analytics: 'G-QNP63QCJT3'
     baidu_tongji: ''
@@ -55,7 +55,8 @@ locale:
 # Site features
 features:
   math:
-    enable: true
+    # KaTeX is loaded only on pages that set `math: true` in their front matter.
+    enable: false
   privacy_pack:
     enable: false
 

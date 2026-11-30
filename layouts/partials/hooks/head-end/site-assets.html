@@ -1,0 +1,15 @@
+{{/* Web font: font-display: optional, so a font that arrives after first paint is cached for the next page
+     instead of repainting this one (that repaint was delaying Largest Contentful Paint). Not preloaded: at 317 kB it
+     would compete with the page's own content on slow connections. This rule follows the theme's @font-face, so it wins. */}}
+{{ with resources.Get "dist/font/Inter.var.woff2" }}
+<style>@font-face{font-family:'Inter var';font-style:normal;font-weight:100 900;font-display:optional;src:url({{ .RelPermalink }}) format('woff2')}</style>
+{{ end }}
+
+{{ $site_js := resources.Get "js/site.js" | minify | fingerprint "sha256" }}
+<script defer src="{{ $site_js.RelPermalink }}" integrity="{{ $site_js.Data.Integrity }}"></script>
+
+{{/* Homepage-only hero effects. */}}
+{{ if .IsHome }}
+  {{ $hero := slice (resources.Get "js/hero-typewriter.js") (resources.Get "js/hero-particles.js") | resources.Concat "js/hero.js" | minify | fingerprint "sha256" }}
+  <script defer src="{{ $hero.RelPermalink }}" integrity="{{ $hero.Data.Integrity }}"></script>
+{{ end }}

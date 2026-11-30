@@ -1,0 +1,9 @@
+{{/* Override: tag chips wrap instead of overflowing the page. */}}
+{{ $taxonomy := "tags" }}
+{{ if .Param $taxonomy }}
+<ul class="tag-list" aria-label="Tags">
+  {{ range (.GetTerms $taxonomy) }}
+  <li><a class="tag-chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}

@@ -1,0 +1,283 @@
+/**
+ * Site behaviours shared by every page.
+ * - Accessible mobile menu (keyboard, Escape, closes after navigation)
+ * - Search panel: Escape closes, "/" opens, focus is returned
+ * - Scroll-spy for homepage sections and in-page sub-navigation
+ * - Back-to-top button
+ * - Click-to-load embeds (YouTube, iframes, chatbot) so third-party code only loads on request
+ * - "Show all" toggles for long lists
+ * - Subtle reveal of homepage sections
+ */
+(function () {
+  'use strict';
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  var isDark = function () { return root.classList.contains('dark'); };
+
+  /* ---------------- Mobile menu ---------------- */
+  function initMenu() {
+    var toggle = document.getElementById('nav-toggle');
+    var label = document.getElementById('nav-toggle-label');
+    var menu = document.getElementById('nav-menu');
+    if (!toggle || !label || !menu) return;
+
+    function sync() {
+      var open = toggle.checked;
+      label.setAttribute('aria-expanded', open ? 'true' : 'false');
+      label.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      document.body.classList.toggle('nav-open', open);
+    }
+    function setOpen(open) { toggle.checked = open; sync(); }
+
+    toggle.addEventListener('change', sync);
+    label.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        setOpen(!toggle.checked);
+        if (toggle.checked) {
+          var first = menu.querySelector('a');
+          if (first) first.focus();
+        }
+      }
+    });
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && toggle.checked) { setOpen(false); label.focus(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (toggle.checked && !e.target.closest('.page-header')) setOpen(false);
+    });
+    sync();
+  }
+
+  /* ---------------- Search ---------------- */
+  function initSearch() {
+    var panel = document.getElementById('search');
+    var trigger = document.getElementById('search_toggle');
+    if (!panel || !trigger) return;
+
+    function isOpen() { return !panel.classList.contains('hidden'); }
+    function syncAria() { trigger.setAttribute('aria-expanded', isOpen() ? 'true' : 'false'); }
+    function close(returnFocus) {
+      if (!isOpen()) return;
+      panel.classList.add('hidden');
+      syncAria();
+      if (returnFocus) trigger.focus();
+    }
+    // The theme's own click handler toggles the panel; keep aria in sync after it runs.
+    trigger.addEventListener('click', function () { setTimeout(syncAria, 0); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && isOpen()) { close(true); return; }
+      var tag = (e.target.tagName || '').toLowerCase();
+      var typing = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target.isContentEditable;
+      if (e.key === '/' && !typing && !isOpen() && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        e.preventDefault();
+        trigger.click();
+      }
+    });
+    document.addEventListener('click', function (e) {
+      if (isOpen() && !e.target.closest('#search') && !e.target.closest('#search_toggle')) close(false);
+    });
+    // Following a result closes the panel (matters for same-page anchors).
+    panel.addEventListener('click', function (e) {
+      if (e.target.closest('a')) close(false);
+    });
+    // Elements that open search (e.g. on the 404 page).
+    document.querySelectorAll('[data-open-search]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation(); // keep the document-level "click outside closes search" handler from undoing this
+        window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        if (!isOpen()) trigger.click();
+      });
+    });
+  }
+
+  /* ---------------- Scroll-spy ---------------- */
+  function spy(links, getTarget, extraOffsetEl) {
+    var pairs = [];
+    links.forEach(function (link) {
+      var target = getTarget(link);
+      if (target) pairs.push({ link: link, target: target });
+    });
+    if (!pairs.length) return;
+    var current = null;
+    function update() {
+      var offset = (parseInt(getComputedStyle(root).getPropertyValue('--navbar-height'), 10) || 72) + 24;
+      if (extraOffsetEl) offset += extraOffsetEl.getBoundingClientRect().height + 16;
+      var active = pairs[0];
+      for (var i = 0; i < pairs.length; i++) {
+        if (pairs[i].target.getBoundingClientRect().top - offset <= 0) active = pairs[i];
+      }
+      // At the very bottom of the page, the last section wins.
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = pairs[pairs.length - 1];
+      if (active === current) return;
+      current = active;
+      pairs.forEach(function (p) {
+        var on = p === active;
+        p.link.classList.toggle('active', on);
+        if (on) p.link.setAttribute('aria-current', 'location'); else p.link.removeAttribute('aria-current');
+      });
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { update(); ticking = false; });
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
+  function initScrollSpy() {
+    if (document.body.classList.contains('is-home')) {
+      spy(Array.prototype.slice.call(document.querySelectorAll('#nav-menu a[data-section]')), function (link) {
+        var id = link.getAttribute('data-section');
+        if (id === 'top') return document.querySelector('.page-body > section');
+        return document.getElementById(id);
+      });
+    }
+    var sub = document.querySelectorAll('.page-subnav a[href^="#"]');
+    if (sub.length) {
+      spy(Array.prototype.slice.call(sub), function (link) {
+        return document.getElementById(link.getAttribute('href').slice(1));
+      }, document.querySelector('.page-subnav'));
+    }
+  }
+
+  /* ---------------- Back to top ---------------- */
+  function initBackToTop() {
+    var btn = document.querySelector('.back-to-top');
+    if (!btn) return;
+    var shown = false;
+    function update() {
+      var show = window.scrollY > window.innerHeight * 1.2;
+      if (show !== shown) { shown = show; btn.classList.toggle('is-visible', show); }
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+      var main = document.getElementById('main-content');
+      if (main) main.focus({ preventScroll: true });
+    });
+    update();
+  }
+
+  /* ---------------- Click-to-load embeds ---------------- */
+  function makeIframe(src, title, extraAllow) {
+    var f = document.createElement('iframe');
+    f.src = src;
+    f.title = title || 'Embedded content';
+    f.loading = 'lazy';
+    f.setAttribute('allowfullscreen', '');
+    f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' + (extraAllow ? '; ' + extraAllow : ''));
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    return f;
+  }
+
+  function initEmbeds() {
+    // YouTube (rendered by layouts/shortcodes/youtube.html)
+    document.querySelectorAll('.yt-lite').forEach(function (box) {
+      var btn = box.querySelector('button');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var id = box.getAttribute('data-id');
+        var params = box.getAttribute('data-params') || '';
+        var src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0' + (params ? '&' + params : '');
+        var f = makeIframe(src, box.getAttribute('data-title') || 'YouTube video');
+        box.innerHTML = '';
+        box.appendChild(f);
+        box.classList.add('is-loaded');
+        f.focus();
+      });
+    });
+
+    // Generic iframes, including the "Ask me anything" chatbot.
+    document.querySelectorAll('.embed-lazy').forEach(function (box) {
+      var btn = box.querySelector('[data-embed-load]');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var src = box.getAttribute('data-src');
+        if (box.hasAttribute('data-theme-param')) {
+          src += (src.indexOf('?') > -1 ? '&' : '?') + box.getAttribute('data-theme-param') + '=' + (isDark() ? 'dark' : 'light');
+        }
+        var f = makeIframe(src, box.getAttribute('data-title'), box.getAttribute('data-allow'));
+        var stage = box.querySelector('.embed-stage') || box;
+        stage.innerHTML = '';
+        stage.appendChild(f);
+        box.classList.add('is-loaded');
+        f.focus();
+      });
+    });
+  }
+
+  /* ---------------- "Show all" toggles ---------------- */
+  function initCollapsibles() {
+    document.querySelectorAll('[data-collapsible]').forEach(function (wrap) {
+      var btn = wrap.querySelector('[data-collapsible-toggle]');
+      var list = wrap.querySelector('[data-collapsible-list]');
+      if (!btn || !list) return;
+      var limit = parseInt(wrap.getAttribute('data-collapsible'), 10) || 6;
+      var items = list.children;
+      if (items.length <= limit) { btn.hidden = true; return; }
+      var moreText = btn.textContent.trim();
+      var lessText = btn.getAttribute('data-less') || 'Show fewer';
+      function set(expanded) {
+        for (var i = limit; i < items.length; i++) items[i].hidden = !expanded;
+        btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        btn.textContent = expanded ? lessText : moreText;
+        wrap.classList.toggle('is-expanded', expanded);
+      }
+      btn.hidden = false;
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-expanded') !== 'true';
+        set(expanded);
+        if (expanded && items[limit]) {
+          var link = items[limit].querySelector('a');
+          if (link) link.focus({ preventScroll: true });
+        } else {
+          wrap.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
+        }
+      });
+      set(false);
+    });
+  }
+
+  /* ---------------- Section reveal (homepage only) ---------------- */
+  function initReveal() {
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
+    if (!document.body.classList.contains('is-home')) return;
+    var sections = Array.prototype.slice.call(document.querySelectorAll('.page-body > section.hbb-section')).slice(1);
+    var vh = window.innerHeight;
+    var pending = sections.filter(function (s) { return s.getBoundingClientRect().top > vh; });
+    if (!pending.length) return;
+    pending.forEach(function (s) { s.classList.add('reveal'); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+    pending.forEach(function (s) { io.observe(s); });
+  }
+
+  function init() {
+    initMenu();
+    initSearch();
+    initScrollSpy();
+    initBackToTop();
+    initEmbeds();
+    initCollapsibles();
+    initReveal();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

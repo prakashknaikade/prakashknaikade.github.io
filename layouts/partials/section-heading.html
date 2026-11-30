@@ -1,0 +1,8 @@
+{{/* Shared section heading for blocks. Params: page, title, text (optional), id (optional). */}}
+{{ $page := .page }}
+{{ with .title }}
+<header class="section-header">
+  <h2 class="section-title" {{ with $.id }}id="{{ . }}-title"{{ end }}>{{ . | emojify | $page.RenderString }}</h2>
+  {{ with $.text }}<div class="section-lead">{{ . | emojify | $page.RenderString }}</div>{{ end }}
+</header>
+{{ end }}

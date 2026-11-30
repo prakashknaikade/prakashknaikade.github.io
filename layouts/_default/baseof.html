@@ -1,0 +1,46 @@
+<!doctype html>
+{{/* Override of the Hugo Blox baseof: adds a skip link, a <main> landmark and Pagefind scoping. */}}
+{{ "<!-- This site was created with Hugo Blox. https://hugoblox.com -->" | safeHTML }}
+{{- $language_code := site.LanguageCode | default "en-us" -}}
+<html lang="{{$language_code}}" {{ if in site.Data.i18n.rtl.rtl $language_code }}dir="rtl"{{else}}dir="ltr"{{end}}
+      data-wc-theme-default="{{ (lower site.Params.appearance.mode) | default "system" }}">
+  {{ partial "site_head" . }}
+  {{- $is_taxonomy := in (slice "taxonomy" "term") .Kind -}}
+  {{- /* Theme single + docs layouts already render their own <main>. */ -}}
+  {{- $has_own_main := and (eq .Kind "page") (ne .Type "landing") -}}
+  <body class="dark:bg-hb-dark dark:text-white page-wrapper {{ if .IsHome }}is-home{{ end }} {{ printf "kind-%s type-%s" .Kind .Type }}" id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="page-bg"></div>
+    <div class="page-header {{ if site.Params.header.navbar.fixed_to_top }}sticky top-0 z-30{{ end }}">
+      {{ $show_navbar := ((site.Params.header.navbar.enable | default true) | and (ne .Params.header.navbar.enable false)) | or .Params.header.navbar.enable }}
+      {{ if $show_navbar }}
+        {{ $block_name := .Params.header.navbar.blox | default site.Params.header.navbar.blox | default "navbar" }}
+        {{ $block_path := printf "components/headers/%s.html" $block_name }}
+        {{ if not (templates.Exists (printf "partials/%s" $block_path)) }}
+          {{ errorf "Check your `header` config in `params.yaml` and/or front matter. Cannot find header block at `layouts/partials/%s`" $block_path }}
+        {{ else }}
+          {{ partial $block_path . }}
+        {{ end }}
+      {{ end }}
+    </div>
+    {{- $pf := not (or $is_taxonomy (eq .Kind "404")) -}}
+    {{ if $has_own_main }}
+    <div id="main-content" tabindex="-1" class="page-body my-10" {{ if $pf }}data-pagefind-body{{ end }}>
+      {{ block "main" . }}{{ end }}
+    </div>
+    {{ else }}
+    <main id="main-content" tabindex="-1" class="page-body {{ if ne .Type "landing" }}my-10{{ end }}" {{ if $pf }}data-pagefind-body{{ end }}>
+      {{- /* Landing pages (other than home) show their heading inside blocks; give them a document-level h1. */ -}}
+      {{ if and (eq .Type "landing") (not .IsHome) }}
+        <h1 class="sr-only">{{ .Title | plainify | replaceRE `^[^\p{L}\p{N}]+` "" }}</h1>
+      {{ end }}
+      {{ block "main" . }}{{ end }}
+    </main>
+    {{ end }}
+    <div class="page-footer">
+      {{ partial "site_footer" . }}
+    </div>
+
+    {{ partial "functions/get_hook" (dict "hook" "body-end" "context" .) }}
+  </body>
+</html>
