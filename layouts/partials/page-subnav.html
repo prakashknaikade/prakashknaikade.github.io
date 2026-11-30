@@ -1,0 +1,29 @@
+{{/* "On this page" menu for a landing page that has a `resume-experience` block: Experience and Education from that
+     block, then every section on the page that has an id and a title.
+     baseof.html renders it as a direct child of <main>. A sticky element only sticks inside its parent box, so when it
+     lived inside the block it scrolled away after Education although it also links to the sections below. */}}
+{{- $block := false -}}
+{{- range .Params.sections -}}
+  {{- if and (not $block) (eq (lower (.blox | default .block | default "")) "resume-experience") -}}{{- $block = . -}}{{- end -}}
+{{- end -}}
+{{- with $block -}}
+  {{- $links := slice -}}
+  {{- with site.GetPage (printf "/authors/%s" (.content.username | default "admin")) -}}
+    {{- $person := .Params -}}
+    {{- range (cond ($block.design.is_education_first | default false) (slice "education" "experience") (slice "experience" "education")) -}}
+      {{- if or (and (eq . "experience") $person.work) (and (eq . "education") $person.education) -}}
+        {{- $links = $links | append (dict "id" . "title" (i18n . | default (humanize .))) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $.Params.sections -}}
+    {{- if and .id .content.title -}}{{- $links = $links | append (dict "id" .id "title" (.content.title | emojify | plainify | replaceRE `^[^\p{L}\p{N}]+` "")) -}}{{- end -}}
+  {{- end -}}
+  {{- with $links }}
+      <nav class="page-subnav" aria-label="On this page">
+        <ul>
+          {{ range . }}<li><a href="#{{ .id }}">{{ .title }}</a></li>{{ end }}
+        </ul>
+      </nav>
+  {{- end -}}
+{{- end -}}

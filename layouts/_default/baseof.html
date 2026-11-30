@@ -1,5 +1,5 @@
 <!doctype html>
-{{/* Override of the Hugo Blox baseof: adds a skip link, a <main> landmark and Pagefind scoping. */}}
+{{/* Override of the Hugo Blox baseof: adds a skip link, a <main> landmark, Pagefind scoping and the in-page menu. */}}
 {{ "<!-- This site was created with Hugo Blox. https://hugoblox.com -->" | safeHTML }}
 {{- $language_code := site.LanguageCode | default "en-us" -}}
 <html lang="{{$language_code}}" {{ if in site.Data.i18n.rtl.rtl $language_code }}dir="rtl"{{else}}dir="ltr"{{end}}
@@ -34,6 +34,8 @@
       {{ if and (eq .Type "landing") (not .IsHome) }}
         <h1 class="sr-only">{{ .Title | plainify | replaceRE `^[^\p{L}\p{N}]+` "" }}</h1>
       {{ end }}
+      {{- /* In-page menu (Experience page). It must be a direct child of <main> to stay sticky across all sections. */ -}}
+      {{ if eq .Type "landing" }}{{ partial "page-subnav.html" . }}{{ end }}
       {{ block "main" . }}{{ end }}
     </main>
     {{ end }}

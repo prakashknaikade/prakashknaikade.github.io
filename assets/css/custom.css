@@ -168,9 +168,12 @@ a { text-underline-offset: 0.18em; }
   max-width: none;
 }
 .page-header #search:not(.hidden) > * { max-width: 52rem; margin: 0 auto; }
-:root { --pagefind-ui-primary: var(--accent); --pagefind-ui-border-radius: 10px; --pagefind-ui-font: inherit; }
-html.dark {
-  --pagefind-ui-primary: #34d399; --pagefind-ui-text: #f3f4f6; --pagefind-ui-background: #1e2027;
+/* Pagefind's stylesheet and the theme's inline dark-mode <style> load after this file and set these variables on
+   :root / html.dark, so they are set on the panel itself: a value on a nearer element wins whatever the load order. */
+#search { --pagefind-ui-primary: var(--accent); --pagefind-ui-border-radius: 10px; }
+#search .pagefind-ui { font-family: inherit; }
+.dark #search {
+  --pagefind-ui-text: #f3f4f6; --pagefind-ui-background: #1e2027;
   --pagefind-ui-border: rgba(255,255,255,.14); --pagefind-ui-tag: #252832;
 }
 .pagefind-ui__result-link { color: var(--text) !important; }
@@ -187,7 +190,7 @@ html.dark {
   padding-right: var(--gutter) !important;
 }
 .is-home .page-body > section.hbb-section:not(.hero-section),
-.type-landing .page-body > section.hbb-section {
+.type-landing:not(.is-home) .page-body > section.hbb-section {
   padding-top: calc(var(--section-y) / 2) !important;
   padding-bottom: calc(var(--section-y) / 2) !important;
 }
@@ -206,6 +209,8 @@ html.dark {
 .section-more { display: flex; justify-content: center; margin-top: 2rem; }
 
 .section-prose { max-width: none; margin: 0 auto; }
+/* Larger reading size on desktop (Tailwind's `lg:prose-lg` is not in the theme's prebuilt CSS). */
+@media (min-width: 1024px) { .section-prose { font-size: 1.125rem; line-height: 1.75; } }
 
 /* Buttons */
 .btn {
@@ -214,6 +219,7 @@ html.dark {
   font-weight: 600; font-size: 0.95rem; line-height: 1.2; text-decoration: none !important; cursor: pointer;
   transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .15s ease, box-shadow .15s ease;
 }
+.btn[hidden] { display: none; }
 .btn:active { transform: translateY(1px); }
 .btn-primary { background: var(--accent); color: var(--on-accent) !important; box-shadow: 0 4px 14px rgba(16, 185, 129, 0.25); }
 .btn-primary:hover { background: var(--accent-strong); }
@@ -232,8 +238,10 @@ html.dark {
 /* 5. Homepage ------------------------------------------------------------- */
 
 /* Hero */
+/* `clip` rather than `hidden`: `hidden` would make this section the scroll container for the sticky profile column,
+   which then never sticks. Browsers without `clip` keep `hidden`. */
 .hero-section {
-  position: relative; overflow: hidden; isolation: isolate;
+  position: relative; overflow: hidden; overflow: clip; isolation: isolate;
   background:
     radial-gradient(900px 420px at 12% -10%, rgba(16, 185, 129, 0.16), transparent 70%),
     radial-gradient(700px 380px at 95% 0%, rgba(14, 165, 233, 0.10), transparent 70%),
@@ -401,10 +409,8 @@ html.dark {
 .pub-title a:hover { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; }
 .pub-authors { margin: 0.5rem 0 0; font-size: 0.92rem; color: var(--text-2); line-height: 1.5; }
 .pub-authors .font-bold { color: var(--text); font-weight: 700; }
-.pub-summary {
-  margin: 0.6rem 0 0; font-size: 0.92rem; line-height: 1.6; color: var(--muted);
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
-}
+/* The TL;DR is shown in full (no line clamp). */
+.pub-summary { margin: 0.6rem 0 0; font-size: 0.92rem; line-height: 1.6; color: var(--muted); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
 .pub-links .hb-attachment-link,
 .article-links .hb-attachment-link {
@@ -513,8 +519,9 @@ html.dark {
 
 /* 7. Experience page ------------------------------------------------------- */
 .exp-layout { max-width: 56rem; margin: 0 auto; }
+/* Rendered as a direct child of <main> (partials/page-subnav.html) so it stays sticky across every section. */
 .page-subnav {
-  position: sticky; top: var(--navbar-height); z-index: 20; margin: 0 calc(var(--gutter) * -1) 2rem; padding: 0.6rem var(--gutter);
+  position: sticky; top: var(--navbar-height); z-index: 20; max-width: calc(56rem + 2 * var(--gutter)); margin: 0 auto 2rem; padding: 0.6rem var(--gutter);
   background: color-mix(in srgb, var(--page) 88%, transparent);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border);
 }
@@ -637,8 +644,13 @@ article .hb-attachment-large:hover { color: var(--accent); border-color: var(--a
 .yt-lite img { width: 100%; height: 100%; object-fit: cover; margin: 0 !important; opacity: 0.92; transition: opacity .2s ease; }
 .yt-lite button:hover img { opacity: 1; }
 .yt-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); filter: drop-shadow(0 4px 10px rgba(0,0,0,.4)); transition: transform .15s ease; }
-.yt-lite button:hover .yt-play { transform: translate(-50%, -50%) scale(1.08); }
-.yt-lite iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-lite button:hover .yt-play { transform: translate(-50%, -50%) scale(1.08); }.yt-lite iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* Without JavaScript the play button cannot load the player: a plain link sits on top of the thumbnail instead. */
+.yt-lite .yt-fallback {
+  position: absolute; left: 0.75rem; bottom: 0.75rem; z-index: 1; padding: 0.45rem 0.9rem; border-radius: 999px;
+  background: rgba(0, 0, 0, 0.8); color: #fff !important; font-size: 0.875rem; font-weight: 600; line-height: 1.2; text-decoration: none;
+}
+.yt-lite .yt-fallback:hover { background: #000; text-decoration: underline; }
 
 /* Generic click-to-load iframe */
 .embed-lazy:not(.ama-card) { position: relative; margin: 1.25rem 0; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface-2); overflow: hidden; }
@@ -689,4 +701,6 @@ article .hb-attachment-large:hover { color: var(--accent); border-color: var(--a
 
 @media print {
   .page-header, .back-to-top, .hero-particles-wrap, .page-subnav, .ama-card { display: none !important; }
+  /* Sections still waiting for their scroll-in reveal must not print blank. */
+  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 }

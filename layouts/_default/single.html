@@ -68,13 +68,14 @@
 
 
 
-      {{/* Override: a page with `video: <bundle file>` shows that looping teaser here instead of the featured image. */}}
+      {{/* Override: a page with `video: <bundle file>` shows that looping teaser here instead of the featured image.
+           `controls` lets visitors pause it, and play it when nothing autoplays (reduced motion, no JavaScript). */}}
       {{ with .Params.video }}
         {{ $poster := partial "functions/get_featured_image.html" $ }}
         {{ with $.Resources.GetMatch . }}
         <figure class="teaser-video article-teaser">
           <video class="autoplay-video" src="{{ .RelPermalink }}" {{ with $poster }}poster="{{ (.Fit "1200x1200 webp q82").RelPermalink }}"{{ end }}
-                 muted loop playsinline preload="metadata" aria-label="{{ $.Params.video_caption | default (printf "Teaser video: %s" $.Title) }}"></video>
+                 controls muted loop playsinline preload="metadata" aria-label="{{ $.Params.video_caption | default (printf "Teaser video: %s" $.Title) }}"></video>
           {{ with $.Params.video_caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
         </figure>
         {{ end }}
@@ -95,7 +96,7 @@
       {{ $image = $featured.Fit "1200x2500" }}
       {{else if eq $placement 3}}
       {{ $image_container = "container-fluid" }}
-      {{ $image := $featured.Fit "2560x2560" }}
+      {{ $image = $featured.Fit "2560x2560" }}
       {{else}}
       {{ $image_container = "article-container" }}
       {{ $image = $featured.Fit "720x2500" }}

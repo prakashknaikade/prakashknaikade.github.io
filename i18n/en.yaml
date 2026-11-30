@@ -1,3 +1,8 @@
 # Overrides of the theme's English strings.
-- id: btn_project
-  translation: "🌐 Project"
+
+# Publication types as written in front matter (`publication_types`). The theme only ships the older
+# key names (e.g. `pub_paper_conference`), so without these the page shows the raw slug ("Conference-Paper").
+- id: pub_conference_paper
+  translation: Conference paper
+- id: pub_preprint
+  translation: Preprint

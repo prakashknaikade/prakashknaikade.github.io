@@ -1,11 +1,12 @@
 {{/* Looping, muted teaser video from the page bundle. Plays when on screen; shows the poster with reduced motion.
+     `controls` lets visitors pause it, and play it when nothing autoplays (reduced motion, no JavaScript).
      Usage: {{< teaser-video src="teaser.mp4" poster="featured.jpg" caption="..." >}} */}}
 {{- $src := .Page.Resources.GetMatch (.Get "src") -}}
 {{- $poster := .Page.Resources.GetMatch (.Get "poster") -}}
 {{- with $src -}}
 <figure class="teaser-video">
   <video class="autoplay-video" src="{{ .RelPermalink }}" {{ with $poster }}poster="{{ (.Fit "1200x1200 webp q82").RelPermalink }}"{{ end }}
-         muted loop playsinline preload="metadata" aria-label="{{ $.Get "caption" | default "Teaser video" }}"></video>
+         controls muted loop playsinline preload="metadata" aria-label="{{ $.Get "caption" | default "Teaser video" }}"></video>
   {{ with $.Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
 </figure>
 {{- else -}}

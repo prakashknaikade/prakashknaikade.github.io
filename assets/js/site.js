@@ -15,12 +15,26 @@
   var root = document.documentElement;
   var isDark = function () { return root.classList.contains('dark'); };
 
+  // True when the event started inside `el`. The event path is fixed when the event is dispatched, so this still
+  // answers correctly after an earlier handler removed the clicked node (Pagefind does that with "Load more results").
+  function startedIn(e, el) {
+    if (!el) return false;
+    var path = e.composedPath ? e.composedPath() : [];
+    return path.length ? path.indexOf(el) > -1 : el.contains(e.target);
+  }
+
   /* ---------------- Mobile menu ---------------- */
   function initMenu() {
     var toggle = document.getElementById('nav-toggle');
     var label = document.getElementById('nav-toggle-label');
     var menu = document.getElementById('nav-menu');
+    var header = document.querySelector('.page-header');
     if (!toggle || !label || !menu) return;
+
+    // Docs pages: the theme's sidebar script owns the hamburger. It cancels the checkbox click and slides the
+    // sidebar in instead, so the checkbox never changes and `change` never fires.
+    var sidebar = document.querySelector('.hb-sidebar-mobile-menu') ? document.querySelector('.hb-sidebar-container') : null;
+    if (sidebar) { initSidebarMenu(label, sidebar); return; }
 
     function sync() {
       var open = toggle.checked;
@@ -48,7 +62,36 @@
       if (e.key === 'Escape' && toggle.checked) { setOpen(false); label.focus(); }
     });
     document.addEventListener('click', function (e) {
-      if (toggle.checked && !e.target.closest('.page-header')) setOpen(false);
+      if (toggle.checked && !startedIn(e, header)) setOpen(false);
+    });
+    sync();
+  }
+
+  // Hamburger on docs pages: it opens the theme's sidebar, so report that sidebar's real state and let the
+  // keyboard take the same path as a tap.
+  function initSidebarMenu(label, sidebar) {
+    var OPEN = 'max-lg:[transform:translate3d(0,0,0)]'; // class the theme puts on the sidebar while it is open
+    if (!sidebar.id) sidebar.id = 'site-sidebar';
+    label.setAttribute('aria-controls', sidebar.id);
+
+    function isOpen() { return sidebar.classList.contains(OPEN); }
+    function sync() {
+      label.setAttribute('aria-expanded', isOpen() ? 'true' : 'false');
+      label.setAttribute('aria-label', isOpen() ? 'Close menu' : 'Open menu');
+    }
+    new MutationObserver(sync).observe(sidebar, { attributes: true, attributeFilter: ['class'] });
+
+    label.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      label.click();
+      if (isOpen()) {
+        var first = sidebar.querySelector('a');
+        if (first) first.focus();
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && isOpen()) { label.click(); label.focus(); }
     });
     sync();
   }
@@ -64,11 +107,12 @@
     function close(returnFocus) {
       if (!isOpen()) return;
       panel.classList.add('hidden');
-      syncAria();
       if (returnFocus) trigger.focus();
     }
-    // The theme's own click handler toggles the panel; keep aria in sync after it runs.
-    trigger.addEventListener('click', function () { setTimeout(syncAria, 0); });
+    // The theme's own handlers also show and hide the panel (the toggle button, and Pagefind's "Clear" button),
+    // so mirror the panel's real state instead of inferring it from clicks.
+    new MutationObserver(syncAria).observe(panel, { attributes: true, attributeFilter: ['class'] });
+    syncAria();
 
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && isOpen()) { close(true); return; }
@@ -80,7 +124,7 @@
       }
     });
     document.addEventListener('click', function (e) {
-      if (isOpen() && !e.target.closest('#search') && !e.target.closest('#search_toggle')) close(false);
+      if (isOpen() && !startedIn(e, panel) && !startedIn(e, trigger)) close(false);
     });
     // Following a result closes the panel (matters for same-page anchors).
     panel.addEventListener('click', function (e) {
@@ -180,21 +224,40 @@
     return f;
   }
 
+  // Chromium and Firefox pass the click's user activation on to the iframe that the click creates, so `autoplay=1`
+  // starts the video. WebKit (Safari, and every browser on iOS) does not: the player loads paused and looks just like
+  // the thumbnail it replaced, as if the click had done nothing. There the real player takes the thumbnail's place
+  // shortly before the embed scrolls into view, so the visitor's first click lands on YouTube's own play button.
+  var ytNeedsOwnClick = /Apple/.test(navigator.vendor || '');
+
+  function loadYouTube(box, autoplay) {
+    var params = box.getAttribute('data-params') || '';
+    var src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(box.getAttribute('data-id')) +
+      '?rel=0&playsinline=1' + (autoplay ? '&autoplay=1' : '') + (params ? '&' + params : '');
+    var f = makeIframe(src, box.getAttribute('data-title') || 'YouTube video');
+    if (!autoplay) f.loading = 'eager'; // it was put here ahead of time on purpose
+    box.innerHTML = '';
+    box.appendChild(f);
+    box.classList.add('is-loaded');
+    return f;
+  }
+
   function initEmbeds() {
     // YouTube (rendered by layouts/shortcodes/youtube.html)
+    var ytAhead = ytNeedsOwnClick && 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        ytAhead.unobserve(e.target);
+        loadYouTube(e.target, false);
+      });
+    }, { rootMargin: '600px 0px' }) : null;
+
     document.querySelectorAll('.yt-lite').forEach(function (box) {
       var btn = box.querySelector('button');
       if (!btn) return;
-      btn.addEventListener('click', function () {
-        var id = box.getAttribute('data-id');
-        var params = box.getAttribute('data-params') || '';
-        var src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0' + (params ? '&' + params : '');
-        var f = makeIframe(src, box.getAttribute('data-title') || 'YouTube video');
-        box.innerHTML = '';
-        box.appendChild(f);
-        box.classList.add('is-loaded');
-        f.focus();
-      });
+      btn.addEventListener('click', function () { loadYouTube(box, true).focus(); });
+      if (!ytNeedsOwnClick) return;
+      if (ytAhead) ytAhead.observe(box); else loadYouTube(box, false);
     });
 
     // Generic iframes, including the "Ask me anything" chatbot.
@@ -219,7 +282,8 @@
   /* ---------------- Teaser videos ---------------- */
   // Publication cards: the poster image shows by default and the looping video plays while the card is
   // hovered or focused (jonbarron.info style). Touch devices have no hover, so there it plays while on screen.
-  // Page teasers (`teaser-video` shortcode) play while visible. Reduced motion: posters only.
+  // Page teasers (`teaser-video` shortcode) play while visible and carry native controls.
+  // Reduced motion: nothing starts by itself; page teasers can still be played with their controls.
   function initVideos() {
     if (reduceMotion) return;
     var canHover = window.matchMedia('(hover: hover)').matches;
@@ -227,7 +291,14 @@
       entries.forEach(function (e) {
         var v = e.target.matches('video') ? e.target : e.target.querySelector('video');
         if (!v) return;
-        if (e.isIntersecting) play(v, e.target); else pause(v, e.target);
+        if (e.isIntersecting) {
+          if (v.dataset.userPaused !== '1') { play(v, e.target); v.dataset.started = '1'; }
+        } else {
+          // A video found paused here was paused by the visitor (with its controls): leave it paused when it
+          // scrolls back into view. Playing it again clears this the next time it leaves the screen.
+          if (v.dataset.started === '1') v.dataset.userPaused = v.paused ? '1' : '0';
+          pause(v, e.target);
+        }
       });
     }, { threshold: 0.6 }) : null;
 

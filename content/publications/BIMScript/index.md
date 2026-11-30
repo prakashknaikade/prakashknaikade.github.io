@@ -8,11 +8,11 @@ date: "2026-08-19T00:00:00Z"
 doi: ""
 
 # Publication type (CSL): article-journal, conference-paper, preprint, thesis, ...
-publication_types: ["preprint"]
+publication_types: ["conference-paper"]
 
 # Publication name and optional abbreviated publication name.
 publication: "*arXiv:2608.21447*"
-publication_short: "arXiv preprint"
+publication_short: "ECCV 2026 TwinWorld Workshop"
 
 abstract: 'Structured-language models such as SceneScript reconstruct a scene as a short program of parametric commands, an editable and semantically explicit representation. We ask three questions that stand between such models and automated ingestion of existing buildings into BIM tools, studied here on synthetic scans: what is the scene made of, how fast can it be produced, and exactly where is each element. BIMScript answers all three within one grammar. First, we extend the layout language with per-element material and condition attributes, supervised by a vision-language-model material-passport corpus we build over 100k synthetic scenes (1.9M pseudo-labeled elements), and route image appearance to the material tokens through a lifted-feature encoder. Second, we show that autoregressive decoding of these programs is dominated not by compute but by kernel-launch and host-synchronization overhead, and remove it with an output-exact CUDA-graph decoder (3.4×) plus a grammar-parallel, tolerance-verified draft-and-verify scheme that exploits the deterministic entity schema. Third, we address the model''s 5 cm token-grid granularity with training-free geometric snapping and a hybrid discrete–continuous decoder head that regresses a sub-bin offset. Because each command maps one-to-one onto a native Revit object, we validate direct ingestion end to end with a working add-in and its IFC4 export, and the program''s language form supports LLM-driven, sustainability-aware reasoning over the built asset.'
 
@@ -39,7 +39,7 @@ video: teaser.mp4
 video_caption: 'Scan to BIM: the input point cloud and the program BIMScript decodes from it, with walls colored by predicted material and openings by role.'
 
 url_pdf: 'https://arxiv.org/pdf/2608.21447'
-url_code: ''
+url_code: 'https://github.com/BIMScriptWorld/BIMScript'
 url_dataset: ''
 url_poster: ''
 url_project: 'https://bimscriptworld.github.io/BIMScript/'
@@ -48,10 +48,6 @@ url_source: ''
 url_video: 'https://youtu.be/EnbtevDCsKw'
 
 links:
-- name: arXiv
-  url: https://arxiv.org/abs/2608.21447
-- name: Revit add-in
-  url: https://github.com/BIMScriptWorld/BIMScript2Revit
 
 # Featured image: the teaser video replaces it on the page itself.
 image:

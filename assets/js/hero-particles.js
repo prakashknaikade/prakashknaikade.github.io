@@ -332,6 +332,9 @@
   function start() {
     if (running) return;
     running = true;
+    // Show the canvas before measuring it: with reduced motion it is `display: none` until this class is set,
+    // and a hidden canvas measures 0x0 (no particles).
+    document.documentElement.classList.add('particles-on');
     resize();
     initParticles();
     // Track the pointer across the whole page so particles react near the hero.
@@ -342,7 +345,6 @@
     window.addEventListener('resize', onResize);
     isVisible = true;
     observer.observe(canvas);
-    document.documentElement.classList.add('particles-on');
     loop();
   }
 

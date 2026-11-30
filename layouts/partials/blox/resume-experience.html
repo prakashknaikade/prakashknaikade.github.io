@@ -1,4 +1,5 @@
-{{/* Hugo Blox: Experience — override: in-page section menu + card timeline for work and education. */}}
+{{/* Hugo Blox: Experience — override: card timeline for work and education.
+     The "On this page" menu that goes with it is partials/page-subnav.html, rendered by baseof.html. */}}
 {{ $page := .wcPage }}
 {{ $block := .wcBlock }}
 {{ $author := $block.content.username | default "admin" }}
@@ -8,25 +9,9 @@
 {{ $is_education_first := $block.design.is_education_first | default false }}
 {{ $fmt := $block.design.date_format | default "January 2006" }}
 
-{{/* Sub-navigation: Experience + Education from this block, then every later section on the page that has an id and a title. */}}
-{{ $links := slice }}
 {{ $parts := cond $is_education_first (slice "education" "experience") (slice "experience" "education") }}
-{{ range $parts }}
-  {{ if or (and (eq . "experience") $person.work) (and (eq . "education") $person.education) }}
-    {{ $links = $links | append (dict "id" . "title" (i18n . | default (humanize .))) }}
-  {{ end }}
-{{ end }}
-{{ range $page.Params.sections }}
-  {{ if and .id .content.title }}{{ $links = $links | append (dict "id" .id "title" (.content.title | emojify | plainify | replaceRE `^[^\p{L}\p{N}]+` "")) }}{{ end }}
-{{ end }}
 
 <div class="exp-layout">
-  <nav class="page-subnav" aria-label="On this page">
-    <ul>
-      {{ range $links }}<li><a href="#{{ .id }}">{{ .title }}</a></li>{{ end }}
-    </ul>
-  </nav>
-
   {{ range $parts }}
     {{ $kind := . }}
     {{ $items := cond (eq $kind "experience") $person.work $person.education }}

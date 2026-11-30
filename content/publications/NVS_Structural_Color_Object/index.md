@@ -538,8 +538,7 @@ The webviewer is implemented with help of [gsplat.js](https://github.com/hugging
 @misc{naikade_2024_20258767,
   author       = {Naikade, Prakash},
   title        = {Novel View Synthesis of Structural Color Objects
-                   Created by Laser Markings
-                  },
+                   Created by Laser Markings},
   month        = aug,
   year         = 2024,
   publisher    = {Zenodo},
