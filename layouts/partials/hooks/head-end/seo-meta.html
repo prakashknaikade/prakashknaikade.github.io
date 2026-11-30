@@ -1,26 +1,34 @@
-{{/* SEO Enhanced Meta Tags — Open Graph, Twitter Card, Robots */}}
+{{/* SEO additions on top of the theme's own tags (the theme already emits description, canonical, Open Graph basics and Twitter card). */}}
+{{ $is_taxonomy := in (slice "taxonomy" "term") .Kind }}
 
-{{/* Open Graph profile type for person pages */}}
-<meta property="og:type" content="profile">
-<meta property="og:site_name" content="{{ site.Title }}">
-{{ with site.Params.marketing.seo.description }}
-<meta property="og:description" content="{{ . }}">
-<meta name="description" content="{{ . }}">
+<meta property="og:type" content="{{ if .IsHome }}profile{{ else if and .IsPage (ne .Type "landing") }}article{{ else }}website{{ end }}">
+{{ if .IsHome }}
+  {{ with site.GetPage "/authors/admin" }}
+    {{ with .Params.first_name }}<meta property="profile:first_name" content="{{ . }}">{{ end }}
+    {{ with .Params.last_name }}<meta property="profile:last_name" content="{{ . }}">{{ end }}
+  {{ end }}
 {{ end }}
 
-{{/* Twitter Card */}}
-<meta name="twitter:card" content="summary">
-{{ with site.Params.marketing.seo.twitter }}
-<meta name="twitter:site" content="@{{ . }}">
-<meta name="twitter:creator" content="@{{ . }}">
-{{ end }}
-
-{{/* Robots directives */}}
+{{ if or $is_taxonomy (eq .Kind "404") }}
+<meta name="robots" content="noindex, follow">
+{{ else }}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+{{ end }}
 
-{{/* Canonical URL */}}
-<link rel="canonical" href="{{ .Permalink }}">
-
-{{/* Additional SEO signals */}}
-<meta name="author" content="{{ site.Title }}">
-<meta name="generator" content="Hugo {{ hugo.Version }}">
+{{/* Google Scholar / Zotero metadata for publication pages. */}}
+{{ if and .IsPage (eq .Section "publications") }}
+  <meta name="citation_title" content="{{ .Title | plainify }}">
+  {{ range .GetTerms "authors" }}<meta name="citation_author" content="{{ .Page.Title | plainify }}">{{ end }}
+  <meta name="citation_publication_date" content="{{ .Date.Format "2006/01/02" }}">
+  {{ $pub_type := index (.Params.publication_types | default (slice "")) 0 }}
+  {{ with .Params.publication | markdownify | plainify }}
+    {{ if eq $pub_type "article-journal" }}<meta name="citation_journal_title" content="{{ . }}">
+    {{ else if eq $pub_type "conference-paper" }}<meta name="citation_conference_title" content="{{ . }}">
+    {{ else }}<meta name="citation_publisher" content="{{ . }}">{{ end }}
+  {{ end }}
+  {{ $doi := .Params.doi }}
+  {{ if not $doi }}{{ with .Params.url_pdf }}{{ $doi = index (findRE `10\.\d{4,9}/[^\s?#]+` . 1) 0 }}{{ end }}{{ end }}
+  {{ with $doi }}<meta name="citation_doi" content="{{ . }}">{{ end }}
+  {{ with .Params.url_pdf }}{{ if strings.HasSuffix (lower .) ".pdf" }}<meta name="citation_pdf_url" content="{{ . | absURL }}">{{ end }}{{ end }}
+  <meta name="citation_abstract_html_url" content="{{ .Permalink }}">
+{{ end }}

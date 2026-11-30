@@ -10,7 +10,7 @@ tags:
 #   caption: 'Embed rich media such as videos and LaTeX math'
 ---
 
-**1. Deep SDF: Learning Continuous Signed Distance Functions for Shape Rpresenation**  
+**1. Deep SDF: Learning Continuous Signed Distance Functions for Shape Representation**  
 📊[Slides](https://docs.google.com/presentation/d/1udUH-WdQ4v0ppn-bfJ9z88fzgRsf-OLtVQiHN6-0J8U/edit?usp=sharing)  
 📄[Summary](https://docs.google.com/document/d/1XZ1gnhGe7bfzX2czAZD-mEdv1AO-ReeJZwjJS58WmV8/edit?usp=sharing)  
 📕[Slides PDF](https://github.com/prakashknaikade/Papers-I-Read/blob/main/DeepSDF-Paper.pdf)

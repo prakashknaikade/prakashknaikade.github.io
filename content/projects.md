@@ -1,5 +1,7 @@
 ---
 title: 'Projects'
+# Meta description for search engines and link previews
+summary: 'Here is a selection of projects that I have worked on in the domains of CV, CG, LLMs, GenAI, and ML/DL.'
 date: 2023-02-02
 type: landing
 
@@ -13,7 +15,7 @@ sections:
     content:
       count: 0
       title: Selected Projects
-      text: Here are a selection of projects that I have worked on in the domains of CV, CG, LLMs, GenAI, and ML/DL.
+      text: Here is a selection of projects that I have worked on in the domains of CV, CG, LLMs, GenAI, and ML/DL.
       filters:
         folders:
           - project

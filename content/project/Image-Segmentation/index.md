@@ -7,5 +7,5 @@ tags:
   - ML/DL
 ---
 
-This computer vision project is the pytorch implementations of UNet architecture for image segmenation on psacalVOC dataset to understand how CNNs are utilized for segmentation task.
+This computer vision project is the pytorch implementations of UNet architecture for image segmentation on PASCAL VOC dataset to understand how CNNs are utilized for segmentation task.
 <!--more-->

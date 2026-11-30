@@ -1,55 +1,39 @@
-{{/* SEO JSON-LD Structured Data — Person schema for Google's Knowledge Panel */}}
-{{ $author := "admin" }}
-{{ $person_page := site.GetPage (printf "/authors/%s" $author) }}
-{{ if $person_page }}
-{{ $person := $person_page.Params }}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "{{ $person_page.Title }}",
-  {{ with $person.first_name }}"givenName": "{{ . }}",{{ end }}
-  {{ with $person.last_name }}"familyName": "{{ . }}",{{ end }}
-  "url": "{{ site.BaseURL }}",
-  {{ with $person.role }}"jobTitle": "{{ . }}",{{ end }}
-  {{ with $person.organizations }}
-  "affiliation": [
-    {{ range $i, $org := . }}{{ if $i }},{{ end }}
-    {
-      "@type": "Organization",
-      "name": "{{ $org.name }}"{{ with $org.url }},
-      "url": "{{ . }}"{{ end }}
-    }
-    {{ end }}
-  ],
+{{/* Structured data: Person on the homepage, ScholarlyArticle on publication pages. Built as data and serialised with jsonify for valid escaping. */}}
+{{ $person_page := site.GetPage "/authors/admin" }}
+{{ with $person_page }}
+  {{ $p := .Params }}
+  {{ $image := "" }}
+  {{ with (.Resources.ByType "image").GetMatch "*avatar*" }}{{ $image = (.Process "Fill 384x384 Center webp q80").Permalink }}{{ end }}
+
+  {{ $same_as := slice }}
+  {{ range $p.profiles }}{{ $u := .url | default .link }}{{ if hasPrefix $u "http" }}{{ $same_as = $same_as | append $u }}{{ end }}{{ end }}
+
+  {{ $person := dict "@type" "Person" "name" .Title "url" site.BaseURL "sameAs" $same_as }}
+  {{ with $p.first_name }}{{ $person = merge $person (dict "givenName" .) }}{{ end }}
+  {{ with $p.last_name }}{{ $person = merge $person (dict "familyName" .) }}{{ end }}
+  {{ with $p.role }}{{ $person = merge $person (dict "jobTitle" (. | plainify)) }}{{ end }}
+  {{ with $image }}{{ $person = merge $person (dict "image" .) }}{{ end }}
+
+  {{ if $.IsHome }}
+    {{ $aff := slice }}
+    {{ range $p.organizations }}{{ $o := dict "@type" "Organization" "name" .name }}{{ with .url }}{{ $o = merge $o (dict "url" .) }}{{ end }}{{ $aff = $aff | append $o }}{{ end }}
+    {{ $alumni := slice }}
+    {{ range $p.education }}{{ $alumni = $alumni | append (dict "@type" "CollegeOrUniversity" "name" .institution) }}{{ end }}
+    {{ $person = merge $person (dict "@context" "https://schema.org" "affiliation" $aff "alumniOf" (uniq $alumni) "knowsAbout" ($p.interests | default slice)) }}
+    {{ with site.Params.marketing.seo.description }}{{ $person = merge $person (dict "description" .) }}{{ end }}
+    <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
   {{ end }}
-  {{ with $person.education }}
-  "alumniOf": [
-    {{ range $i, $edu := . }}{{ if $i }},{{ end }}
-    {
-      "@type": "EducationalOrganization",
-      "name": "{{ $edu.institution }}"
-    }
-    {{ end }}
-  ],
+
+  {{ if and $.IsPage (eq $.Section "publications") }}
+    {{ $authors := slice }}
+    {{ range $.GetTerms "authors" }}{{ $authors = $authors | append (dict "@type" "Person" "name" .Page.Title) }}{{ end }}
+    {{ $article := dict "@context" "https://schema.org" "@type" "ScholarlyArticle" "headline" ($.Title | plainify) "name" ($.Title | plainify) "url" $.Permalink "datePublished" ($.Date.Format "2006-01-02") "author" $authors }}
+    {{ with ($.Params.abstract | default $.Params.summary) }}{{ $article = merge $article (dict "abstract" (. | plainify)) }}{{ end }}
+    {{ with $.Params.summary }}{{ $article = merge $article (dict "description" (. | plainify)) }}{{ end }}
+    {{ with $.Params.publication | markdownify | plainify }}{{ $article = merge $article (dict "isPartOf" (dict "@type" "Periodical" "name" .)) }}{{ end }}
+    {{ with $.Params.url_pdf }}{{ $article = merge $article (dict "sameAs" .) }}{{ end }}
+    {{ with $.Params.tags }}{{ $article = merge $article (dict "keywords" (delimit . ", ")) }}{{ end }}
+    {{ with partial "functions/get_featured_image.html" $ }}{{ $article = merge $article (dict "image" .Permalink) }}{{ end }}
+    <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
   {{ end }}
-  "sameAs": [
-    {{ $profiles := slice }}
-    {{ range $person.profiles }}
-      {{ $url := .url | default .link }}
-      {{ if and $url (hasPrefix $url "http") }}
-        {{ $profiles = $profiles | append $url }}
-      {{ end }}
-    {{ end }}
-    {{ range $i, $url := $profiles }}{{ if $i }},{{ end }}
-    "{{ $url }}"
-    {{ end }}
-  ],
-  {{ with site.Params.marketing.seo.description }}"description": "{{ . }}",{{ end }}
-  "image": "{{ site.BaseURL }}author/admin/avatar_hu_small.jpg",
-  "knowsAbout": [
-    {{ range $i, $interest := $person.interests }}{{ if $i }}, {{ end }}"{{ $interest }}"{{ end }}
-  ]
-}
-</script>
 {{ end }}

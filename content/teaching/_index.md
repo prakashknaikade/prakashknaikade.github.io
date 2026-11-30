@@ -1,5 +1,7 @@
 ---
 title: Teaching
+# Meta description for search engines and link previews
+summary: 'Summaries of research papers I read, and a collection of applied and research-driven project ideas open for collaboration.'
 type: landing
 
 cascade:
