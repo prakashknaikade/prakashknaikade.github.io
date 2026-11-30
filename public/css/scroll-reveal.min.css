@@ -1,1 +1,0 @@
-.scroll-reveal-hidden{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}.scroll-reveal-visible{opacity:1;transform:translateY(0)}@media(prefers-reduced-motion:reduce){.scroll-reveal-hidden{opacity:1!important;transform:none!important;transition:none!important}}

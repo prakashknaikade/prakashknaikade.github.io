@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Specular Surfaces | Prakash Naikade</title><link>https://prakashknaikade.github.io/tags/specular-surfaces/</link><atom:link href="https://prakashknaikade.github.io/tags/specular-surfaces/index.xml" rel="self" type="application/rss+xml"/><description>Specular Surfaces</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 08 Aug 2024 00:00:00 +0000</lastBuildDate><image><url>https://prakashknaikade.github.io/media/icon_hu5efb93123565b269d61ea7706dd6c107_780703_512x512_fill_lanczos_center_3.png</url><title>Specular Surfaces</title><link>https://prakashknaikade.github.io/tags/specular-surfaces/</link></image><item><title>Novel View Synthesis of Structural Color Objects Created by Laser Markings</title><link>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</link><pubDate>Thu, 08 Aug 2024 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</guid><description>&lt;h3 id="abstract">Abstract&lt;/h3>
-&lt;p style="font-size: 1.1rem;text-align: justify;">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Specular Surfaces | Prakash Naikade</title><link>https://prakashknaikade.github.io/tags/specular-surfaces/</link><atom:link href="https://prakashknaikade.github.io/tags/specular-surfaces/index.xml" rel="self" type="application/rss+xml"/><description>Specular Surfaces</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 08 Aug 2024 00:00:00 +0000</lastBuildDate><image><url>https://prakashknaikade.github.io/media/sharing.png</url><title>Specular Surfaces</title><link>https://prakashknaikade.github.io/tags/specular-surfaces/</link></image><item><title>Novel View Synthesis of Structural Color Objects Created by Laser Markings</title><link>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</link><pubDate>Thu, 08 Aug 2024 00:00:00 +0000</pubDate><guid>https://prakashknaikade.github.io/publications/nvs_structural_color_object/</guid><description>&lt;h2 id="abstract">Abstract&lt;/h2>
+&lt;p style="font-size: 1.1rem;">
 Transforming physical object into its high quality 3D digital twin using novel view synthesis is crucial for researchers in the domain of automatic laser marking of any color image on different metal substrates. Current Radiance Field methods have significantly advanced novel view synthesis of scenes captured with multiple photos or videos. But, they struggle to represent the scene with shiny objects. Moreover, multi view reconstruction of reflective objects with structural colors is extremely challenging because specular reflections are view-dependent and thus violate the multiviewconsistency, which is the cornerstone for most multiview reconstruction methods. However, there is a general lack of synthetic datasets for objects with structural colors and a literature review on state-of-the-art (SOTA) novel view synthesis methods for this kind of materials. Addressing these issues, we introduce a novel synthetic dataset that is used to conduct quantitative and qualitative analysis on a SOTA novel view synthesis methods. We demonstrate different techniques to improve the scene representation of laser printed planar structural color objects, focusing on the 3D Gaussian Splatting (3D-GS) method, which performs exceptionally well on our synthetic dataset. Our techniques, such as using geometric prior of planar structural color objects while initializing scene with sparse structure-from-motion (SfM) point cloud and the Anisotropy Regularizer, significantly improves the visual quality of view synthesis. We design different capture setups to acquire images of objects and evaluate the visual quality of the scene with different capture setups. Additionally, we present comprehensive experimentation to demonstrate methods to simulate structural color objects using just captured images of laser-printed primaries. This comprehensive research aims to contribute to the advancement of novel view synthesis methods for scenes involving reflective objects with structural colors.
 &lt;/p>
-&lt;h3 id="tldr">TLDR&lt;/h3>
+&lt;h2 id="tldr">TLDR&lt;/h2>
 &lt;p>This work is the result of my master thesis on &amp;ldquo;Novel View Synthesis of Structural Color Objects Created by Laser Markings&amp;rdquo;, in collaboration with &lt;a href="https://aidam.mpi-inf.mpg.de/?view=home">AIDAM&lt;/a>, &lt;a href="https://www.oraclase.com/">Oraclase&lt;/a>, &lt;a href="https://www.mpi-inf.mpg.de/home/">MPI-Inf&lt;/a>, and &lt;a href="https://saarland-informatics-campus.de/en/">SIC&lt;/a>.&lt;/p>
 &lt;div class="flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900">
 &lt;span class="pr-3 pt-1 text-primary-600 dark:text-primary-300">
@@ -22,7 +22,7 @@ This work marks the beginning of Novel View Synthesis (NVS) of structural color 
 &lt;/p>
 &lt;/span>
 &lt;/div>
-&lt;h3 id="datasets">Datasets&lt;/h3>
+&lt;h2 id="datasets">Datasets&lt;/h2>
 &lt;ul>
 &lt;li>
 &lt;p>Structural Color Blender Dataset (Synthetic Scenes)&lt;/p>
@@ -40,8 +40,8 @@ This work marks the beginning of Novel View Synthesis (NVS) of structural color 
 &lt;/ul>
 &lt;/li>
 &lt;/ul>
-&lt;h3 id="evaluation">Evaluation&lt;/h3>
-&lt;h4 id="structural-color-blender-dataset-synthetic-scenes">Structural Color Blender Dataset (Synthetic Scenes)&lt;/h4>
+&lt;h2 id="evaluation">Evaluation&lt;/h2>
+&lt;h3 id="structural-color-blender-dataset-synthetic-scenes">Structural Color Blender Dataset (Synthetic Scenes)&lt;/h3>
 &lt;ul>
 &lt;li>Evaluation of selected SOTA methods on &lt;em>StructColorToaster&lt;/em> scene:&lt;/li>
 &lt;/ul>
@@ -147,9 +147,9 @@ alt="Figure 1: The renderings show that 3D-GS able to capture the crisp shinines
 &lt;/figure>
 &lt;/li>
 &lt;/ul>
-&lt;h4 id="real-scenes">Real Scenes&lt;/h4>
+&lt;h3 id="real-scenes">Real Scenes&lt;/h3>
 &lt;ul>
-&lt;li>Evalution of different choices on &lt;em>StructColorPainting&lt;/em> and &lt;em>StructColorPaintingOld&lt;/em> Scenes&lt;/li>
+&lt;li>Evaluation of different choices on &lt;em>StructColorPainting&lt;/em> and &lt;em>StructColorPaintingOld&lt;/em> Scenes&lt;/li>
 &lt;/ul>
 &lt;figure style="width: 100%; max-width: 600px; margin: auto;">
 &lt;div class="table-wrapper">
@@ -424,29 +424,35 @@ Table 3: Quantitative evaluation of selected techniques’ results computed over
 Table 4: Quantitative evaluation of selected techniques’ results computed over our &lt;em>StructColorPainting&lt;/em> scene. (The values for FPS are approximate.)
 &lt;/figcaption>
 &lt;/figure>
-&lt;h3 id="videos">Videos&lt;/h3>
-&lt;h4 id="real-scenes-1">Real Scenes&lt;/h4>
-&lt;p>RGB renders of interactive visualization in SIBR viewer of an optimized real world sences with our techniques:&lt;/p>
+&lt;h2 id="videos">Videos&lt;/h2>
+&lt;h3 id="real-scenes-1">Real Scenes&lt;/h3>
+&lt;p>RGB renders of interactive visualization in SIBR viewer of an optimized real world scenes with our techniques:&lt;/p>
 &lt;ul>
 &lt;li>
 &lt;p>&lt;em>StructColorPainting&lt;/em> scene
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/tZq4jsZ8WY8?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
->&lt;/iframe>
+&lt;div class="yt-lite" data-id="tZq4jsZ8WY8" data-title="YouTube video" >
+&lt;button type="button" aria-label="Play video: YouTube video">
+&lt;img src="https://i.ytimg.com/vi/tZq4jsZ8WY8/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+&lt;span class="yt-play" aria-hidden="true">&lt;svg viewBox="0 0 68 48" width="68" height="48">&lt;path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.9 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.8 2.5 5.3 5.4 6.1C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.3 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z" fill="#e00"/>&lt;path d="M45 24 27 14v20" fill="#fff"/>&lt;/svg>&lt;/span>
+&lt;/button>
+&lt;noscript>&lt;a href="https://www.youtube.com/watch?v=tZq4jsZ8WY8">Watch on YouTube&lt;/a>&lt;/noscript>
 &lt;/div>
 &lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>&lt;em>StructColorTaylorSwift&lt;/em> scene
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/vnXgaGInYX0?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
->&lt;/iframe>
+&lt;div class="yt-lite" data-id="vnXgaGInYX0" data-title="YouTube video" >
+&lt;button type="button" aria-label="Play video: YouTube video">
+&lt;img src="https://i.ytimg.com/vi/vnXgaGInYX0/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+&lt;span class="yt-play" aria-hidden="true">&lt;svg viewBox="0 0 68 48" width="68" height="48">&lt;path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.9 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.8 2.5 5.3 5.4 6.1C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.3 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z" fill="#e00"/>&lt;path d="M45 24 27 14v20" fill="#fff"/>&lt;/svg>&lt;/span>
+&lt;/button>
+&lt;noscript>&lt;a href="https://www.youtube.com/watch?v=vnXgaGInYX0">Watch on YouTube&lt;/a>&lt;/noscript>
 &lt;/div>
 &lt;/p>
 &lt;/li>
 &lt;/ul>
 &lt;br>
-&lt;h4 id="synthesized-scenes-using-just-primaries">Synthesized Scenes Using Just Primaries&lt;/h4>
+&lt;h3 id="synthesized-scenes-using-just-primaries">Synthesized Scenes Using Just Primaries&lt;/h3>
 &lt;ul>
 &lt;li>Simulating Structural Color Object (Pseudo) before Laser Printing:&lt;/li>
 &lt;/ul>
@@ -460,17 +466,23 @@ alt="Figure 2: Pipeline of Synthesizing Arbitrary Images of Structural Color Obj
 &lt;ul>
 &lt;li>
 &lt;p>&lt;em>StructColorTaylorSwift&lt;/em> scene
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/IqN4TfwjbUg?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
->&lt;/iframe>
+&lt;div class="yt-lite" data-id="IqN4TfwjbUg" data-title="YouTube video" >
+&lt;button type="button" aria-label="Play video: YouTube video">
+&lt;img src="https://i.ytimg.com/vi/IqN4TfwjbUg/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+&lt;span class="yt-play" aria-hidden="true">&lt;svg viewBox="0 0 68 48" width="68" height="48">&lt;path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.9 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.8 2.5 5.3 5.4 6.1C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.3 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z" fill="#e00"/>&lt;path d="M45 24 27 14v20" fill="#fff"/>&lt;/svg>&lt;/span>
+&lt;/button>
+&lt;noscript>&lt;a href="https://www.youtube.com/watch?v=IqN4TfwjbUg">Watch on YouTube&lt;/a>&lt;/noscript>
 &lt;/div>
 &lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>RGB renders of interactive visualization in SIBR viewer of an optimized synthetic scene, generated using synthesized images created just with primaries:
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/zgNw58280oE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
->&lt;/iframe>
+&lt;div class="yt-lite" data-id="zgNw58280oE" data-title="YouTube video" >
+&lt;button type="button" aria-label="Play video: YouTube video">
+&lt;img src="https://i.ytimg.com/vi/zgNw58280oE/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+&lt;span class="yt-play" aria-hidden="true">&lt;svg viewBox="0 0 68 48" width="68" height="48">&lt;path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.9 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.8 2.5 5.3 5.4 6.1C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.3 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z" fill="#e00"/>&lt;path d="M45 24 27 14v20" fill="#fff"/>&lt;/svg>&lt;/span>
+&lt;/button>
+&lt;noscript>&lt;a href="https://www.youtube.com/watch?v=zgNw58280oE">Watch on YouTube&lt;/a>&lt;/noscript>
 &lt;/div>
 &lt;/p>
 &lt;/li>
@@ -483,43 +495,52 @@ alt="Figure 2: Pipeline of Synthesizing Arbitrary Images of Structural Color Obj
 &lt;ul>
 &lt;li>
 &lt;p>Synthesized views using just primaries for respective view directions:
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/rTgbTI3_wc4?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
->&lt;/iframe>
+&lt;div class="yt-lite" data-id="rTgbTI3_wc4" data-title="YouTube video" >
+&lt;button type="button" aria-label="Play video: YouTube video">
+&lt;img src="https://i.ytimg.com/vi/rTgbTI3_wc4/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+&lt;span class="yt-play" aria-hidden="true">&lt;svg viewBox="0 0 68 48" width="68" height="48">&lt;path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.9 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.8 2.5 5.3 5.4 6.1C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.3 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z" fill="#e00"/>&lt;path d="M45 24 27 14v20" fill="#fff"/>&lt;/svg>&lt;/span>
+&lt;/button>
+&lt;noscript>&lt;a href="https://www.youtube.com/watch?v=rTgbTI3_wc4">Watch on YouTube&lt;/a>&lt;/noscript>
 &lt;/div>
 &lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>RGB renders of interactive visualization in SIBR viewer of an optimized synthetic scene, generated using synthesized images created just with primaries:
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/YFhxmVF7vNk?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"
->&lt;/iframe>
+&lt;div class="yt-lite" data-id="YFhxmVF7vNk" data-title="YouTube video" >
+&lt;button type="button" aria-label="Play video: YouTube video">
+&lt;img src="https://i.ytimg.com/vi/YFhxmVF7vNk/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+&lt;span class="yt-play" aria-hidden="true">&lt;svg viewBox="0 0 68 48" width="68" height="48">&lt;path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.4 2.3 4.9 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.8 2.5 5.3 5.4 6.1C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.8 4.6-3.3 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z" fill="#e00"/>&lt;path d="M45 24 27 14v20" fill="#fff"/>&lt;/svg>&lt;/span>
+&lt;/button>
+&lt;noscript>&lt;a href="https://www.youtube.com/watch?v=YFhxmVF7vNk">Watch on YouTube&lt;/a>&lt;/noscript>
 &lt;/div>
 &lt;/p>
 &lt;/li>
 &lt;/ul>
 &lt;/li>
 &lt;/ul>
-&lt;h3 id="3d-web-viewer">3D Web Viewer&lt;/h3>
-&lt;p>&lt;a href="https://prakashknaikade.github.io/StructColorPaintingViewer/">&lt;strong>StructColorPaintingViewer&lt;/strong>&lt;/a> is a webviwer to visulaize the structural color objects.
+&lt;h2 id="3d-web-viewer">3D Web Viewer&lt;/h2>
+&lt;p>&lt;a href="https://prakashknaikade.github.io/StructColorPaintingViewer/">&lt;strong>StructColorPaintingViewer&lt;/strong>&lt;/a> is a web viewer to visualize the structural color objects.
 The webviewer is implemented with help of &lt;a href="https://github.com/huggingface/gsplat.js">gsplat.js&lt;/a> but it only supports scenes optimized with spherical harmonics (SH) of degree 0. However, scenes optimized with SH0 don&amp;rsquo;t achieve the same quality as those optimized with SH3, which is evident from above videos of renderings of scenes optimized with SH3 in SIBR viewer.&lt;/p>
-&lt;iframe src="https://prakashknaikade.github.io/StructColorPaintingViewer/"
-width="100%" height="600px"
-style="border: none;">
-&lt;/iframe>
-&lt;h3 id="bibtex">BibTeX&lt;/h3>
-&lt;p>@misc{naikade_2024_20258767,
-author = {Naikade, Prakash},
-title = {Novel View Synthesis of Structural Color Objects
-Created by Laser Markings
-},
-month = aug,
-year = 2024,
-publisher = {Zenodo},
-doi = {10.5281/zenodo.20258767},
-url = {https://doi.org/10.5281/zenodo.20258767},
-}&lt;/p>
-&lt;h3 id="references">References&lt;/h3>
+&lt;div class="embed-lazy" data-src="https://prakashknaikade.github.io/StructColorPaintingViewer/" data-title="StructColorPaintingViewer: interactive 3D viewer of structural color paintings" style="--embed-height: 600px">
+&lt;div class="embed-stage">
+&lt;p>The interactive 3D viewer streams about 13 MB of scene data.&lt;/p>
+&lt;button type="button" class="btn btn-primary" data-embed-load>Load the 3D viewer&lt;/button>
+&lt;a href="https://prakashknaikade.github.io/StructColorPaintingViewer/" target="_blank" rel="noopener">Open it in a new tab&lt;/a>
+&lt;/div>
+&lt;/div>
+&lt;h2 id="bibtex">BibTeX&lt;/h2>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bibtex" data-lang="bibtex">&lt;span class="line">&lt;span class="cl">&lt;span class="nc">@misc&lt;/span>&lt;span class="p">{&lt;/span>&lt;span class="nl">naikade_2024_20258767&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="na">author&lt;/span> &lt;span class="p">=&lt;/span> &lt;span class="s">{Naikade, Prakash}&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="na">title&lt;/span> &lt;span class="p">=&lt;/span> &lt;span class="s">{Novel View Synthesis of Structural Color Objects
+&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> Created by Laser Markings
+&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> }&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="na">month&lt;/span> &lt;span class="p">=&lt;/span> &lt;span class="nv">aug&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="na">year&lt;/span> &lt;span class="p">=&lt;/span> &lt;span class="m">2024&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="na">publisher&lt;/span> &lt;span class="p">=&lt;/span> &lt;span class="s">{Zenodo}&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="na">doi&lt;/span> &lt;span class="p">=&lt;/span> &lt;span class="s">{10.5281/zenodo.20258767}&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="na">url&lt;/span> &lt;span class="p">=&lt;/span> &lt;span class="s">{https://doi.org/10.5281/zenodo.20258767}&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="p">}&lt;/span>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="references">References&lt;/h2>
 &lt;p style="font-size: 1.1rem;">
 1. [NeRF] Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, and Ren Ng. Nerf: Representing scenes as neural radiance fields for view synthesis. ECCV, 2020.&lt;br>
 2. [InstantNGP] Thomas Muller, Alex Evans, Christoph Schied, and Alexander Keller. Instant neural graphics primitives with a multiresolution hash encoding. ACM Trans.Graph., July 2022.&lt;br>
