@@ -246,7 +246,16 @@ html.dark {
     linear-gradient(180deg, #0c0f14 0%, var(--page) 100%);
 }
 .hero-section > .home-section-bg { display: none; }
-.hero-particles-wrap { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.hero-particles-wrap { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; opacity: 0; transition: opacity .6s ease; }
+/* Particles are off by default; triple-click or right-click the portrait to toggle (see hero-particles.js). */
+.particles-on .hero-particles-wrap { opacity: 1; }
+.hero-avatar { -webkit-user-select: none; user-select: none; }
+.particles-toast {
+  position: absolute; left: 50%; top: -2.4rem; transform: translate(-50%, 4px); white-space: nowrap; pointer-events: none;
+  padding: 0.25rem 0.7rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--border-strong);
+  color: var(--text-2); font-size: 0.78rem; font-weight: 600; box-shadow: var(--shadow); opacity: 0; transition: opacity .2s ease, transform .2s ease;
+}
+.particles-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
 .hero-particles-wrap canvas { display: block; width: 100%; height: 100%; opacity: 0.9; }
 :root:not(.dark) .hero-particles-wrap canvas { opacity: 0.6; }
 
@@ -360,6 +369,28 @@ html.dark {
 @media (min-width: 768px) { .pub-thumb { aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--border); } }
 .pub-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 0.75rem; }
 .pub-body { padding: 1.25rem 1.4rem 1.35rem; min-width: 0; }
+/* Teaser video over the poster (fades in while playing) */
+.pub-card.has-video .pub-thumb { position: relative; background: #0b0f16; overflow: hidden; }
+.pub-card.has-video .pub-thumb img { padding: 0; object-fit: cover; }
+.pub-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s ease; }
+.pub-card.is-playing .pub-video { opacity: 1; }
+
+/* Highlighted publications (front matter `highlight: true`) */
+.pub-card.is-highlight {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+  background: linear-gradient(135deg, var(--accent-soft), transparent 55%), var(--surface);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 25%, transparent), var(--shadow);
+}
+.pub-highlight {
+  display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.6rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
+}
+
+/* Page teaser video (teaser-video shortcode) */
+.teaser-video { margin: 0 0 2.5rem; }
+.article-teaser { max-width: 720px; margin: 0.5rem 0 3rem; }
+.teaser-video video { display: block; width: 100%; max-height: 70vh; border-radius: var(--radius); background: #0b0f16; border: 1px solid var(--border); }
+.teaser-video figcaption { margin-top: 0.6rem; font-size: 0.875rem; color: var(--muted); }
 .pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; font-size: 0.82rem; color: var(--muted); }
 .pub-badge {
   display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent);
@@ -384,6 +415,7 @@ html.dark {
 .pub-links .hb-attachment-link:hover,
 .article-links .hb-attachment-link:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 .pub-links .hb-attachment-link svg { width: 14px; height: 14px; }
+.pub-links .hb-attachment-link, .article-links .hb-attachment-link, article .hb-attachment-large { line-height: 1; vertical-align: middle; }
 
 /* News */
 .news-list { list-style: none; margin: 0 auto; padding: 0; max-width: 48rem; width: 100%; display: grid; gap: 0.75rem; }
@@ -652,7 +684,7 @@ article .hb-attachment-large:hover { color: var(--accent); border-color: var(--a
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   .reveal { opacity: 1; transform: none; }
-  .hero-particles-wrap { display: none; }
+  html:not(.particles-on) .hero-particles-wrap { display: none; }
 }
 
 @media print {

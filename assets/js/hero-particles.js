@@ -6,8 +6,9 @@
 (function () {
   'use strict';
 
-  // Bail out if user prefers reduced motion
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // Off by default. Triple-click or right-click the hero portrait to toggle the particles.
+  // The choice is remembered for the rest of the visit (sessionStorage).
+  const STORAGE_KEY = 'hero-particles';
 
   const CANVAS_ID = 'hero-particles-canvas';
   const canvas = document.getElementById(CANVAS_ID);
@@ -304,6 +305,7 @@
   const observer = new IntersectionObserver(
     function (entries) {
       entries.forEach(function (entry) {
+        if (!running) return;
         if (entry.isIntersecting) {
           isVisible = true;
           if (!animId) loop();
@@ -319,34 +321,88 @@
     { threshold: 0.05 }
   );
 
-  // --- Init ---
-  function init() {
+  // --- Start / stop ---
+  let running = false;
+  let resizeTimer;
+  function onResize() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () { resize(); initParticles(); }, 200);
+  }
+
+  function start() {
+    if (running) return;
+    running = true;
     resize();
     initParticles();
-
-    // Bind event listeners to window & document for continuous tracking over other elements
+    // Track the pointer across the whole page so particles react near the hero.
     window.addEventListener('mousemove', onMouseMove, { passive: true });
     document.addEventListener('mouseleave', onMouseLeave);
     window.addEventListener('touchmove', onTouchMove, { passive: true });
     window.addEventListener('touchend', onTouchEnd);
-
-    let resizeTimer;
-    window.addEventListener('resize', function () {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(function () {
-        resize();
-        initParticles();
-      }, 200);
-    });
-
+    window.addEventListener('resize', onResize);
+    isVisible = true;
     observer.observe(canvas);
+    document.documentElement.classList.add('particles-on');
     loop();
   }
 
-  // Wait for DOM
+  function stop() {
+    if (!running) return;
+    running = false;
+    window.removeEventListener('mousemove', onMouseMove);
+    document.removeEventListener('mouseleave', onMouseLeave);
+    window.removeEventListener('touchmove', onTouchMove);
+    window.removeEventListener('touchend', onTouchEnd);
+    window.removeEventListener('resize', onResize);
+    observer.unobserve(canvas);
+    isVisible = false;
+    if (animId) { cancelAnimationFrame(animId); animId = null; }
+    particles = [];
+    ctx.clearRect(0, 0, width, height);
+    document.documentElement.classList.remove('particles-on');
+  }
+
+  function announce(on) {
+    let live = document.getElementById('particles-status');
+    if (!live) {
+      live = document.createElement('div');
+      live.id = 'particles-status';
+      live.className = 'particles-toast';
+      live.setAttribute('role', 'status');
+      live.setAttribute('aria-live', 'polite');
+      const host = document.querySelector('.hero-avatar') || document.body;
+      host.appendChild(live);
+    }
+    live.textContent = on ? 'Particles on' : 'Particles off';
+    live.classList.add('is-visible');
+    clearTimeout(announce.t);
+    announce.t = setTimeout(function () { live.classList.remove('is-visible'); }, 1400);
+  }
+
+  function toggle() {
+    const on = !running;
+    on ? start() : stop();
+    try { sessionStorage.setItem(STORAGE_KEY, on ? 'on' : 'off'); } catch (e) {}
+    announce(on);
+  }
+
+  function bind() {
+    const avatar = document.querySelector('.hero-avatar');
+    if (avatar) {
+      // e.detail counts consecutive clicks: 3 = triple-click.
+      avatar.addEventListener('click', function (e) { if (e.detail === 3) toggle(); });
+      avatar.addEventListener('contextmenu', function (e) { e.preventDefault(); toggle(); });
+    }
+    let saved = null;
+    try { saved = sessionStorage.getItem(STORAGE_KEY); } catch (e) {}
+    if (saved === 'on') start();
+  }
+
+  window.heroParticles = { start: start, stop: stop, toggle: toggle };
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', bind);
   } else {
-    init();
+    bind();
   }
 })();

@@ -216,6 +216,49 @@
     });
   }
 
+  /* ---------------- Teaser videos ---------------- */
+  // Publication cards: the poster image shows by default and the looping video plays while the card is
+  // hovered or focused (jonbarron.info style). Touch devices have no hover, so there it plays while on screen.
+  // Page teasers (`teaser-video` shortcode) play while visible. Reduced motion: posters only.
+  function initVideos() {
+    if (reduceMotion) return;
+    var canHover = window.matchMedia('(hover: hover)').matches;
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var v = e.target.matches('video') ? e.target : e.target.querySelector('video');
+        if (!v) return;
+        if (e.isIntersecting) play(v, e.target); else pause(v, e.target);
+      });
+    }, { threshold: 0.6 }) : null;
+
+    function play(v, owner) {
+      if (!v.src && v.dataset.src) v.src = v.dataset.src;
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+      (owner || v).classList.add('is-playing');
+    }
+    function pause(v, owner) {
+      v.pause();
+      (owner || v).classList.remove('is-playing');
+    }
+
+    document.querySelectorAll('.pub-card.has-video').forEach(function (card) {
+      var v = card.querySelector('.pub-video');
+      if (!v) return;
+      if (canHover) {
+        card.addEventListener('mouseenter', function () { play(v, card); });
+        card.addEventListener('mouseleave', function () { pause(v, card); });
+        card.addEventListener('focusin', function () { play(v, card); });
+        card.addEventListener('focusout', function (e) { if (!card.contains(e.relatedTarget)) pause(v, card); });
+      } else if (io) {
+        io.observe(card);
+      }
+    });
+    document.querySelectorAll('.autoplay-video').forEach(function (v) {
+      if (io) io.observe(v); else play(v);
+    });
+  }
+
   /* ---------------- "Show all" toggles ---------------- */
   function initCollapsibles() {
     document.querySelectorAll('[data-collapsible]').forEach(function (wrap) {
@@ -275,6 +318,7 @@
     initBackToTop();
     initEmbeds();
     initCollapsibles();
+    initVideos();
     initReveal();
   }
 
