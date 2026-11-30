@@ -1,0 +1,47 @@
+{{/* Text-first card: tags, title (whole card clickable), summary, date. Shows an image only when the page has one. */}}
+{{ $item := .item }}
+{{ $fill_image := .config.fill_image | default true }}
+{{ $link := $item.RelPermalink }}
+{{ $external := false }}
+{{ with $item.Params.external_link }}{{ $link = . }}{{ $external = true }}{{ end }}
+{{ $resource := partial "functions/get_featured_image.html" $item }}
+
+<li class="card {{ if $resource }}card-has-image{{ end }}">
+  {{ with $resource }}
+    {{ $anchor := $item.Params.image.focal_point | default "Center" }}
+    {{ $image := cond $fill_image (.Fill (printf "720x405 %s" $anchor)) (.Fit "720x405") }}
+    {{ if ne $image.MediaType.SubType "gif" }}{{ $image = $image.Process "webp q80" }}{{ end }}
+    <div class="card-media"><img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="" loading="lazy" decoding="async"></div>
+  {{ end }}
+  <div class="card-body">
+    {{ with first 3 ($item.GetTerms "tags") }}
+    <ul class="card-tags" aria-label="Tags">
+      {{ range . }}<li>{{ .LinkTitle }}</li>{{ end }}
+    </ul>
+    {{ end }}
+    {{- /* Listing pages have no section heading, so card titles are h2 there; inside homepage/landing sections they are h3. */ -}}
+    {{ if eq .config.heading "h2" }}
+    <h2 class="card-title">
+      <a href="{{ $link }}" class="card-link" {{ if $external }}target="_blank" rel="noopener"{{ end }}>
+        {{- $item.Title -}}
+        {{- if $external }}<span class="sr-only"> (opens external site)</span>
+        <svg class="card-ext" aria-hidden="true" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3h6v6M17 3l-8 8M15 12v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4"/></svg>
+        {{- end -}}
+      </a>
+    </h2>
+    {{ else }}
+    <h3 class="card-title">
+      <a href="{{ $link }}" class="card-link" {{ if $external }}target="_blank" rel="noopener"{{ end }}>
+        {{- $item.Title -}}
+        {{- if $external }}<span class="sr-only"> (opens external site)</span>
+        <svg class="card-ext" aria-hidden="true" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3h6v6M17 3l-8 8M15 12v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4"/></svg>
+        {{- end -}}
+      </a>
+    </h3>
+    {{ end }}
+    {{ with ($item.Params.summary | default $item.Summary) }}
+    <p class="card-summary">{{ . | plainify | htmlUnescape | chomp }}</p>
+    {{ end }}
+    <time class="card-date" datetime="{{ $item.Date.Format "2006-01-02" }}">{{ $item.Date | time.Format (site.Params.locale.date_format | default ":date_long") }}</time>
+  </div>
+</li>

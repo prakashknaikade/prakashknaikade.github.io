@@ -1,0 +1,24 @@
+{{/* Hugo Blox: Languages — override: labelled proficiency levels instead of percentage rings.
+     The label comes from `level` when set on the language, otherwise it is derived from `percent`. */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $person_page := site.GetPage (printf "/authors/%s" ($block.content.username | default "admin")) }}
+{{ if not $person_page }}{{ errorf "Languages block: author page not found." }}{{ end }}
+
+<div class="section-inner">
+  {{ partial "section-heading.html" (dict "page" $page "title" $block.content.title "text" $block.content.text "id" .wcIdentifier) }}
+  <ul class="lang-list" role="list">
+    {{ range $person_page.Params.languages }}
+      {{ $pct := int (.percent | default 0) }}
+      {{ $dots := cond (ge $pct 98) 5 (cond (ge $pct 85) 4 (cond (ge $pct 60) 3 (cond (ge $pct 30) 2 1))) }}
+      {{ $label := .level | default (index (slice "" "Elementary" "Intermediate" "Professional" "Fluent" "Native") $dots) }}
+      <li class="lang-item">
+        <span class="lang-name">{{ .name }}</span>
+        <span class="lang-meter" role="img" aria-label="{{ $label }} ({{ $dots }} of 5)">
+          {{ range seq 5 }}<span class="lang-dot {{ if le . $dots }}is-on{{ end }}"></span>{{ end }}
+        </span>
+        <span class="lang-level">{{ $label }}</span>
+      </li>
+    {{ end }}
+  </ul>
+</div>

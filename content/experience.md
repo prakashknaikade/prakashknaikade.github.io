@@ -1,5 +1,7 @@
 ---
 title: '💼 Experience'
+# Meta description for search engines and link previews
+summary: 'Experience, education, skills, languages and certifications of Prakash Naikade, XRAI Research Engineer at Aalborg University.'
 date: 2023-10-24
 type: landing
 
@@ -19,17 +21,19 @@ sections:
       # Education or Experience section first?
       is_education_first: false
   - block: resume-skills
+    id: skills
     content:
       title: 🛠️ Skills
       username: admin
     design:
-      show_skill_percentage: true
+      show_skill_percentage: false
   - block: resume-languages
+    id: languages
     content:
       title: 🗣️ Languages
       username: admin
   - block: resume-awards
-    id: section-certifications
+    id: certifications
     content:
       title: 🏅 Certifications
       username: admin

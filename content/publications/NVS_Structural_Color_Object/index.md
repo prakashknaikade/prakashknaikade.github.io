@@ -72,12 +72,12 @@ pager: false
 show_breadcrumb: true
 ---
 
-### Abstract
-<p style="font-size: 1.1rem;text-align: justify;">
+## Abstract
+<p style="font-size: 1.1rem;">
 Transforming physical object into its high quality 3D digital twin using novel view synthesis is crucial for researchers in the domain of automatic laser marking of any color image on different metal substrates. Current Radiance Field methods have significantly advanced novel view synthesis of scenes captured with multiple photos or videos. But, they struggle to represent the scene with shiny objects. Moreover, multi view reconstruction of reflective objects with structural colors is extremely challenging because specular reflections are view-dependent and thus violate the multiviewconsistency, which is the cornerstone for most multiview reconstruction methods. However, there is a general lack of synthetic datasets for objects with structural colors and a literature review on state-of-the-art (SOTA) novel view synthesis methods for this kind of materials. Addressing these issues, we introduce a novel synthetic dataset that is used to conduct quantitative and qualitative analysis on a SOTA novel view synthesis methods. We demonstrate different techniques to improve the scene representation of laser printed planar structural color objects, focusing on the 3D Gaussian Splatting (3D-GS) method, which performs exceptionally well on our synthetic dataset. Our techniques, such as using geometric prior of planar structural color objects while initializing scene with sparse structure-from-motion (SfM) point cloud and the Anisotropy Regularizer, significantly improves the visual quality of view synthesis. We design different capture setups to acquire images of objects and evaluate the visual quality of the scene with different capture setups. Additionally, we present comprehensive experimentation to demonstrate methods to simulate structural color objects using just captured images of laser-printed primaries. This comprehensive research aims to contribute to the advancement of novel view synthesis methods for scenes involving reflective objects with structural colors.
 </p>
 
-### TLDR
+## TLDR
 This work is the result of my master thesis on "Novel View Synthesis of Structural Color Objects Created by Laser Markings", in collaboration with [AIDAM](https://aidam.mpi-inf.mpg.de/?view=home), [Oraclase](https://www.oraclase.com/), [MPI-Inf](https://www.mpi-inf.mpg.de/home/), and [SIC](https://saarland-informatics-campus.de/en/).
 
 {{% callout note %}}
@@ -98,7 +98,7 @@ This work marks the beginning of Novel View Synthesis (NVS) of structural color 
 </p>
 {{% /callout %}}
 
-### Datasets
+## Datasets
 - Structural Color Blender Dataset (Synthetic Scenes)
   - *StructColorToaster* Scene: Access Blender source and dataset from 👉[here](https://www.dropbox.com/scl/fo/9btslfn5y71lb6ct4jy62/AJ-6C-8QmycAND85arMPBDQ?rlkey=tqq444p2k608el58aoq5tzbvf&e=1&st=qcq9xn97&dl=0)
 
@@ -108,8 +108,8 @@ This work marks the beginning of Novel View Synthesis (NVS) of structural color 
   - *StructColorPrimaries* Scene
   - *StructColorTaylorSwift* Scene
 
-### Evaluation
-#### Structural Color Blender Dataset (Synthetic Scenes)
+## Evaluation
+### Structural Color Blender Dataset (Synthetic Scenes)
 - Evaluation of selected SOTA methods on <em>StructColorToaster</em> scene:
 
 <figure style="width: 100%; max-width: 600px; margin: auto;">
@@ -209,8 +209,8 @@ This work marks the beginning of Novel View Synthesis (NVS) of structural color 
 - Renders of optimized <em>StructColorToaster</em> Scene using 3D-GS:
 {{< figure src="/3DGS_Toaster.jpeg" caption="Figure 1: The renderings show that 3D-GS able to capture the crisp shininess appearance of the surface. However, it does improve in learning specular reflections with increasing iterations, it is still not up to the mark and suffures from  holes and aliasing effect aka popping artifacts." numbered="true">}}
 
-#### Real Scenes
-- Evalution of different choices on <em>StructColorPainting</em> and <em>StructColorPaintingOld</em> Scenes
+### Real Scenes
+- Evaluation of different choices on <em>StructColorPainting</em> and <em>StructColorPaintingOld</em> Scenes
 
 <figure style="width: 100%; max-width: 600px; margin: auto;">
 <div class="table-wrapper">
@@ -485,9 +485,9 @@ This work marks the beginning of Novel View Synthesis (NVS) of structural color 
 </figure>
 
 
-### Videos
-#### Real Scenes
-RGB renders of interactive visualization in SIBR viewer of an optimized real world sences with our techniques:
+## Videos
+### Real Scenes
+RGB renders of interactive visualization in SIBR viewer of an optimized real world scenes with our techniques:
 
 - *StructColorPainting* scene
 {{< youtube tZq4jsZ8WY8 >}}
@@ -498,7 +498,7 @@ RGB renders of interactive visualization in SIBR viewer of an optimized real wor
 
 <br>
 
-#### Synthesized Scenes Using Just Primaries
+### Synthesized Scenes Using Just Primaries
 - Simulating Structural Color Object (Pseudo) before Laser Printing:
 
 {{< figure src="/pipeline_gsplat.jpg" caption="Figure 2: Pipeline of Synthesizing Arbitrary Images of Structural Color Object for Arbitrary Viewing Directions." numbered="true">}}
@@ -519,18 +519,22 @@ RGB renders of interactive visualization in SIBR viewer of an optimized real wor
   - RGB renders of interactive visualization in SIBR viewer of an optimized synthetic scene, generated using synthesized images created just with primaries:
   {{< youtube YFhxmVF7vNk >}}
 
-### 3D Web Viewer
+## 3D Web Viewer
 
-[**StructColorPaintingViewer**](https://prakashknaikade.github.io/StructColorPaintingViewer/) is a webviwer to visulaize the structural color objects.
+[**StructColorPaintingViewer**](https://prakashknaikade.github.io/StructColorPaintingViewer/) is a web viewer to visualize the structural color objects.
 The webviewer is implemented with help of [gsplat.js](https://github.com/huggingface/gsplat.js) but it only supports scenes optimized with spherical harmonics (SH) of degree 0. However, scenes optimized with SH0 don't achieve the same quality as those optimized with SH3, which is evident from above videos of renderings of scenes optimized with SH3 in SIBR viewer.
 
-<iframe src="https://prakashknaikade.github.io/StructColorPaintingViewer/"
-        width="100%" height="600px"
-        style="border: none;">
-</iframe>
+<div class="embed-lazy" data-src="https://prakashknaikade.github.io/StructColorPaintingViewer/" data-title="StructColorPaintingViewer: interactive 3D viewer of structural color paintings" style="--embed-height: 600px">
+  <div class="embed-stage">
+    <p>The interactive 3D viewer streams about 13 MB of scene data.</p>
+    <button type="button" class="btn btn-primary" data-embed-load>Load the 3D viewer</button>
+    <a href="https://prakashknaikade.github.io/StructColorPaintingViewer/" target="_blank" rel="noopener">Open it in a new tab</a>
+  </div>
+</div>
 
-### BibTeX
+## BibTeX
 
+```bibtex
 @misc{naikade_2024_20258767,
   author       = {Naikade, Prakash},
   title        = {Novel View Synthesis of Structural Color Objects
@@ -542,8 +546,9 @@ The webviewer is implemented with help of [gsplat.js](https://github.com/hugging
   doi          = {10.5281/zenodo.20258767},
   url          = {https://doi.org/10.5281/zenodo.20258767},
 }
+```
 
-### References
+## References
 
 <p style="font-size: 1.1rem;">
 1. [NeRF] Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, and Ren Ng. Nerf: Representing scenes as neural radiance fields for view synthesis. ECCV, 2020.<br>  

@@ -1,0 +1,24 @@
+{{/* Override: section and tag listings share the homepage card styles. */}}
+{{ define "main" }}
+{{ $is_pubs := or (eq .Section "publications") (eq .Data.Plural "publication_types") }}
+{{ $view := .Params.view | default (cond $is_pubs "article-cite-grid" "article-grid") }}
+
+<div class="list-page">
+  <header class="list-header">
+    {{ if .Data.Singular }}<p class="list-eyebrow">{{ .Data.Singular | humanize }}</p>{{ end }}
+    <h1 class="list-title">{{ .Title }}</h1>
+    {{ with .Content }}<div class="prose prose-slate dark:prose-invert list-intro">{{ . }}</div>{{ end }}
+    {{ if eq .Kind "term" }}<p class="list-count">{{ len .Pages }} {{ cond (eq (len .Pages) 1) "page" "pages" }}</p>{{ end }}
+  </header>
+
+  {{ $paginator := .Paginate .Pages.ByDate.Reverse }}
+  {{ $config := dict "columns" (cond (eq $view "article-grid") 3 1) "len" (len $paginator.Pages) "fill_image" true "heading" "h2" }}
+  {{ partial "functions/render_view" (dict "fragment" "start" "page" . "item" . "view" $view "config" $config) }}
+  {{ range $index, $item := $paginator.Pages }}
+    {{ partial "functions/render_view" (dict "page" . "item" . "view" $view "index" $index "config" $config) }}
+  {{ end }}
+  {{ partial "functions/render_view" (dict "fragment" "end" "page" . "item" . "view" $view) }}
+
+  {{ partial "components/paginator" . }}
+</div>
+{{ end }}

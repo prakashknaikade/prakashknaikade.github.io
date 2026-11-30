@@ -1,0 +1,13 @@
+{{/* Override: tag index as a wrapped chip cloud with counts. */}}
+{{ define "main" }}
+<div class="list-page">
+  <header class="list-header">
+    <h1 class="list-title">{{ .Title }}</h1>
+  </header>
+  <ul class="tag-list tag-cloud" aria-label="{{ .Title }}">
+    {{ range .Data.Terms.Alphabetical }}
+    <li><a class="tag-chip" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <span class="tag-count">{{ .Count }}</span></a></li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

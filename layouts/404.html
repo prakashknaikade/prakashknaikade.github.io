@@ -1,0 +1,31 @@
+{{- define "main" -}}
+<div class="list-page notfound">
+  <header class="list-header">
+    <p class="list-eyebrow">Error 404</p>
+    <h1 class="list-title">{{ i18n "page_not_found" | default "Page not found" }}</h1>
+    <p class="list-intro">The page you were looking for doesn't exist or has moved. Try searching, or start from one of these pages.</p>
+    <div class="hero-actions notfound-actions">
+      <a class="btn btn-primary" href="{{ site.Home.RelPermalink }}">Go to the homepage</a>
+      {{ if site.Params.header.navbar.show_search }}<button type="button" class="btn btn-secondary" data-open-search>Search the site</button>{{ end }}
+    </div>
+  </header>
+
+  <nav aria-label="Main pages" class="notfound-links">
+    <ul class="card-grid card-grid-3" role="list">
+      {{ range site.Menus.main }}
+      <li class="card"><div class="card-body"><h2 class="card-title"><a class="card-link" href="{{ .URL | relLangURL }}">{{ .Name }}</a></h2></div></li>
+      {{ end }}
+    </ul>
+  </nav>
+
+  {{ $recent := first 5 (where site.RegularPages "Section" "in" (slice "publications" "post")).ByDate.Reverse }}
+  {{ with $recent }}
+  <section class="notfound-recent" aria-labelledby="recent-title">
+    <h2 id="recent-title" class="section-title section-title-sm">Latest</h2>
+    <ul class="notfound-recent-list">
+      {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="card-date">{{ .Date | time.Format (site.Params.locale.date_format | default ":date_long") }}</span></li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</div>
+{{- end -}}

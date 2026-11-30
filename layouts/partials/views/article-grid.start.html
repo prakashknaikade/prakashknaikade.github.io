@@ -1,0 +1,3 @@
+{{/* Card grid used for projects, notes and listings. Column count comes from the block's `design.columns`. */}}
+{{ $columns := .config.columns | default 2 }}
+<ul class="card-grid card-grid-{{ $columns }}" role="list">
