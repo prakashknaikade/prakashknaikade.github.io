@@ -469,6 +469,8 @@ a { text-underline-offset: 0.18em; }
 .ama-note { margin: 1rem 0 0 !important; font-size: 0.85rem; color: var(--muted); }
 .ama-card.is-loaded .embed-stage { padding: 0; }
 .ama-card iframe { display: block; width: 100%; height: min(860px, calc(100dvh - var(--navbar-height) - 2rem)); min-height: 560px; border: 0; background: transparent; }
+/* Same width as the news cards above (.news-list, 48rem) rather than the 46rem prose column. */
+#ama .section-inner { max-width: 48rem; }
 #ama .section-prose { max-width: none; }
 #ama .section-prose > * { margin-top: 0; }
 
