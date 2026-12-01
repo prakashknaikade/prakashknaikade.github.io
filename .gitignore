@@ -1,3 +1,5 @@
 _vendor/
 .hugo_build.lock
-public/pagefind/
+public/pagefind/# Build output and Hugo's image cache: GitHub Actions (publish.yaml) builds the site from source on every push.
+public/
+resources/
