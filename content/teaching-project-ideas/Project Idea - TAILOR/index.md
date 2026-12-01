@@ -1,4 +1,8 @@
 ---
+# Clean URL; the old address redirects here.
+slug: tailor
+aliases:
+  - /teaching-project-ideas/project-idea---tailor/
 title: AI-Driven Virtual Technician for Rehabilitation Therapy 
 summary: This research idea focusses on AI-Driven Virtual Technician to Translate Therapeutic Intention into Therapeutically Meaningful Parameter Adaptations.
 date: 2025-06-15

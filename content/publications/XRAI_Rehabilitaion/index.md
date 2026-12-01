@@ -1,4 +1,8 @@
 ---
+# Clean URL; the old address redirects here.
+slug: xrai_rehabilitation
+aliases:
+  - /publications/xrai_rehabilitaion/
 title: "Exploring the Potential of Virtual Reality and Artificial Intelligence in Physical Rehabilitation: Benefits, Challenges, and a Tailored Application Design"
 authors:
 - Nanna Dahlem
@@ -10,7 +14,7 @@ authors:
 author_notes:
 - ""
 date: "2025-05-30T00:00:00Z"
-doi: ""
+doi: "10.1007/978-3-031-94150-4_24"
 
 # Schedule page publish date (NOT publication's date).
 # publishDate: ""

@@ -1,4 +1,8 @@
 ---
+# Clean URL; the old address redirects here.
+slug: infxr-floor
+aliases:
+  - /teaching-project-ideas/project-idea---infxrfloor/
 title: ∞XR-Floor using Reinforcement Learning
 summary: This research idea focusses on creating digital version of Disney's Omnidirectional Floor for VR.
 date: 2025-07-05

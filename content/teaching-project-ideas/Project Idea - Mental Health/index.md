@@ -1,4 +1,8 @@
 ---
+# Clean URL; the old address redirects here.
+slug: mental-health
+aliases:
+  - /teaching-project-ideas/project-idea---mental-health/
 title: XRAI (VR/MR and GenAI) for Strengthening Mental Resilience
 summary: The research plan focuses on VR Exposure Therapy using Virtual Reality (VR), Large Language Models (LLMs), Vision-Language Models (VLMs), and Generative AI for 3D asset creation.
 

@@ -1,4 +1,8 @@
 ---
+# Clean URL; the old address redirects here.
+slug: adversarial-rl
+aliases:
+  - /teaching-papers/adversarial---rl/
 title: Adversarial Reinforcement Learning
 summary: This post provides the summary/overview of recent research in Adversarial Reinforcement Learning (RL).
 date: 2023-01-24

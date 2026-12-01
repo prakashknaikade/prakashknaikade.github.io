@@ -1,4 +1,8 @@
 ---
+# Clean URL; the old address redirects here.
+slug: peripheral-vision
+aliases:
+  - /teaching-project-ideas/project-idea---peripheral-vision/
 title: XRAI for Peripheral Vision
 summary: This research idea focusses on Investigating Peripheral Vision Usage in Sports and Driving using XRAI.  
 date: 2025-03-15

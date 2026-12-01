@@ -3,7 +3,7 @@ title: "Novel View Synthesis of Structural Color Objects Created by Laser Markin
 authors:
 - admin
 date: "2024-08-08T00:00:00Z"
-doi: ""
+doi: "10.5281/zenodo.20258767"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
