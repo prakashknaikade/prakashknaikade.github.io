@@ -1,0 +1,114 @@
+{{- /*
+  /kb.json: everything the Ask-About-Me chatbot (huggingface.co/spaces/prakashknaikade/Ask-About-Me) knows.
+  The profile comes from content/authors/admin, the research text from the homepage blocks, and one entry per
+  published page. Its build_index.py turns this into answer-sized cards; nothing here is scraped from HTML.
+  Bump `schema` if a field is renamed or removed.
+*/ -}}
+{{- $p := site.GetPage "/authors/admin" -}}
+{{- $pp := $p.Params -}}
+
+{{- /* Profile links: email, Scholar, GitHub ... with readable names. */ -}}
+{{- $names := dict "at-symbol" "Email" "envelope" "Email" "x" "X (Twitter)" "instagram" "Instagram" "github" "GitHub" "linkedin" "LinkedIn" "google-scholar" "Google Scholar" "orcid" "ORCID" -}}
+{{- $links := slice -}}
+{{- range $pp.profiles -}}
+  {{- $u := .url | default .link -}}
+  {{- $key := path.Base .icon -}}
+  {{- $label := index $names $key | default .label | default (humanize $key) -}}
+  {{- $links = $links | append (dict "label" $label "url" $u) -}}
+{{- end -}}
+
+{{- $orgs := slice -}}
+{{- range $pp.organizations }}{{ $orgs = $orgs | append (dict "name" .name "url" (.url | default "")) }}{{ end -}}
+
+{{- $edu := slice -}}
+{{- range $pp.education -}}
+  {{- $e := dict "degree" .area "institution" .institution "summary" (.summary | default "" | $p.RenderString | plainify | htmlUnescape) -}}
+  {{- with .date_start }}{{ $e = merge $e (dict "start" (time.Format "January 2006" .)) }}{{ end -}}
+  {{- with .date_end }}{{ $e = merge $e (dict "end" (time.Format "January 2006" .)) }}{{ end -}}
+  {{- with .button }}{{ $e = merge $e (dict "link" (.url | absURL)) }}{{ end -}}
+  {{- $edu = $edu | append $e -}}
+{{- end -}}
+
+{{- $work := slice -}}
+{{- range $pp.work -}}
+  {{- $w := dict "position" .position "organization" (.company_name | default "") "location" (.location | default "") "summary" (.summary | default "" | $p.RenderString | plainify | htmlUnescape) -}}
+  {{- with .date_start }}{{ $w = merge $w (dict "start" (time.Format "January 2006" .)) }}{{ end -}}
+  {{- with .date_end }}{{ $w = merge $w (dict "end" (time.Format "January 2006" .)) }}{{ end -}}
+  {{- with (.company_url | default .url) }}{{ $w = merge $w (dict "url" .) }}{{ end -}}
+  {{- $work = $work | append $w -}}
+{{- end -}}
+
+{{- $skills := slice -}}
+{{- range $pp.skills -}}
+  {{- $items := slice }}{{ range .items }}{{ $items = $items | append .name }}{{ end -}}
+  {{- $skills = $skills | append (dict "group" .name "items" $items) -}}
+{{- end -}}
+
+{{- $langs := slice -}}
+{{- range $pp.languages }}{{ $langs = $langs | append (dict "name" .name "percent" .percent) }}{{ end -}}
+
+{{- $awards := slice -}}
+{{- range $pp.awards -}}
+  {{- $a := dict "title" .title "issuer" (.awarder | default "") "url" (.certificate_url | default "") -}}
+  {{- with .date }}{{ $a = merge $a (dict "date" (time.Format "January 2006" .)) }}{{ end -}}
+  {{- $awards = $awards | append $a -}}
+{{- end -}}
+
+{{- $profile := dict
+  "name" $p.Title
+  "role" ($pp.role | default "" | plainify | replaceRE `^\s+|\s+$` "")
+  "organizations" $orgs
+  "links" $links
+  "interests" ($pp.interests | default slice)
+  "about" ($p.Plain | htmlUnescape)
+  "education" $edu
+  "work" $work
+  "skills" $skills
+  "languages" $langs
+  "certifications" $awards
+-}}
+{{- with site.Params.marketing.seo.description }}{{ $profile = merge $profile (dict "headline" .) }}{{ end -}}
+{{- $profile = merge $profile (dict "cv_url" ("uploads/resume.pdf" | absURL)) -}}
+{{- with ($p.Resources.ByType "image").GetMatch "*avatar*" }}{{ $profile = merge $profile (dict "avatar" (.Process "Fill 192x192 Center webp q85").Permalink) }}{{ end -}}
+
+{{- /* Free-text homepage blocks (e.g. "My Research"). */ -}}
+{{- $home := slice -}}
+{{- range site.Home.Params.sections -}}
+  {{- if and (eq .block "markdown") .content.text -}}
+    {{- $title := .content.title | default "" | emojify | plainify | replaceRE `^[^\p{L}\p{N}]+` "" | replaceRE `^\s+|\s+$` "" -}}
+    {{- $home = $home | append (dict "title" $title "text" (.content.text | site.Home.RenderString | plainify | htmlUnescape | replaceRE `^\s+|\s+$` "")) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* One entry per published page. */ -}}
+{{- $pages := slice -}}
+{{- range site.RegularPages -}}
+  {{- if eq .Section "authors" }}{{ continue }}{{ end -}}
+  {{- $e := dict
+    "title" (.Title | plainify | htmlUnescape)
+    "url" .Permalink
+    "section" .Section
+    "date" (.Date.Format "2006-01-02")
+    "summary" (.Summary | plainify | htmlUnescape | replaceRE `^\s+|\s+$` "")
+    "tags" (.Params.tags | default slice)
+    "body" (.Plain | htmlUnescape)
+  -}}
+  {{- with .Params.external_link }}{{ $e = merge $e (dict "external_link" .) }}{{ end -}}
+  {{- if eq .Section "publications" -}}
+    {{- $authors := slice }}{{ range .GetTerms "authors" }}{{ $authors = $authors | append .Page.Title }}{{ end -}}
+    {{- $venue := .Params.publication | default "" | markdownify | plainify | htmlUnescape -}}
+    {{- $pub := dict "authors" $authors "venue" $venue "venue_short" (.Params.publication_short | default "" | markdownify | plainify) "type" (index (.Params.publication_types | default (slice "")) 0) "abstract" (.Params.abstract | default "" | plainify | htmlUnescape) "highlight" (.Params.highlight | default false) -}}
+    {{- $plinks := dict -}}
+    {{- with .Params.url_pdf }}{{ $plinks = merge $plinks (dict "pdf" .) }}{{ end -}}
+    {{- with .Params.url_code }}{{ $plinks = merge $plinks (dict "code" .) }}{{ end -}}
+    {{- with .Params.url_project }}{{ $plinks = merge $plinks (dict "project" .) }}{{ end -}}
+    {{- with .Params.url_video }}{{ $plinks = merge $plinks (dict "video" .) }}{{ end -}}
+    {{- with .Params.url_dataset }}{{ $plinks = merge $plinks (dict "dataset" .) }}{{ end -}}
+    {{- with .Params.url_slides }}{{ $plinks = merge $plinks (dict "slides" .) }}{{ end -}}
+    {{- range .Params.links }}{{ if and .name .url }}{{ $plinks = merge $plinks (dict (lower .name) .url) }}{{ end }}{{ end -}}
+    {{- $e = merge $e (dict "publication" (merge $pub (dict "links" $plinks))) -}}
+  {{- end -}}
+  {{- $pages = $pages | append $e -}}
+{{- end -}}
+
+{{- dict "schema" 1 "generated" (now.UTC.Format "2006-01-02T15:04:05Z") "site" site.BaseURL "profile" $profile "home" $home "pages" $pages | jsonify (dict "indent" "  ") -}}

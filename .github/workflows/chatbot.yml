@@ -1,0 +1,70 @@
+# Keeps the Ask-About-Me assistant (huggingface.co/spaces/prakashknaikade/Ask-About-Me) in sync with this site.
+#
+# - After each successful deploy, restarts the Space. On startup it rebuilds its knowledge base from the
+#   freshly published /kb.json, so new papers, posts and CV changes are answerable within a couple of minutes.
+# - Every Monday, checks that the free LLM model IDs the assistant uses still exist (providers retire them often).
+#
+# Repository secrets (Settings → Secrets and variables → Actions):
+#   HF_TOKEN            required: Hugging Face token with write access to the Space
+#   GROQ_API_KEY        optional: enables the weekly model check for Groq
+#   GEMINI_API_KEY      optional: same, for Google Gemini
+#   OPENROUTER_API_KEY  optional: same, for OpenRouter
+name: Sync chatbot
+
+on:
+  workflow_run:
+    workflows: ["Deploy website to GitHub Pages"]
+    types: [completed]
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SPACE_ID: prakashknaikade/Ask-About-Me
+
+jobs:
+  restart-space:
+    if: >-
+      github.repository_owner != 'HugoBlox' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for the new kb.json to be served
+        run: |
+          for i in $(seq 1 20); do
+            gen=$(curl -fsS "https://prakashknaikade.github.io/kb.json?t=$(date +%s)" | python3 -c 'import json,sys; print(json.load(sys.stdin)["generated"])' || true)
+            echo "kb.json generated: ${gen:-unavailable}"
+            if [ -n "$gen" ] && [ "$(date -u -d "$gen" +%s)" -ge "$(( $(date -u +%s) - 1800 ))" ]; then exit 0; fi
+            sleep 15
+          done
+          echo "::warning::kb.json did not update within 5 minutes; restarting anyway."
+      - name: Restart the Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "::warning::HF_TOKEN secret not set; skipping restart."; exit 0; fi
+          pip install --quiet huggingface_hub
+          python -c "import os; from huggingface_hub import HfApi; HfApi(token=os.environ['HF_TOKEN']).restart_space(os.environ['SPACE_ID']); print('Restart requested')"
+
+  check-models:
+    if: github.repository_owner != 'HugoBlox' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch the assistant's code
+        run: git clone --depth 1 "https://huggingface.co/spaces/${SPACE_ID}" space
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check model IDs
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        working-directory: space
+        run: |
+          pip install --quiet openai python-dotenv
+          python check_models.py

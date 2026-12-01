@@ -117,14 +117,14 @@ sections:
       title: '💬 Ask Me Anything'
       subtitle: ''
       text: |-
-        <div class="ama-card embed-lazy" data-src="https://prakashknaikade-ask-about-me.hf.space" data-title="Ask About Me chatbot" data-theme-param="__theme" data-pagefind-ignore>
+        <div class="ama-card embed-lazy" data-src="https://prakashknaikade-ask-about-me.hf.space" data-title="Ask About Me: Prakash's AI assistant" data-theme-param="__theme" data-pagefind-ignore>
           <div class="embed-stage">
-            <p class="ama-lead">Want to learn more about me? Type your questions below!</p>
+            <p class="ama-lead">Questions about my research, papers or experience? Ask my AI assistant.</p>
             <div class="ama-actions">
               <button type="button" class="btn btn-primary" data-embed-load>Start chat</button>
               <a class="btn btn-secondary" href="https://prakashknaikade-ask-about-me.hf.space" target="_blank" rel="noopener">Open in a new tab</a>
             </div>
-            <p class="ama-note">The chatbot is hosted on Hugging Face and loads when you start it.</p>
+            <p class="ama-note">It answers only from this website and can make mistakes, so check the pages it links. It runs on Hugging Face and loads when you start it; your questions are processed by third-party AI providers (Groq, Google, OpenRouter).</p>
           </div>
         </div>
 

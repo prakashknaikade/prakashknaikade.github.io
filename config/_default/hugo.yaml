@@ -33,10 +33,24 @@ footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$]
 permalinks:
   authors: '/author/:slug/'
-disableAliases: true
+# Aliases write small redirect pages for old URLs (front matter `aliases:`); GitHub Pages has no server-side redirects.
+disableAliases: false
 outputs:
-  home: [HTML, RSS, headers, redirects, backlinks]
+  # kb: /kb.json, the structured knowledge feed the Ask-About-Me chatbot indexes (layouts/index.kb.json).
+  # llms: /llms.txt, a plain-text profile for AI assistants and search tools (layouts/index.llms.txt).
+  home: [HTML, RSS, headers, redirects, backlinks, kb, llms]
   section: [HTML, RSS]
+outputFormats:
+  kb:
+    mediaType: application/json
+    baseName: kb
+    isPlainText: true
+    notAlternative: true
+  llms:
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
 imaging:
   resampleFilter: lanczos
   quality: 80

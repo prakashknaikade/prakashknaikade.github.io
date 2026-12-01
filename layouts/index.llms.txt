@@ -1,0 +1,44 @@
+{{- /* /llms.txt (https://llmstxt.org): a plain-text profile for AI assistants and search tools. Built from the same data as the site. */ -}}
+{{- $p := site.GetPage "/authors/admin" -}}
+{{- $pp := $p.Params -}}
+# {{ $p.Title }}
+
+> {{ with site.Params.marketing.seo.description }}{{ . }}{{ else }}{{ $pp.role | plainify }}{{ end }}
+
+{{ $p.Plain | htmlUnescape | replaceRE `^\s+|\s+$` "" }}
+
+## Profile
+
+- Role: {{ $pp.role | plainify | replaceRE `^\s+|\s+$` "" }}
+{{- range $pp.organizations }}
+- Affiliation: [{{ .name }}]({{ .url }})
+{{- end }}
+- Interests: {{ delimit ($pp.interests | default slice) "; " }}
+- CV (PDF): {{ "uploads/resume.pdf" | absURL }}
+{{- $names := dict "at-symbol" "Email" "x" "X (Twitter)" "instagram" "Instagram" "github" "GitHub" "linkedin" "LinkedIn" "google-scholar" "Google Scholar" "orcid" "ORCID" }}
+{{- range $pp.profiles }}
+- {{ index $names (path.Base .icon) | default .label | default (path.Base .icon | humanize) }}: {{ .url | default .link }}
+{{- end }}
+
+## Publications
+{{ range where site.RegularPages "Section" "publications" }}
+- [{{ .Title | plainify }}]({{ .Permalink }}) ({{ with .Params.publication_short }}{{ . | markdownify | plainify }}, {{ end }}{{ .Date.Format "2006" }}): {{ .Params.summary | default .Summary | plainify | htmlUnescape | replaceRE `^\s+|\s+$` "" }}
+{{- end }}
+
+## Experience
+{{ range $pp.work }}
+- {{ .position }}{{ with .company_name }}, {{ . }}{{ end }}{{ with .date_start }} ({{ time.Format "Jan 2006" . }}{{ end }}{{ with .date_end }} – {{ time.Format "Jan 2006" . }}){{ end }}
+{{- end }}
+
+## Education
+{{ range $pp.education }}
+- {{ .area }}, {{ .institution }}{{ with .date_start }} ({{ time.Format "2006" . }}{{ end }}{{ with .date_end }}–{{ time.Format "2006" . }}){{ end }}
+{{- end }}
+
+## Pages
+
+- [Experience, skills and certifications]({{ "experience/" | absURL }})
+- [Projects]({{ "projects/" | absURL }})
+- [News]({{ "post/" | absURL }})
+- [Teaching and project ideas]({{ "teaching/" | absURL }})
+- [Machine-readable profile (JSON)]({{ "kb.json" | absURL }})

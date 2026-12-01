@@ -275,6 +275,13 @@
         stage.appendChild(f);
         box.classList.add('is-loaded');
         f.focus();
+        // Keep a theme-aware embed (the chatbot) in step when the visitor toggles light/dark after it loaded.
+        if (box.hasAttribute('data-theme-param')) {
+          var origin = new URL(src, location.href).origin;
+          new MutationObserver(function () {
+            if (f.contentWindow) f.contentWindow.postMessage({ type: 'aam-theme', theme: isDark() ? 'dark' : 'light' }, origin);
+          }).observe(root, { attributes: true, attributeFilter: ['class'] });
+        }
       });
     });
   }
