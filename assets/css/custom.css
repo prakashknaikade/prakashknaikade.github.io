@@ -468,7 +468,9 @@ a { text-underline-offset: 0.18em; }
 .ama-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1.25rem; }
 .ama-note { margin: 1rem 0 0 !important; font-size: 0.85rem; color: var(--muted); }
 .ama-card.is-loaded .embed-stage { padding: 0; }
-.ama-card iframe { display: block; width: 100%; height: min(860px, calc(100dvh - var(--navbar-height) - 2rem)); min-height: 560px; border: 0; background: transparent; }
+/* The assistant fills whatever height its frame has. svh, not dvh: the frame must not resize while a phone's address
+   bar slides away. 500px is a little more than the assistant needs at phone width (chat, input and note). */
+.ama-card iframe { display: block; width: 100%; height: min(860px, calc(100svh - var(--navbar-height) - 2rem)); min-height: 500px; border: 0; background: transparent; }
 /* Same width as the news cards above (.news-list, 48rem) rather than the 46rem prose column. */
 #ama .section-inner { max-width: 48rem; }
 #ama .section-prose { max-width: none; }
